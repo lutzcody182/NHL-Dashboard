@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-11-28",
- "updated": "2026-11-28T20:30:16.556Z",
+ "updated": "2026-11-28T21:05:01.918Z",
  "games": [
   {
    "time": "4:00 PM ET",
@@ -17,11 +17,6 @@
        "label": "Line 1",
        "players": [
         {
-         "n": "Alexandre Texier",
-         "pos": "W",
-         "pp": "PP2"
-        },
-        {
          "n": "Nick Suzuki",
          "pos": "C",
          "pp": "PP1"
@@ -30,6 +25,11 @@
          "n": "Alex Newhook",
          "pos": "W",
          "pp": "PP2"
+        },
+        {
+         "n": "Jake Evans",
+         "pos": "W",
+         "pp": ""
         }
        ]
       },
@@ -67,9 +67,9 @@
          "pp": "PP2"
         },
         {
-         "n": "Jake Evans",
+         "n": "Alexandre Texier",
          "pos": "W",
-         "pp": ""
+         "pp": "PP2"
         }
        ]
       },
@@ -97,7 +97,7 @@
        "label": "Defensive Pairs",
        "players": [
         {
-         "n": "Alexandre Carrier",
+         "n": "David Reinbacher",
          "pos": "D",
          "pp": ""
         },
@@ -105,6 +105,16 @@
          "n": "Lane Hutson",
          "pos": "D",
          "pp": "PP1"
+        },
+        {
+         "n": "Arber Xhekaj",
+         "pos": "D",
+         "pp": ""
+        },
+        {
+         "n": "Alexandre Carrier",
+         "pos": "D",
+         "pp": ""
         },
         {
          "n": "Adam Engstrom",
@@ -115,16 +125,6 @@
          "n": "Noah Dobson",
          "pos": "D",
          "pp": "PP2"
-        },
-        {
-         "n": "Arber Xhekaj",
-         "pos": "D",
-         "pp": ""
-        },
-        {
-         "n": "David Reinbacher",
-         "pos": "D",
-         "pp": ""
         }
        ]
       }
@@ -143,14 +143,14 @@
          "pp": "PP2"
         },
         {
+         "n": "Ivan Barbashev",
+         "pos": "W",
+         "pp": "PP2"
+        },
+        {
          "n": "Jack Eichel",
          "pos": "C",
          "pp": "PP1"
-        },
-        {
-         "n": "Brett Howden",
-         "pos": "W",
-         "pp": ""
         }
        ]
       },
@@ -183,14 +183,14 @@
          "pp": "PP1"
         },
         {
-         "n": "Ivan Barbashev",
-         "pos": "W",
-         "pp": "PP2"
-        },
-        {
          "n": "Tomas Hertl",
          "pos": "C",
          "pp": "PP1"
+        },
+        {
+         "n": "Brett Howden",
+         "pos": "W",
+         "pp": ""
         }
        ]
       },
@@ -228,14 +228,14 @@
          "pp": ""
         },
         {
-         "n": "Jeremy Lauzon",
-         "pos": "D",
-         "pp": ""
-        },
-        {
          "n": "Rasmus Andersson",
          "pos": "D",
          "pp": "PP2"
+        },
+        {
+         "n": "Parker Wotherspoon",
+         "pos": "D",
+         "pp": ""
         },
         {
          "n": "Dylan Coghlan",
@@ -243,7 +243,7 @@
          "pp": ""
         },
         {
-         "n": "Parker Wotherspoon",
+         "n": "Jeremy Lauzon",
          "pos": "D",
          "pp": ""
         }
