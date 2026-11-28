@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-11-28",
- "updated": "2026-11-28T18:04:53.235Z",
+ "updated": "2026-11-28T20:30:16.556Z",
  "games": [
   {
    "time": "4:00 PM ET",
@@ -895,7 +895,7 @@
          "pp": "PP1"
         },
         {
-         "n": "Evgeni Malkin",
+         "n": "Tommy Novak",
          "pos": "W",
          "pp": "PP1"
         }
@@ -915,7 +915,7 @@
          "pp": "PP2"
         },
         {
-         "n": "Tommy Novak",
+         "n": "Evgeni Malkin",
          "pos": "W",
          "pp": "PP1"
         }
@@ -2359,7 +2359,7 @@
        "label": "Line 1",
        "players": [
         {
-         "n": "Roope Hintz",
+         "n": "Wyatt Johnston",
          "pos": "C",
          "pp": "PP1"
         },
@@ -2384,13 +2384,13 @@
          "pp": ""
         },
         {
-         "n": "Jason Robertson",
-         "pos": "W",
+         "n": "Roope Hintz",
+         "pos": "C",
          "pp": "PP1"
         },
         {
-         "n": "Wyatt Johnston",
-         "pos": "C",
+         "n": "Jason Robertson",
+         "pos": "W",
          "pp": "PP1"
         }
        ]
@@ -2549,7 +2549,7 @@
         {
          "n": "Frank Vatrano",
          "pos": "W",
-         "pp": ""
+         "pp": "PP2"
         },
         {
          "n": "Ryan Poehling",
@@ -2763,7 +2763,7 @@
         {
          "n": "Tyler Toffoli",
          "pos": "W",
-         "pp": "PP2"
+         "pp": "PP1"
         },
         {
          "n": "Michael Misa",
@@ -2788,7 +2788,7 @@
         {
          "n": "Will Smith",
          "pos": "W",
-         "pp": "PP1"
+         "pp": "PP2"
         }
        ]
       },
