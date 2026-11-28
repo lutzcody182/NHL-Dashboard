@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-11-28",
- "updated": "2026-11-28T21:05:01.918Z",
+ "updated": "2026-11-28T22:04:45.335Z",
  "games": [
   {
    "time": "4:00 PM ET",
@@ -266,14 +266,14 @@
        "label": "Line 1",
        "players": [
         {
-         "n": "Anthony Cirelli",
+         "n": "Sam O'Reilly",
          "pos": "C",
-         "pp": "PP2"
+         "pp": "PP1"
         },
         {
-         "n": "Brandon Hagel",
-         "pos": "W",
-         "pp": "PP2"
+         "n": "Brayden Point",
+         "pos": "C",
+         "pp": "PP1"
         },
         {
          "n": "Nikita Kucherov",
@@ -291,9 +291,9 @@
          "pp": "PP2"
         },
         {
-         "n": "Brayden Point",
+         "n": "Anthony Cirelli",
          "pos": "C",
-         "pp": "PP1"
+         "pp": "PP2"
         },
         {
          "n": "Jake Guentzel",
@@ -325,11 +325,6 @@
       {
        "label": "Line 4",
        "players": [
-        {
-         "n": "Sam O'Reilly",
-         "pos": "C",
-         "pp": "PP1"
-        },
         {
          "n": "Scott Sabourin",
          "pos": "W",
@@ -890,7 +885,7 @@
          "pp": "PP1"
         },
         {
-         "n": "Rickard Rakell",
+         "n": "Evgeni Malkin",
          "pos": "W",
          "pp": "PP1"
         },
@@ -905,6 +900,11 @@
        "label": "Line 2",
        "players": [
         {
+         "n": "Justin Brazeau",
+         "pos": "W",
+         "pp": "PP2"
+        },
+        {
          "n": "Avery Hayes",
          "pos": "W",
          "pp": "PP2"
@@ -912,11 +912,6 @@
         {
          "n": "Ben Kindel",
          "pos": "C",
-         "pp": "PP2"
-        },
-        {
-         "n": "Evgeni Malkin",
-         "pos": "W",
          "pp": "PP1"
         }
        ]
@@ -1002,7 +997,7 @@
    "teams": [
     {
      "team": "Washington Capitals",
-     "goalie": "Charlie Lindgren",
+     "goalie": "Clay Stevenson",
      "groups": [
       {
        "label": "Line 1",
