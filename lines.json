@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-11-28",
- "updated": "2026-11-28T22:04:45.335Z",
+ "updated": "2026-11-28T22:30:16.916Z",
  "games": [
   {
    "time": "4:00 PM ET",
@@ -1959,6 +1959,11 @@
          "n": "Dougie Hamilton",
          "pos": "D",
          "pp": "PP2"
+        },
+        {
+         "n": "Declan Chisholm",
+         "pos": "D",
+         "pp": ""
         },
         {
          "n": "Vladislav Kolyachonok",
