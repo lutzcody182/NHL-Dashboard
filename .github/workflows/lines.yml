@@ -136,109 +136,13 @@ jobs:
         with:
           node-version: 22
 
-      - name: Fetch sportsbook odds (DraftKings, FanDuel, Caesars, Fanatics, theScore Bet + Pinnacle as the sharp reference; goals, moneyline, shots on goal, alternate shots, goalie saves, puck line, blocked shots, assists, points)
-        continue-on-error: true
-        env:
-          ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
+      - name: Sportsbook odds (turned off)
+        # Turned off Nov 28, 2026: Ice Lab no longer pulls odds from The Odds API (no credits used). This writes an empty
+        # props.json each run so the later steps (ice time, line combos, research) still add their data, and the pick
+        # tracker sees "oddsOff" and recommends no sportsbook-priced bets. The old odds code is saved in Ice Lab's history on GitHub.
         run: |
-          node <<'EOF'
-          const fs = require('fs');
-          const KEY = process.env.ODDS_API_KEY;
-          if (!KEY) { console.log('::error::No ODDS_API_KEY secret. Add it under Settings > Secrets and variables > Actions.'); process.exit(1); }
-          const BASE = 'https://api.the-odds-api.com/v4/sports/icehockey_nhl';
-          const get = async url => {
-            const r = await fetch(url);
-            const left = r.headers.get('x-requests-remaining'), used = r.headers.get('x-requests-used');
-            if (left) console.log(`Odds API requests used: ${used}, remaining: ${left}`);
-            if (!r.ok) throw new Error(`HTTP ${r.status}: ${(await r.text()).slice(0, 200)}`);
-            return { data: await r.json(), left };
-          };
-          (async () => {
-            // events list (does not count against the quota)
-            const { data: events } = await get(`${BASE}/events?apiKey=${KEY}`);
-            const now = Date.now(), soon = events.filter(e => { const t = new Date(e.commence_time).getTime(); return t > now - 600e3 && t < now + 16 * 3600e3; }); // today's slate only (each game costs Odds API credits)
-            console.log(`${events.length} upcoming events, ${soon.length} in the next 16 hours`);
-            const games = []; let remaining = null;
-            for (const e of soon) {
-              try {
-                // all five books + Pinnacle in one request: credits are charged per market, not per book (up to 10 books count as one region).
-                // Pinnacle (pn) is a reference only: the sharpest market, used to judge prices, never offered as a place to bet.
-                const { data, left } = await get(`${BASE}/events/${e.id}/odds?apiKey=${KEY}&markets=player_goal_scorer_anytime,player_goal_scorer_first,h2h,player_shots_on_goal,player_shots_on_goal_alternate,player_total_saves,spreads,player_blocked_shots,player_assists,player_points&bookmakers=draftkings,fanduel,williamhill_us,fanatics,espnbet,pinnacle&oddsFormat=american`);
-                remaining = left ?? remaining;
-                const book = k => (data.bookmakers || []).find(b => b.key === k), mkt = (b, m) => b && (b.markets || []).find(x => x.key === m);
-                const nn = x => String(x || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^a-z0-9]/g, ''); // keeps a "(2004)" birth-year tag, so two same-named players stay apart
-                const outs = (b, m) => { const mm = mkt(b, m); return ((mm && mm.outcomes) || []).filter(o => !/^no$|no goal/i.test(o.name || '') && !/no goal/i.test(o.description || '')).map(o => ({ n: o.description || o.name, price: o.price })).filter(o => o.n && Number.isFinite(o.price)); };
-                // one entry per player: price = DraftKings, fd = FanDuel, cz = Caesars, fn = Fanatics, sc = theScore Bet (any can be missing)
-                const XB = [['williamhill_us', 'cz'], ['fanatics', 'fn'], ['espnbet', 'sc']];
-                const merge = m => { const map = new Map(); for (const o of outs(book('draftkings'), m)) map.set(nn(o.n), { n: o.n, price: o.price });
-                  for (const [bk, f] of [['fanduel', 'fd'], ...XB, ['pinnacle', 'pn']]) for (const o of outs(book(bk), m)) { const k = nn(o.n), x = map.get(k) || { n: o.n, price: null }; x[f] = o.price; map.set(k, x); }
-                  return [...map.values()]; };
-                const players = merge('player_goal_scorer_anytime'), first = merge('player_goal_scorer_first');
-                // shots on goal: per player, per book: [line, over price, under price] (each book's main line)
-                const sogMap = new Map(), imp = v => v < 0 ? -v / (-v + 100) : 100 / (v + 100);
-                for (const [bk, f] of [['draftkings', 'dk'], ['fanduel', 'fd'], ...XB, ['pinnacle', 'pn']]) {
-                  const mm = mkt(book(bk), 'player_shots_on_goal'); if (!mm) continue;
-                  const by = {}; for (const o of mm.outcomes || []) { const n = o.description; if (!n || !Number.isFinite(o.price) || !Number.isFinite(o.point)) continue; const side = /^over$/i.test(o.name) ? 'o' : /^under$/i.test(o.name) ? 'u' : null; if (!side) continue; const b = by[nn(n)] || (by[nn(n)] = { n, lines: {} }); const L = b.lines[o.point] || (b.lines[o.point] = {}); L[side] = o.price; }
-                  for (const [k, b] of Object.entries(by)) {
-                    // the main line: the one with both sides whose prices are closest to even
-                    const best = Object.entries(b.lines).filter(([, L]) => L.o != null && L.u != null).sort((x, y) => Math.abs(imp(x[1].o) - imp(x[1].u)) - Math.abs(imp(y[1].o) - imp(y[1].u)))[0]; if (!best) continue;
-                    const x = sogMap.get(k) || { n: b.n }; x[f] = [+best[0], best[1].o, best[1].u]; sogMap.set(k, x);
-                  }
-                }
-                const sog = [...sogMap.values()];
-                const BKS = [['draftkings', 'dk'], ['fanduel', 'fd'], ...XB, ['pinnacle', 'pn']];
-                // alternate shots lines: per player, per book: [[line, over, under or null], ...] (books often post only the over)
-                const altMap = new Map();
-                for (const [bk, f] of BKS) {
-                  const mm = mkt(book(bk), 'player_shots_on_goal_alternate'); if (!mm) continue; const by = {};
-                  for (const o of mm.outcomes || []) { const n = o.description; if (!n || !Number.isFinite(o.price) || !Number.isFinite(o.point)) continue; const side = /^over$/i.test(o.name) ? 'o' : /^under$/i.test(o.name) ? 'u' : null; if (!side) continue; const b = by[nn(n)] || (by[nn(n)] = { n, lines: {} }); const L = b.lines[o.point] || (b.lines[o.point] = {}); L[side] = o.price; }
-                  for (const [k, b] of Object.entries(by)) { const x = altMap.get(k) || { n: b.n }; x[f] = Object.entries(b.lines).map(([pt, L]) => [+pt, L.o != null ? L.o : null, L.u != null ? L.u : null]).sort((a, c) => a[0] - c[0]); altMap.set(k, x); }
-                }
-                const sogAlt = [...altMap.values()];
-                // goalie saves: per goalie, per book: [line, over, under] (each book's main line)
-                const svMap = new Map();
-                for (const [bk, f] of BKS) {
-                  const mm = mkt(book(bk), 'player_total_saves'); if (!mm) continue; const by = {};
-                  for (const o of mm.outcomes || []) { const n = o.description; if (!n || !Number.isFinite(o.price) || !Number.isFinite(o.point)) continue; const side = /^over$/i.test(o.name) ? 'o' : /^under$/i.test(o.name) ? 'u' : null; if (!side) continue; const b = by[nn(n)] || (by[nn(n)] = { n, lines: {} }); const L = b.lines[o.point] || (b.lines[o.point] = {}); L[side] = o.price; }
-                  for (const [k, b] of Object.entries(by)) { const best = Object.entries(b.lines).filter(([, L]) => L.o != null && L.u != null).sort((x, z) => Math.abs(imp(x[1].o) - imp(x[1].u)) - Math.abs(imp(z[1].o) - imp(z[1].u)))[0]; if (!best) continue; const x = svMap.get(k) || { n: b.n }; x[f] = [+best[0], best[1].o, best[1].u]; svMap.set(k, x); }
-                }
-                const saves = [...svMap.values()];
-                // blocked shots, assists, points (trial markets): per player, per book: [line, over, under] at its main line
-                // (the line with both sides closest to even; if a book only posts overs, its lowest line with the under as null)
-                const mainLines = m => { const map = new Map();
-                  for (const [bk, f] of BKS) {
-                    const mm = mkt(book(bk), m); if (!mm) continue; const by = {};
-                    for (const o of mm.outcomes || []) { const n = o.description; if (!n || !Number.isFinite(o.price) || !Number.isFinite(o.point)) continue; const side = /^over$/i.test(o.name) ? 'o' : /^under$/i.test(o.name) ? 'u' : null; if (!side) continue;
-                      const b = by[nn(n)] || (by[nn(n)] = { n, lines: {} }); const L = b.lines[o.point] || (b.lines[o.point] = {}); L[side] = o.price; }
-                    for (const [k, b] of Object.entries(by)) {
-                      const both = Object.entries(b.lines).filter(([, L]) => L.o != null && L.u != null).sort((x, z) => Math.abs(imp(x[1].o) - imp(x[1].u)) - Math.abs(imp(z[1].o) - imp(z[1].u)))[0];
-                      const pick = both || Object.entries(b.lines).filter(([, L]) => L.o != null).sort((x, z) => +x[0] - +z[0])[0]; if (!pick) continue;
-                      const x = map.get(k) || { n: b.n }; x[f] = [+pick[0], pick[1].o, pick[1].u != null ? pick[1].u : null]; map.set(k, x);
-                    }
-                  }
-                  return [...map.values()]; };
-                const blk = mainLines('player_blocked_shots'), ast = mainLines('player_assists'), pts = mainLines('player_points');
-                // game total and puck line: per book, the main total [line, over, under] and the puck line { h: [points, price], a: [points, price] }
-                const tot = {}, pl = {};
-                for (const [bk, f] of BKS) {
-                  const t = mkt(book(bk), 'totals');
-                  if (t) { const L = {}; for (const o of t.outcomes || []) { if (!Number.isFinite(o.price) || !Number.isFinite(o.point)) continue; const s = /^over$/i.test(o.name) ? 'o' : /^under$/i.test(o.name) ? 'u' : null; if (s) (L[o.point] = L[o.point] || {})[s] = o.price; } const best = Object.entries(L).filter(([, v]) => v.o != null && v.u != null).sort((x, z) => Math.abs(imp(x[1].o) - imp(x[1].u)) - Math.abs(imp(z[1].o) - imp(z[1].u)))[0]; if (best) tot[f] = [+best[0], best[1].o, best[1].u]; }
-                  const s = mkt(book(bk), 'spreads');
-                  if (s) { const h = (s.outcomes || []).find(o => o.name === e.home_team), a = (s.outcomes || []).find(o => o.name === e.away_team); if (h && a && Number.isFinite(h.point) && Number.isFinite(h.price) && Number.isFinite(a.point) && Number.isFinite(a.price)) pl[f] = { h: [h.point, h.price], a: [a.point, a.price] }; }
-                }
-                const h2h = b => { const mm = mkt(b, 'h2h'); if (!mm) return null; const f = nm => (mm.outcomes.find(o => o.name === nm) || {}).price; const h = f(e.home_team), a = f(e.away_team); return Number.isFinite(h) && Number.isFinite(a) ? { h, a } : null; };
-                const mk = mkt(book('draftkings'), 'player_goal_scorer_anytime') || mkt(book('fanduel'), 'player_goal_scorer_anytime');
-                games.push({ id: e.id, commence: e.commence_time, home: e.home_team, away: e.away_team, updated: mk ? mk.last_update : null, players, first, sog, sogAlt, saves, blk, ast, pts, tot, pl, ml: { dk: h2h(book('draftkings')), fd: h2h(book('fanduel')), cz: h2h(book('williamhill_us')), fn: h2h(book('fanatics')), sc: h2h(book('espnbet')), pn: h2h(book('pinnacle')) } });
-                const c = (l, k) => l.filter(x => x[k] != null).length;
-                console.log(`  + alternate shots ${sogAlt.length} players, goalie saves ${saves.length}, blocked shots ${blk.length}, assists ${ast.length}, points ${pts.length}, totals ${Object.keys(tot).join('/') || 'none'}, puck line ${Object.keys(pl).join('/') || 'none'}, Pinnacle: moneyline ${h2h(book('pinnacle')) ? 'yes' : 'no'}, anytime ${c(players, 'pn')}, shots ${c(sog, 'pn')}`);
-                console.log(`${e.away_team} @ ${e.home_team}: anytime DK ${c(players, 'price')} / FD ${c(players, 'fd')} / CZ ${c(players, 'cz')} / FAN ${c(players, 'fn')} / SCR ${c(players, 'sc')}, first goal DK ${c(first, 'price')} / FD ${c(first, 'fd')} / CZ ${c(first, 'cz')} / FAN ${c(first, 'fn')} / SCR ${c(first, 'sc')}, shots on goal DK ${c(sog, 'dk')} / FD ${c(sog, 'fd')} / CZ ${c(sog, 'cz')} / FAN ${c(sog, 'fn')} / SCR ${c(sog, 'sc')}`);
-              } catch (err) { console.log(`::warning::${e.away_team} @ ${e.home_team}: ${err.message}`); }
-            }
-            const out = { source: 'DraftKings, FanDuel, Caesars, Fanatics and theScore Bet (Pinnacle as a sharp reference) via The Odds API', updated: new Date().toISOString(), remaining, games };
-            fs.writeFileSync('props.json', JSON.stringify(out));
-            console.log(`Saved ${games.reduce((s, g) => s + g.players.length, 0)} player prices for ${games.length} games.`);
-          })().catch(err => { console.log('::error::' + err.message); process.exit(1); });
-          EOF
+          node -e "require('fs').writeFileSync('props.json', JSON.stringify({ source: 'Odds turned off (The Odds API is no longer used)', oddsOff: true, updated: new Date().toISOString(), games: [] }))"
+          echo "Sportsbook odds are turned off: no Odds API calls."
 
       - name: Fetch Post Hockey skater ratings
         continue-on-error: true
@@ -877,7 +781,7 @@ jobs:
             if (gmOK) { const M = T.GM.model; snap.gm = { n: M.nRows, test: M.nTest, acc: +M.sKeep.acc.toFixed(4), ll: +M.sKeep.ll.toFixed(4), base: +M.sBase.ll.toFixed(4), mktAcc: M.market ? +M.market.acc.toFixed(4) : null, mktLl: M.market ? +M.market.ll.toFixed(4) : null }; }
             if (gs && gs.bt) snap.gs = { n: gs.bt.n, games: T.A.filtered.length, brier: +gs.bt.brier.toFixed(5), brierBase: +gs.bt.brierBase.toFixed(5) };
             if (snap.gm || snap.gs) hist.push(snap);
-            let recs = picks.recs || []; const RM = { byKey, fByKey, sByKey, gByKey, xByKey, LF, watch0: picks.watch || [], watch: picks.watch || [] };
+            let recs = picks.recs || []; const RM = { byKey, fByKey, sByKey, gByKey, xByKey, LF, watch0: picks.watch || [], watch: picks.watch || [], oddsOff: !!(PF && PF.oddsOff) };
             try { recs = await updateRecs(T, RM, picks.recs, now); } catch (err) { log(`Recommendation log error: ${err.message}`); }
             const sent = await notifyNew({ byKey, fByKey, sByKey, gByKey, xByKey }, now, recs);
             await notifyStatus(now, { byKey, sByKey, gByKey, xByKey, sent, graded: graded + gGraded + fGraded + sGraded + xGraded });
@@ -989,6 +893,9 @@ jobs:
             for (const p of M.sByKey.values()) if (pre(p)) cur.set(`sog|${p.gid}|${p.pid}|${p.side}|${p.line}`, { m: 'sog', p, price: p.best });
             for (const p of (M.xByKey ? M.xByKey.values() : [])) if (pre(p)) cur.set(`${p.m}|${p.gid}|${p.pid || '-'}|${p.side}|${p.line}`, { m: p.m, p, price: p.best });
             for (const p of M.gByKey.values()) if (p.hw == null && pre(p)) { const h = p.side === 'h'; cur.set(`ml|${p.gid}|${p.side}`, { m: 'ml', p, price: h ? (p.bH != null ? p.bH : p.mlH) : (p.bA != null ? p.bA : p.mlA) }); }
+            // ODDS TURNED OFF (Nov 28, 2026, your call): the job no longer pulls sportsbook odds from The Odds API, so the saved prices
+            // are old. No sportsbook-priced bet is recommended (any still showing ends); the game model's moneyline uses ESPN's lines.
+            if (M.oddsOff) for (const k of [...cur.keys()]) if (!k.startsWith('ml|')) cur.delete(k);
             const snap = x => ({ t: iso, price: x.price != null ? +x.price : null, book: x.p.book || 'dk', u: x.p.u, p: Number.isFinite(x.p.p) ? (x.m === 'ml' && x.p.side === 'a' ? +(1 - x.p.p).toFixed(4) : x.p.p) : null, edge: x.p.edge });
             const pts = e => Number.isFinite(e) ? `${e > 0 ? '+' : '−'}${Math.abs(e * 100).toFixed(1)} pts` : '';
             const am = v => v == null || !Number.isFinite(+v) ? '–' : (+v > 0 ? '+' : '') + Math.round(+v);
@@ -1158,9 +1065,7 @@ jobs:
           node-version: 22
 
       - name: Record closing prices for picks starting soon
-        continue-on-error: true
-        env:
-          ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
+        continue-on-error: true   # Odds API key removed Nov 28, 2026 (odds turned off), so this skips its Odds API calls
         run: |
           git pull --quiet || true
           cat > "$RUNNER_TEMP/close.js" <<'EOF'
@@ -1573,7 +1478,7 @@ jobs:
             if (gmOK) { const M = T.GM.model; snap.gm = { n: M.nRows, test: M.nTest, acc: +M.sKeep.acc.toFixed(4), ll: +M.sKeep.ll.toFixed(4), base: +M.sBase.ll.toFixed(4), mktAcc: M.market ? +M.market.acc.toFixed(4) : null, mktLl: M.market ? +M.market.ll.toFixed(4) : null }; }
             if (gs && gs.bt) snap.gs = { n: gs.bt.n, games: T.A.filtered.length, brier: +gs.bt.brier.toFixed(5), brierBase: +gs.bt.brierBase.toFixed(5) };
             if (snap.gm || snap.gs) hist.push(snap);
-            let recs = picks.recs || []; const RM = { byKey, fByKey, sByKey, gByKey, xByKey, LF, watch0: picks.watch || [], watch: picks.watch || [] };
+            let recs = picks.recs || []; const RM = { byKey, fByKey, sByKey, gByKey, xByKey, LF, watch0: picks.watch || [], watch: picks.watch || [], oddsOff: !!(PF && PF.oddsOff) };
             try { recs = await updateRecs(T, RM, picks.recs, now); } catch (err) { log(`Recommendation log error: ${err.message}`); }
             const sent = await notifyNew({ byKey, fByKey, sByKey, gByKey, xByKey }, now, recs);
             await notifyStatus(now, { byKey, sByKey, gByKey, xByKey, sent, graded: graded + gGraded + fGraded + sGraded + xGraded });
@@ -1685,6 +1590,9 @@ jobs:
             for (const p of M.sByKey.values()) if (pre(p)) cur.set(`sog|${p.gid}|${p.pid}|${p.side}|${p.line}`, { m: 'sog', p, price: p.best });
             for (const p of (M.xByKey ? M.xByKey.values() : [])) if (pre(p)) cur.set(`${p.m}|${p.gid}|${p.pid || '-'}|${p.side}|${p.line}`, { m: p.m, p, price: p.best });
             for (const p of M.gByKey.values()) if (p.hw == null && pre(p)) { const h = p.side === 'h'; cur.set(`ml|${p.gid}|${p.side}`, { m: 'ml', p, price: h ? (p.bH != null ? p.bH : p.mlH) : (p.bA != null ? p.bA : p.mlA) }); }
+            // ODDS TURNED OFF (Nov 28, 2026, your call): the job no longer pulls sportsbook odds from The Odds API, so the saved prices
+            // are old. No sportsbook-priced bet is recommended (any still showing ends); the game model's moneyline uses ESPN's lines.
+            if (M.oddsOff) for (const k of [...cur.keys()]) if (!k.startsWith('ml|')) cur.delete(k);
             const snap = x => ({ t: iso, price: x.price != null ? +x.price : null, book: x.p.book || 'dk', u: x.p.u, p: Number.isFinite(x.p.p) ? (x.m === 'ml' && x.p.side === 'a' ? +(1 - x.p.p).toFixed(4) : x.p.p) : null, edge: x.p.edge });
             const pts = e => Number.isFinite(e) ? `${e > 0 ? '+' : '−'}${Math.abs(e * 100).toFixed(1)} pts` : '';
             const am = v => v == null || !Number.isFinite(+v) ? '–' : (+v > 0 ? '+' : '') + Math.round(+v);
