@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-11-28",
- "updated": "2026-11-29T01:00:19.807Z",
+ "updated": "2026-11-29T02:05:14.642Z",
  "games": [
   {
    "time": "4:00 PM ET",
@@ -2492,9 +2492,9 @@
          "pp": "PP1"
         },
         {
-         "n": "Troy Terry",
+         "n": "Beckett Sennecke",
          "pos": "W",
-         "pp": "PP2"
+         "pp": "PP1"
         }
        ]
       },
@@ -2507,13 +2507,13 @@
          "pp": "PP1"
         },
         {
-         "n": "Beckett Sennecke",
-         "pos": "W",
-         "pp": "PP1"
+         "n": "Ryan Poehling",
+         "pos": "C",
+         "pp": ""
         },
         {
-         "n": "Roger McQueen",
-         "pos": "C",
+         "n": "Judd Caulfield",
+         "pos": "W",
          "pp": "PP2"
         }
        ]
@@ -2527,9 +2527,9 @@
          "pp": ""
         },
         {
-         "n": "Judd Caulfield",
+         "n": "Sam Colangelo",
          "pos": "W",
-         "pp": "PP2"
+         "pp": ""
         },
         {
          "n": "Tim Washe",
@@ -2542,19 +2542,19 @@
        "label": "Line 4",
        "players": [
         {
-         "n": "Frank Vatrano",
+         "n": "Troy Terry",
          "pos": "W",
          "pp": "PP2"
-        },
-        {
-         "n": "Ryan Poehling",
-         "pos": "C",
-         "pp": ""
         },
         {
          "n": "Nikita Nesterenko",
          "pos": "C",
          "pp": ""
+        },
+        {
+         "n": "Roger McQueen",
+         "pos": "C",
+         "pp": "PP2"
         }
        ]
       },
@@ -2902,9 +2902,9 @@
          "pp": ""
         },
         {
-         "n": "Taylor Makar",
+         "n": "Adam Beckman",
          "pos": "W",
-         "pp": ""
+         "pp": "PP1"
         }
        ]
       },
@@ -2922,9 +2922,9 @@
          "pp": ""
         },
         {
-         "n": "Adam Beckman",
+         "n": "Taylor Makar",
          "pos": "W",
-         "pp": "PP1"
+         "pp": ""
         }
        ]
       },
@@ -3000,9 +3000,9 @@
        "label": "Line 2",
        "players": [
         {
-         "n": "Colton Dach",
+         "n": "Mathieu Joseph",
          "pos": "W",
-         "pp": "PP2"
+         "pp": ""
         },
         {
          "n": "Ryan Nugent-Hopkins",
@@ -3020,17 +3020,17 @@
        "label": "Line 3",
        "players": [
         {
+         "n": "Isaac Howard",
+         "pos": "W",
+         "pp": "PP2"
+        },
+        {
          "n": "Jason Dickinson",
          "pos": "C",
          "pp": ""
         },
         {
          "n": "Alex Formenton",
-         "pos": "W",
-         "pp": ""
-        },
-        {
-         "n": "Mathieu Joseph",
          "pos": "W",
          "pp": ""
         }
