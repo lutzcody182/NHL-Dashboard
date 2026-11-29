@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-11-28",
- "updated": "2026-11-29T00:00:19.658Z",
+ "updated": "2026-11-29T00:34:48.815Z",
  "games": [
   {
    "time": "4:00 PM ET",
@@ -1994,26 +1994,6 @@
          "pp": "PP1"
         },
         {
-         "n": "Mathew Barzal",
-         "pos": "W",
-         "pp": "PP1"
-        },
-        {
-         "n": "Simon Holmstrom",
-         "pos": "W",
-         "pp": "PP2"
-        }
-       ]
-      },
-      {
-       "label": "Line 2",
-       "players": [
-        {
-         "n": "Emil Heineman",
-         "pos": "W",
-         "pp": ""
-        },
-        {
          "n": "Brayden Schenn",
          "pos": "C",
          "pp": "PP1"
@@ -2026,27 +2006,27 @@
        ]
       },
       {
-       "label": "Line 3",
+       "label": "Line 2",
        "players": [
         {
-         "n": "Casey Cizikas",
-         "pos": "C",
+         "n": "Emil Heineman",
+         "pos": "W",
          "pp": ""
         },
         {
-         "n": "Matias Maccelli",
+         "n": "Mathew Barzal",
+         "pos": "W",
+         "pp": "PP1"
+        },
+        {
+         "n": "Simon Holmstrom",
          "pos": "W",
          "pp": "PP2"
-        },
-        {
-         "n": "Ondrej Palat",
-         "pos": "W",
-         "pp": ""
         }
        ]
       },
       {
-       "label": "Line 4",
+       "label": "Line 3",
        "players": [
         {
          "n": "Anthony Duclair",
@@ -2054,7 +2034,7 @@
          "pp": "PP2"
         },
         {
-         "n": "Calum Ritchie",
+         "n": "Matias Maccelli",
          "pos": "W",
          "pp": "PP2"
         },
@@ -2066,8 +2046,33 @@
        ]
       },
       {
+       "label": "Line 4",
+       "players": [
+        {
+         "n": "Casey Cizikas",
+         "pos": "C",
+         "pp": ""
+        },
+        {
+         "n": "Calum Ritchie",
+         "pos": "W",
+         "pp": "PP2"
+        },
+        {
+         "n": "Ondrej Palat",
+         "pos": "W",
+         "pp": ""
+        }
+       ]
+      },
+      {
        "label": "Defensive Pairs",
        "players": [
+        {
+         "n": "Logan Stanley",
+         "pos": "D",
+         "pp": ""
+        },
         {
          "n": "Matthew Schaefer",
          "pos": "D",
@@ -2075,11 +2080,6 @@
         },
         {
          "n": "Adam Pelech",
-         "pos": "D",
-         "pp": ""
-        },
-        {
-         "n": "Logan Stanley",
          "pos": "D",
          "pp": ""
         },
@@ -2130,6 +2130,11 @@
        "label": "Line 2",
        "players": [
         {
+         "n": "Cole Knuble",
+         "pos": "W",
+         "pp": ""
+        },
+        {
          "n": "Denver Barkey",
          "pos": "C",
          "pp": "PP1"
@@ -2138,11 +2143,6 @@
          "n": "Trevor Zegras",
          "pos": "W",
          "pp": "PP1"
-        },
-        {
-         "n": "Owen Tippett",
-         "pos": "W",
-         "pp": "PP2"
         }
        ]
       },
@@ -2171,11 +2171,6 @@
        "players": [
         {
          "n": "Noel Acciari",
-         "pos": "W",
-         "pp": ""
-        },
-        {
-         "n": "Cole Knuble",
          "pos": "W",
          "pp": ""
         },
@@ -2210,9 +2205,9 @@
          "pp": "PP2"
         },
         {
-         "n": "Simon Benoit",
+         "n": "Oliver Bonk",
          "pos": "D",
-         "pp": ""
+         "pp": "PP2"
         },
         {
          "n": "Nick Seeler",
@@ -2957,12 +2952,12 @@
          "pp": "PP2"
         },
         {
-         "n": "Mike Reilly",
+         "n": "Brent Burns",
          "pos": "D",
          "pp": ""
         },
         {
-         "n": "Brent Burns",
+         "n": "Noah Juulsen",
          "pos": "D",
          "pp": ""
         }
