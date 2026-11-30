@@ -475,6 +475,8 @@ div.whyg+div.whyg{margin-top:10px}div.whyh{display:flex;align-items:center;gap:6
 @keyframes readyGlow{50%{box-shadow:0 0 0 2px var(--good),0 0 30px 8px color-mix(in srgb,var(--good) 55%,transparent)}}
 @keyframes readyFlash{0%{transform:scale(1)}30%{transform:scale(1.025)}100%{transform:scale(1)}}
 @media (prefers-reduced-motion:reduce){[data-gw].ready,[data-gw].ready.flash{animation:none}}
+/* My Bets is gone (Nov 29, 2026), so the ＋ bet buttons on the prop tabs are hidden */
+[data-mybet], [data-fgbet], [data-sogbet], [data-altbet] { display: none !important; }
 </style>
 </head>
 <body>
@@ -517,9 +519,6 @@ div.whyg+div.whyg{margin-top:10px}div.whyh{display:flex;align-items:center;gap:6
       <button data-tab="luck" data-g="league">Luck Watch</button>
       <button data-tab="upsets" data-g="league">Upsets</button>
       <button data-tab="bets" data-g="league">Bet Tracker</button>
-      <button data-tab="recs" data-g="league">Recommended Bets</button>
-      <button data-tab="health" data-g="league">Model Health</button>
-      <button data-tab="mybets" data-g="league">My Bets</button>
       <button data-tab="refs" data-g="league">Referees</button>
       <button data-tab="arenas" data-g="league">Arenas</button>
       <button data-tab="model" data-g="league">Model Lab</button>
@@ -650,6 +649,8 @@ div.whyg+div.whyg{margin-top:10px}div.whyh{display:flex;align-items:center;gap:6
 <div class="tip" id="tip"></div>
 
 <script>
+const TABS_OFF = ['recs', 'health', 'mybets']; // removed Nov 29, 2026 (odds turned off): Recommended Bets, Model Health, My Bets
+
 /* ============================== utilities ============================== */
 const API = 'https://site.api.espn.com/apis/site/v2/sports/hockey/nhl';
 const API2 = 'https://site.api.espn.com/apis/v2/sports/hockey/nhl';
@@ -6661,7 +6662,7 @@ function recAsk(list) {
   m.addEventListener('click', e => { if (e.target === m || e.target.closest('[data-rsclose]')) { m.remove(); recBanner(); } });
 }
 function recBanner() {
-  const el = $('#recBanner'); if (!el) return;
+  const el = $('#recBanner'); if (!el) return; if (TABS_OFF.includes('recs')) { el.innerHTML = ''; return; }
   const BM = recBetsMap(), n = recsAll().filter(r => recNeeds(r, BM)).length;
   el.innerHTML = n && activeTab() !== 'recs' ? `<div class="rsbanner">⚠️ <b>${n} recommended bet${n === 1 ? '' : 's'}</b> ended without an answer. Did you place ${n === 1 ? 'it' : 'them'}? <button class="btn sm primary" id="rsGo">Review</button></div>` : '';
   const go = $('#rsGo'); if (go) go.onclick = () => { RS.f = 'needs'; setTab('recs'); };
@@ -6675,7 +6676,7 @@ async function recCheck() {
     recSeenUpdate(R); recBanner();
   } catch (e) {}
 }
-setTimeout(recCheck, 6000); setInterval(recCheck, 5 * 60e3);
+// recommended bets are gone, so no "did you place it?" pop-ups (was: setTimeout(recCheck, 6000); setInterval(recCheck, 5 * 60e3);)
 
 /* ============================== SYNC BETWEEN BROWSERS (private GitHub Gist) ==============================
    My Bets and your Recommended Bets answers live in each browser's own storage. With sync on, they are also kept in one
@@ -8904,6 +8905,7 @@ function renderActiveAnalytics() {
 }
 const LASTTAB = {};
 function setTab(t) {
+  if (TABS_OFF.includes(t)) t = 'scores';
   const btn = $(`#tabs button[data-tab="${t}"]`), grp = btn ? btn.dataset.g : 'today';
   $('#tabs').dataset.g = grp; LASTTAB[grp] = t;
   $$('#groups button').forEach(b => b.classList.toggle('on', b.dataset.g === grp));
@@ -8925,7 +8927,7 @@ function setTab(t) {
   window.scrollTo({ top: 0 });
 }
 $('#tabs').onclick = e => { const b = e.target.closest('button'); if (b) setTab(b.dataset.tab); };
-$('#groups').onclick = e => { const b = e.target.closest('button'); if (!b) return; const g = b.dataset.g; setTab(LASTTAB[g] || $(`#tabs button[data-g="${g}"]`).dataset.tab); };
+$('#groups').onclick = e => { const b = e.target.closest('button'); if (!b) return; const g = b.dataset.g; setTab((!TABS_OFF.includes(LASTTAB[g]) && LASTTAB[g]) || $(`#tabs button[data-g="${g}"]`).dataset.tab); };
 
 /* theme */
 (() => {
