@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-11-30",
- "updated": "2026-11-30T17:04:57.270Z",
+ "updated": "2026-11-30T18:04:46.781Z",
  "games": [
   {
    "time": "1:00 PM ET",
@@ -19,7 +19,7 @@
         {
          "n": "Fabian Zetterlund",
          "pos": "W",
-         "pp": ""
+         "pp": "PP2"
         },
         {
          "n": "Tim Stutzle",
@@ -47,9 +47,9 @@
          "pp": "PP1"
         },
         {
-         "n": "Andre Burakovsky",
+         "n": "Philip Tomasino",
          "pos": "W",
-         "pp": "PP2"
+         "pp": ""
         }
        ]
       },
@@ -87,9 +87,9 @@
          "pp": ""
         },
         {
-         "n": "Hayden Hodgson",
+         "n": "Andre Burakovsky",
          "pos": "W",
-         "pp": ""
+         "pp": "PP2"
         }
        ]
       },
@@ -109,7 +109,7 @@
         {
          "n": "Jordan Spence",
          "pos": "D",
-         "pp": "PP2"
+         "pp": ""
         },
         {
          "n": "Thomas Chabot",
@@ -178,14 +178,14 @@
        "label": "Line 3",
        "players": [
         {
+         "n": "Reid Schaefer",
+         "pos": "W",
+         "pp": ""
+        },
+        {
          "n": "Alexander Kerfoot",
          "pos": "C",
          "pp": "PP2"
-        },
-        {
-         "n": "Vitali Pinchuk",
-         "pos": "W",
-         "pp": ""
         },
         {
          "n": "Jonathan Marchessault",
@@ -1453,16 +1453,6 @@
        "label": "Defensive Pairs",
        "players": [
         {
-         "n": "Mikhail Sergachev",
-         "pos": "D",
-         "pp": "PP1"
-        },
-        {
-         "n": "Andrew Peeke",
-         "pos": "D",
-         "pp": ""
-        },
-        {
          "n": "Dmitri Simashev",
          "pos": "D",
          "pp": ""
@@ -1470,7 +1460,7 @@
         {
          "n": "MacKenzie Weegar",
          "pos": "D",
-         "pp": ""
+         "pp": "PP2"
         },
         {
          "n": "Gregor Biber",
@@ -1478,9 +1468,19 @@
          "pp": ""
         },
         {
+         "n": "Andrew Peeke",
+         "pos": "D",
+         "pp": ""
+        },
+        {
+         "n": "Nick DeSimone",
+         "pos": "D",
+         "pp": ""
+        },
+        {
          "n": "Zac Jones",
          "pos": "D",
-         "pp": "PP2"
+         "pp": "PP1"
         }
        ]
       }
