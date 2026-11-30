@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-11-30",
- "updated": "2026-11-30T19:00:28.212Z",
+ "updated": "2026-11-30T19:34:41.919Z",
  "games": [
   {
    "time": "1:00 PM ET",
@@ -1252,6 +1252,11 @@
        "label": "Line 1",
        "players": [
         {
+         "n": "Ivan Demidov",
+         "pos": "W",
+         "pp": "PP1"
+        },
+        {
          "n": "Nick Suzuki",
          "pos": "C",
          "pp": "PP1"
@@ -1260,11 +1265,6 @@
          "n": "Alex Newhook",
          "pos": "W",
          "pp": "PP2"
-        },
-        {
-         "n": "Jake Evans",
-         "pos": "W",
-         "pp": ""
         }
        ]
       },
@@ -1284,7 +1284,7 @@
         {
          "n": "Juraj Slafkovsky",
          "pos": "W",
-         "pp": "PP1"
+         "pp": "PP2"
         }
        ]
       },
@@ -1297,14 +1297,14 @@
          "pp": ""
         },
         {
-         "n": "Zachary Bolduc",
+         "n": "Alexandre Texier",
          "pos": "W",
          "pp": "PP2"
         },
         {
-         "n": "Alexandre Texier",
+         "n": "Jake Evans",
          "pos": "W",
-         "pp": "PP2"
+         "pp": ""
         }
        ]
       },
