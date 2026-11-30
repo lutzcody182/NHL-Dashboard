@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-11-30",
- "updated": "2026-11-30T16:34:46.627Z",
+ "updated": "2026-11-30T17:04:57.270Z",
  "games": [
   {
    "time": "1:00 PM ET",
@@ -313,12 +313,12 @@
         {
          "n": "Sean Monahan",
          "pos": "W",
-         "pp": ""
+         "pp": "PP2"
         },
         {
          "n": "Cole Sillinger",
          "pos": "C",
-         "pp": "PP2"
+         "pp": ""
         }
        ]
       },
@@ -957,7 +957,7 @@
         {
          "n": "Elias Salomonsson",
          "pos": "D",
-         "pp": "PP2"
+         "pp": ""
         },
         {
          "n": "Josh Morrissey",
@@ -1023,19 +1023,19 @@
        "label": "Line 2",
        "players": [
         {
-         "n": "Cole Knuble",
-         "pos": "W",
-         "pp": ""
-        },
-        {
          "n": "Denver Barkey",
          "pos": "C",
          "pp": "PP1"
         },
         {
-         "n": "Trevor Zegras",
+         "n": "Porter Martone",
          "pos": "W",
          "pp": "PP1"
+        },
+        {
+         "n": "Owen Tippett",
+         "pos": "W",
+         "pp": "PP2"
         }
        ]
       },
@@ -1048,13 +1048,13 @@
          "pp": "PP1"
         },
         {
-         "n": "Porter Martone",
-         "pos": "W",
-         "pp": "PP1"
-        },
-        {
          "n": "Noah Cates",
          "pos": "C",
+         "pp": ""
+        },
+        {
+         "n": "Michael Bunting",
+         "pos": "W",
          "pp": ""
         }
        ]
@@ -1068,9 +1068,9 @@
          "pp": ""
         },
         {
-         "n": "Michael Bunting",
+         "n": "Trevor Zegras",
          "pos": "W",
-         "pp": ""
+         "pp": "PP1"
         },
         {
          "n": "Sean Couturier",
