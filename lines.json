@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-11-30",
- "updated": "2026-11-30T19:34:41.919Z",
+ "updated": "2026-11-30T23:34:46.701Z",
  "games": [
   {
    "time": "1:00 PM ET",
@@ -535,14 +535,14 @@
          "pp": "PP2"
         },
         {
-         "n": "Logan Stankoven",
-         "pos": "C",
-         "pp": "PP2"
-        },
-        {
          "n": "Jackson Blake",
          "pos": "W",
          "pp": "PP1"
+        },
+        {
+         "n": "Mark Jankowski",
+         "pos": "C",
+         "pp": "PP2"
         }
        ]
       },
@@ -575,14 +575,14 @@
          "pp": ""
         },
         {
+         "n": "Jesperi Kotkaniemi",
+         "pos": "W",
+         "pp": "PP2"
+        },
+        {
          "n": "Nicolas Deslauriers",
          "pos": "W",
          "pp": ""
-        },
-        {
-         "n": "Mark Jankowski",
-         "pos": "C",
-         "pp": "PP2"
         }
        ]
       },
