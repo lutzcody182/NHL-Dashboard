@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-11-30",
- "updated": "2026-11-30T13:00:24.585Z",
+ "updated": "2026-11-30T16:04:56.645Z",
  "games": [
   {
    "time": "1:00 PM ET",
@@ -392,12 +392,12 @@
          "pp": "PP1"
         },
         {
-         "n": "Avery Hayes",
+         "n": "Bryan Rust",
          "pos": "W",
-         "pp": ""
+         "pp": "PP1"
         },
         {
-         "n": "Tommy Novak",
+         "n": "Rickard Rakell",
          "pos": "W",
          "pp": "PP1"
         }
@@ -407,19 +407,19 @@
        "label": "Line 2",
        "players": [
         {
-         "n": "Justin Brazeau",
-         "pos": "W",
-         "pp": "PP2"
-        },
-        {
          "n": "Ben Kindel",
          "pos": "C",
-         "pp": "PP1"
+         "pp": "PP2"
         },
         {
          "n": "Evgeni Malkin",
          "pos": "W",
          "pp": "PP1"
+        },
+        {
+         "n": "Tommy Novak",
+         "pos": "W",
+         "pp": "PP2"
         }
        ]
       },
@@ -625,15 +625,15 @@
     },
     {
      "team": "New York Rangers",
-     "goalie": "Dylan Garand",
+     "goalie": "Joonas Korpisalo",
      "groups": [
       {
        "label": "Line 1",
        "players": [
         {
-         "n": "Tye Kartye",
+         "n": "Will Cuylle",
          "pos": "W",
-         "pp": "PP1"
+         "pp": "PP2"
         },
         {
          "n": "Mika Zibanejad",
@@ -641,8 +641,8 @@
          "pp": "PP1"
         },
         {
-         "n": "J.T. Miller",
-         "pos": "C",
+         "n": "Pavel Dorofeyev",
+         "pos": "W",
          "pp": "PP1"
         }
        ]
@@ -651,19 +651,19 @@
        "label": "Line 2",
        "players": [
         {
-         "n": "Will Cuylle",
-         "pos": "W",
-         "pp": "PP2"
-        },
-        {
          "n": "Alexis Lafreniere",
          "pos": "W",
          "pp": "PP1"
         },
         {
-         "n": "Max Sasson",
+         "n": "Tye Kartye",
+         "pos": "W",
+         "pp": "PP2"
+        },
+        {
+         "n": "J.T. Miller",
          "pos": "C",
-         "pp": ""
+         "pp": "PP1"
         }
        ]
       },
@@ -678,7 +678,7 @@
         {
          "n": "Eeli Tolvanen",
          "pos": "W",
-         "pp": "PP2"
+         "pp": ""
         },
         {
          "n": "Jaroslav Chmelar",
@@ -691,13 +691,13 @@
        "label": "Line 4",
        "players": [
         {
-         "n": "Matt Rempe",
-         "pos": "W",
+         "n": "Max Sasson",
+         "pos": "C",
          "pp": ""
         },
         {
-         "n": "Glenn Gawdin",
-         "pos": "C",
+         "n": "Matt Rempe",
+         "pos": "W",
          "pp": ""
         },
         {
@@ -910,9 +910,9 @@
          "pp": "PP1"
         },
         {
-         "n": "Brayden Yager",
+         "n": "Morgan Barron",
          "pos": "C",
-         "pp": "PP2"
+         "pp": ""
         }
        ]
       },
@@ -940,14 +940,9 @@
        "label": "Line 4",
        "players": [
         {
-         "n": "Nino Niederreiter",
-         "pos": "W",
-         "pp": ""
-        },
-        {
-         "n": "Morgan Barron",
+         "n": "Brayden Yager",
          "pos": "C",
-         "pp": ""
+         "pp": "PP2"
         },
         {
          "n": "Cole Koepke",
@@ -985,7 +980,7 @@
          "pp": ""
         },
         {
-         "n": "Haydn Fleury",
+         "n": "Henry Thrun",
          "pos": "D",
          "pp": ""
         }
@@ -1129,8 +1124,8 @@
        "label": "Line 1",
        "players": [
         {
-         "n": "Easton Cowan",
-         "pos": "W",
+         "n": "Nick Paul",
+         "pos": "C",
          "pp": "PP2"
         },
         {
@@ -1149,19 +1144,19 @@
        "label": "Line 2",
        "players": [
         {
-         "n": "Nick Paul",
-         "pos": "C",
-         "pp": "PP2"
-        },
-        {
-         "n": "Kirill Marchenko",
-         "pos": "W",
-         "pp": "PP1"
-        },
-        {
          "n": "William Nylander",
          "pos": "W",
          "pp": "PP2"
+        },
+        {
+         "n": "Easton Cowan",
+         "pos": "W",
+         "pp": "PP2"
+        },
+        {
+         "n": "John Tavares",
+         "pos": "W",
+         "pp": "PP1"
         }
        ]
       },
@@ -1179,7 +1174,7 @@
          "pp": "PP1"
         },
         {
-         "n": "John Tavares",
+         "n": "Kirill Marchenko",
          "pos": "W",
          "pp": "PP1"
         }
@@ -1199,7 +1194,7 @@
          "pp": ""
         },
         {
-         "n": "Aatu Raty",
+         "n": "Dakota Joshua",
          "pos": "W",
          "pp": ""
         }
