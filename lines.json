@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-01",
- "updated": "2026-12-01T17:00:34.627Z",
+ "updated": "2026-12-01T19:04:42.438Z",
  "games": [
   {
    "time": "7:00 PM ET",
@@ -618,11 +618,6 @@
          "n": "Luke Schenn",
          "pos": "D",
          "pp": ""
-        },
-        {
-         "n": "Elias Nils Pettersson",
-         "pos": "D",
-         "pp": ""
         }
        ]
       }
@@ -1007,7 +1002,7 @@
    "teams": [
     {
      "team": "Colorado Avalanche",
-     "goalie": "Scott Wedgewood",
+     "goalie": "Mackenzie Blackwood",
      "groups": [
       {
        "label": "Line 1",
@@ -2124,7 +2119,7 @@
     },
     {
      "team": "Anaheim Ducks",
-     "goalie": "Lukas Dostal",
+     "goalie": "Laurent Brossoit",
      "groups": [
       {
        "label": "Line 1",
