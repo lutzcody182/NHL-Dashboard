@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-01",
- "updated": "2026-12-01T13:04:36.055Z",
+ "updated": "2026-12-01T16:30:20.459Z",
  "games": [
   {
    "time": "7:00 PM ET",
@@ -452,14 +452,14 @@
          "pp": ""
         },
         {
+         "n": "Mitchell Chaffee",
+         "pos": "W",
+         "pp": ""
+        },
+        {
          "n": "Ondrej Palat",
          "pos": "W",
          "pp": "PP2"
-        },
-        {
-         "n": "Pierre Engvall",
-         "pos": "W",
-         "pp": ""
         }
        ]
       },
@@ -1214,7 +1214,7 @@
        "label": "Defensive Pairs",
        "players": [
         {
-         "n": "Will Borgen",
+         "n": "Jonathan Aspirot",
          "pos": "D",
          "pp": ""
         },
@@ -1224,7 +1224,7 @@
          "pp": "PP1"
         },
         {
-         "n": "Connor Clifton",
+         "n": "Will Borgen",
          "pos": "D",
          "pp": ""
         },
