@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-01",
- "updated": "2026-12-01T16:30:20.459Z",
+ "updated": "2026-12-01T17:00:34.627Z",
  "games": [
   {
    "time": "7:00 PM ET",
@@ -11,7 +11,7 @@
    "teams": [
     {
      "team": "Calgary Flames",
-     "goalie": "Dustin Wolf",
+     "goalie": "Devin Cooley",
      "groups": [
       {
        "label": "Line 1",
@@ -208,7 +208,7 @@
          "pp": ""
         },
         {
-         "n": "Mason Appleton",
+         "n": "Carter Mazur",
          "pos": "W",
          "pp": ""
         }
@@ -509,7 +509,7 @@
    "teams": [
     {
      "team": "Vancouver Canucks",
-     "goalie": "Leevi Merilainen",
+     "goalie": "Kevin Lankinen",
      "groups": [
       {
        "label": "Line 1",
@@ -716,14 +716,14 @@
        "label": "Defensive Pairs",
        "players": [
         {
-         "n": "Matt Roy",
+         "n": "Justin Holl",
          "pos": "D",
          "pp": ""
         },
         {
-         "n": "Vincent Desharnais",
+         "n": "Matt Roy",
          "pos": "D",
-         "pp": ""
+         "pp": "PP2"
         },
         {
          "n": "Timothy Liljegren",
