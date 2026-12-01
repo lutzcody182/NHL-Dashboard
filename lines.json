@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-01",
- "updated": "2026-12-01T19:04:42.438Z",
+ "updated": "2026-12-01T19:34:51.124Z",
  "games": [
   {
    "time": "7:00 PM ET",
@@ -718,7 +718,7 @@
         {
          "n": "Matt Roy",
          "pos": "D",
-         "pp": "PP2"
+         "pp": ""
         },
         {
          "n": "Timothy Liljegren",
@@ -1506,6 +1506,11 @@
        "label": "Line 1",
        "players": [
         {
+         "n": "Justin Hryckowian",
+         "pos": "C",
+         "pp": "PP2"
+        },
+        {
          "n": "Wyatt Johnston",
          "pos": "C",
          "pp": "PP1"
@@ -1514,11 +1519,6 @@
          "n": "Mikko Rantanen",
          "pos": "W",
          "pp": "PP1"
-        },
-        {
-         "n": "Sam Steel",
-         "pos": "W",
-         "pp": ""
         }
        ]
       },
@@ -1551,9 +1551,9 @@
          "pp": "PP2"
         },
         {
-         "n": "Justin Hryckowian",
-         "pos": "C",
-         "pp": "PP2"
+         "n": "Sam Steel",
+         "pos": "W",
+         "pp": ""
         },
         {
          "n": "Jamie Benn",
@@ -1941,8 +1941,8 @@
          "pp": "PP2"
         },
         {
-         "n": "Alex Turcotte",
-         "pos": "C",
+         "n": "Scott Laughton",
+         "pos": "W",
          "pp": ""
         },
         {
@@ -2190,13 +2190,13 @@
          "pp": ""
         },
         {
-         "n": "Nikita Nesterenko",
+         "n": "Sam Colangelo",
          "pos": "W",
          "pp": ""
         },
         {
-         "n": "Roger McQueen",
-         "pos": "C",
+         "n": "Nikita Nesterenko",
+         "pos": "W",
          "pp": "PP2"
         }
        ]
