@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-01",
- "updated": "2026-12-01T21:35:02.445Z",
+ "updated": "2026-12-02T00:00:22.428Z",
  "games": [
   {
    "time": "7:00 PM ET",
@@ -271,9 +271,9 @@
          "pp": "PP1"
         },
         {
-         "n": "Carter Verhaeghe",
+         "n": "Brady Tkachuk",
          "pos": "W",
-         "pp": "PP2"
+         "pp": "PP1"
         },
         {
          "n": "Sam Reinhart",
@@ -286,9 +286,9 @@
        "label": "Line 2",
        "players": [
         {
-         "n": "Brady Tkachuk",
+         "n": "Carter Verhaeghe",
          "pos": "W",
-         "pp": "PP1"
+         "pp": "PP2"
         },
         {
          "n": "Sam Bennett",
@@ -595,9 +595,9 @@
        "label": "Defensive Pairs",
        "players": [
         {
-         "n": "Zeev Buium",
+         "n": "Luke Schenn",
          "pos": "D",
-         "pp": "PP2"
+         "pp": ""
         },
         {
          "n": "Filip Hronek",
@@ -607,7 +607,7 @@
         {
          "n": "Tom Willander",
          "pos": "D",
-         "pp": ""
+         "pp": "PP2"
         },
         {
          "n": "Jamie Oleksiak",
@@ -615,7 +615,7 @@
          "pp": ""
         },
         {
-         "n": "Luke Schenn",
+         "n": "Cameron Crotty",
          "pos": "D",
          "pp": ""
         }
@@ -711,22 +711,12 @@
        "label": "Defensive Pairs",
        "players": [
         {
-         "n": "Justin Holl",
+         "n": "Martin Fehervary",
          "pos": "D",
          "pp": ""
         },
         {
          "n": "Matt Roy",
-         "pos": "D",
-         "pp": ""
-        },
-        {
-         "n": "Timothy Liljegren",
-         "pos": "D",
-         "pp": ""
-        },
-        {
-         "n": "Martin Fehervary",
          "pos": "D",
          "pp": ""
         },
@@ -739,6 +729,16 @@
          "n": "Cole Hutson",
          "pos": "D",
          "pp": "PP1"
+        },
+        {
+         "n": "Justin Holl",
+         "pos": "D",
+         "pp": ""
+        },
+        {
+         "n": "Timothy Liljegren",
+         "pos": "D",
+         "pp": ""
         }
        ]
       }
@@ -804,12 +804,12 @@
          "pp": "PP2"
         },
         {
-         "n": "Will Smith",
-         "pos": "W",
-         "pp": "PP2"
+         "n": "Ty Dellandrea",
+         "pos": "C",
+         "pp": ""
         },
         {
-         "n": "Adam Gaudette",
+         "n": "Will Smith",
          "pos": "W",
          "pp": "PP2"
         }
@@ -819,14 +819,14 @@
        "label": "Line 4",
        "players": [
         {
-         "n": "Barclay Goodrow",
-         "pos": "W",
-         "pp": ""
-        },
-        {
          "n": "Zack Ostapchuk",
          "pos": "C",
          "pp": ""
+        },
+        {
+         "n": "Adam Gaudette",
+         "pos": "W",
+         "pp": "PP2"
         },
         {
          "n": "Cam Lund",
@@ -864,7 +864,7 @@
          "pp": "PP1"
         },
         {
-         "n": "Eric Pohlkamp",
+         "n": "Luca Cagnoni",
          "pos": "D",
          "pp": "PP2"
         }
