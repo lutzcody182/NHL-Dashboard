@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-02",
- "updated": "2026-12-02T17:34:43.018Z",
+ "updated": "2026-12-02T18:04:36.202Z",
  "games": [
   {
    "time": "7:30 PM ET",
@@ -646,12 +646,12 @@
          "pp": "PP1"
         },
         {
-         "n": "Barrett Hayton",
-         "pos": "C",
+         "n": "Anders Lee",
+         "pos": "W",
          "pp": "PP2"
         },
         {
-         "n": "Anders Lee",
+         "n": "Logan Cooley",
          "pos": "W",
          "pp": "PP1"
         }
@@ -661,14 +661,14 @@
        "label": "Line 3",
        "players": [
         {
-         "n": "Kailer Yamamoto",
-         "pos": "W",
+         "n": "Barrett Hayton",
+         "pos": "C",
          "pp": "PP2"
         },
         {
-         "n": "Yegor Borikov",
+         "n": "Daniil But",
          "pos": "W",
-         "pp": "PP2"
+         "pp": ""
         },
         {
          "n": "Jack McBain",
@@ -684,6 +684,11 @@
          "n": "Liam O'Brien",
          "pos": "W",
          "pp": ""
+        },
+        {
+         "n": "Yegor Borikov",
+         "pos": "W",
+         "pp": "PP2"
         },
         {
          "n": "Kevin Stenlund",
