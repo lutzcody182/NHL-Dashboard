@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-01",
- "updated": "2026-12-02T00:00:22.428Z",
+ "updated": "2026-12-02T01:04:46.796Z",
  "games": [
   {
    "time": "7:00 PM ET",
@@ -595,24 +595,24 @@
        "label": "Defensive Pairs",
        "players": [
         {
-         "n": "Luke Schenn",
-         "pos": "D",
-         "pp": ""
-        },
-        {
          "n": "Filip Hronek",
          "pos": "D",
          "pp": "PP1"
         },
         {
-         "n": "Tom Willander",
-         "pos": "D",
-         "pp": "PP2"
-        },
-        {
          "n": "Jamie Oleksiak",
          "pos": "D",
          "pp": ""
+        },
+        {
+         "n": "Luke Schenn",
+         "pos": "D",
+         "pp": ""
+        },
+        {
+         "n": "Tom Willander",
+         "pos": "D",
+         "pp": "PP2"
         },
         {
          "n": "Cameron Crotty",
@@ -1398,7 +1398,7 @@
        "label": "Line 2",
        "players": [
         {
-         "n": "Isaac Howard",
+         "n": "Colton Dach",
          "pos": "W",
          "pp": "PP2"
         },
@@ -1418,7 +1418,7 @@
        "label": "Line 3",
        "players": [
         {
-         "n": "Jason Dickinson",
+         "n": "Owen Michaels",
          "pos": "C",
          "pp": ""
         },
@@ -1438,19 +1438,14 @@
        "label": "Line 4",
        "players": [
         {
-         "n": "Trent Frederic",
+         "n": "Isaac Howard",
          "pos": "W",
          "pp": "PP2"
         },
         {
-         "n": "Owen Michaels",
-         "pos": "C",
-         "pp": ""
-        },
-        {
-         "n": "Max Jones",
+         "n": "Trent Frederic",
          "pos": "W",
-         "pp": ""
+         "pp": "PP2"
         }
        ]
       },
@@ -1460,7 +1455,7 @@
         {
          "n": "Mattias Ekholm",
          "pos": "D",
-         "pp": "PP2"
+         "pp": ""
         },
         {
          "n": "Evan Bouchard",
