@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-02",
- "updated": "2026-12-03T00:34:44.415Z",
+ "updated": "2026-12-03T02:30:17.271Z",
  "games": [
   {
    "time": "7:30 PM ET",
@@ -417,11 +417,6 @@
        "label": "Line 3",
        "players": [
         {
-         "n": "Otto Stenberg",
-         "pos": "W",
-         "pp": ""
-        },
-        {
          "n": "Aleksanteri Kaskimaki",
          "pos": "W",
          "pp": ""
@@ -429,6 +424,11 @@
         {
          "n": "Jonatan Berggren",
          "pos": "W",
+         "pp": "PP2"
+        },
+        {
+         "n": "Pavel Buchnevich",
+         "pos": "C",
          "pp": "PP2"
         }
        ]
@@ -656,14 +656,14 @@
        "label": "Line 3",
        "players": [
         {
+         "n": "Kailer Yamamoto",
+         "pos": "W",
+         "pp": ""
+        },
+        {
          "n": "Barrett Hayton",
          "pos": "C",
          "pp": "PP2"
-        },
-        {
-         "n": "Daniil But",
-         "pos": "W",
-         "pp": ""
         },
         {
          "n": "Jack McBain",
@@ -675,11 +675,6 @@
       {
        "label": "Line 4",
        "players": [
-        {
-         "n": "Liam O'Brien",
-         "pos": "W",
-         "pp": ""
-        },
         {
          "n": "Yegor Borikov",
          "pos": "W",
