@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-03",
- "updated": "2026-12-03T21:00:24.038Z",
+ "updated": "2026-12-03T22:34:50.109Z",
  "games": [
   {
    "time": "7:00 PM ET",
@@ -2556,6 +2556,11 @@
       {
        "label": "Line 4",
        "players": [
+        {
+         "n": "Liam O'Brien",
+         "pos": "W",
+         "pp": ""
+        },
         {
          "n": "Yegor Borikov",
          "pos": "W",
