@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-03",
- "updated": "2026-12-03T18:34:40.447Z",
+ "updated": "2026-12-03T19:04:46.248Z",
  "games": [
   {
    "time": "7:00 PM ET",
@@ -2099,12 +2099,12 @@
          "pp": "PP1"
         },
         {
-         "n": "Justin Holl",
+         "n": "Timothy Liljegren",
          "pos": "D",
          "pp": ""
         },
         {
-         "n": "Timothy Liljegren",
+         "n": "Vincent Desharnais",
          "pos": "D",
          "pp": ""
         }
@@ -2188,6 +2188,11 @@
          "n": "Trent Frederic",
          "pos": "C",
          "pp": "PP2"
+        },
+        {
+         "n": "Owen Michaels",
+         "pos": "C",
+         "pp": ""
         }
        ]
       },
