@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-03",
- "updated": "2026-12-03T22:34:50.109Z",
+ "updated": "2026-12-03T23:30:18.073Z",
  "games": [
   {
    "time": "7:00 PM ET",
@@ -165,7 +165,7 @@
         {
          "n": "Tye Kartye",
          "pos": "W",
-         "pp": "PP2"
+         "pp": ""
         },
         {
          "n": "J.T. Miller",
@@ -185,7 +185,7 @@
         {
          "n": "Eeli Tolvanen",
          "pos": "W",
-         "pp": ""
+         "pp": "PP2"
         },
         {
          "n": "Jaroslav Chmelar",
@@ -882,7 +882,7 @@
         {
          "n": "Nick Paul",
          "pos": "W",
-         "pp": "PP2"
+         "pp": ""
         },
         {
          "n": "Jack Roslovic",
@@ -982,7 +982,7 @@
         {
          "n": "Oliver Ekman-Larsson",
          "pos": "D",
-         "pp": ""
+         "pp": "PP2"
         },
         {
          "n": "Dakota Mermis",
