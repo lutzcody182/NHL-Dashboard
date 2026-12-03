@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-03",
- "updated": "2026-12-03T16:35:06.090Z",
+ "updated": "2026-12-03T17:03:55.754Z",
  "games": [
   {
    "time": "7:00 PM ET",
@@ -119,12 +119,12 @@
         {
          "n": "Dmitry Orlov",
          "pos": "D",
-         "pp": "PP1"
+         "pp": "PP2"
         },
         {
          "n": "Luca Cagnoni",
          "pos": "D",
-         "pp": "PP2"
+         "pp": "PP1"
         }
        ]
       }
@@ -260,7 +260,7 @@
    "teams": [
     {
      "team": "Columbus Blue Jackets",
-     "goalie": "Cam Talbot",
+     "goalie": "Jet Greaves",
      "groups": [
       {
        "label": "Line 1",
@@ -1020,7 +1020,7 @@
         {
          "n": "Timo Meier",
          "pos": "W",
-         "pp": "PP2"
+         "pp": "PP1"
         },
         {
          "n": "Jack Hughes",
@@ -1035,7 +1035,7 @@
         {
          "n": "Luke Evangelista",
          "pos": "W",
-         "pp": "PP1"
+         "pp": "PP2"
         },
         {
          "n": "Nico Hischier",
@@ -1053,26 +1053,6 @@
        "label": "Line 3",
        "players": [
         {
-         "n": "Amadeus Lombardi",
-         "pos": "W",
-         "pp": ""
-        },
-        {
-         "n": "Evan Rodrigues",
-         "pos": "C",
-         "pp": "PP2"
-        },
-        {
-         "n": "Stefan Noesen",
-         "pos": "W",
-         "pp": "PP2"
-        }
-       ]
-      },
-      {
-       "label": "Line 4",
-       "players": [
-        {
          "n": "Jesper Boqvist",
          "pos": "W",
          "pp": ""
@@ -1083,9 +1063,29 @@
          "pp": ""
         },
         {
+         "n": "Evan Rodrigues",
+         "pos": "C",
+         "pp": "PP2"
+        }
+       ]
+      },
+      {
+       "label": "Line 4",
+       "players": [
+        {
+         "n": "Amadeus Lombardi",
+         "pos": "W",
+         "pp": ""
+        },
+        {
          "n": "Lenni Hameenaho",
          "pos": "W",
          "pp": ""
+        },
+        {
+         "n": "Stefan Noesen",
+         "pos": "W",
+         "pp": "PP2"
         }
        ]
       },
@@ -1342,7 +1342,7 @@
        "label": "Defensive Pairs",
        "players": [
         {
-         "n": "Logan Stanley",
+         "n": "Ben Hutton",
          "pos": "D",
          "pp": ""
         },
@@ -1357,19 +1357,19 @@
          "pp": ""
         },
         {
-         "n": "Matthew Kessel",
-         "pos": "D",
-         "pp": ""
-        },
-        {
-         "n": "Ben Hutton",
-         "pos": "D",
-         "pp": ""
-        },
-        {
          "n": "Tony DeAngelo",
          "pos": "D",
          "pp": "PP2"
+        },
+        {
+         "n": "Logan Stanley",
+         "pos": "D",
+         "pp": ""
+        },
+        {
+         "n": "Matthew Kessel",
+         "pos": "D",
+         "pp": ""
         }
        ]
       }
@@ -1891,9 +1891,9 @@
          "pp": "PP1"
         },
         {
-         "n": "Yegor Sharangovich",
+         "n": "Joel Farabee",
          "pos": "W",
-         "pp": "PP2"
+         "pp": "PP1"
         }
        ]
       },
@@ -1901,17 +1901,17 @@
        "label": "Line 2",
        "players": [
         {
-         "n": "Martin Pospisil",
-         "pos": "C",
-         "pp": ""
+         "n": "Adam Klapka",
+         "pos": "W",
+         "pp": "PP2"
         },
         {
-         "n": "Joel Farabee",
-         "pos": "W",
+         "n": "Morgan Frost",
+         "pos": "C",
          "pp": "PP1"
         },
         {
-         "n": "Ryan Strome",
+         "n": "Yegor Sharangovich",
          "pos": "W",
          "pp": "PP2"
         }
@@ -1926,14 +1926,14 @@
          "pp": "PP1"
         },
         {
-         "n": "Adam Klapka",
-         "pos": "W",
-         "pp": "PP2"
+         "n": "Martin Pospisil",
+         "pos": "C",
+         "pp": ""
         },
         {
-         "n": "Morgan Frost",
-         "pos": "C",
-         "pp": "PP1"
+         "n": "Ryan Strome",
+         "pos": "W",
+         "pp": "PP2"
         }
        ]
       },
