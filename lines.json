@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-03",
- "updated": "2026-12-03T17:03:55.754Z",
+ "updated": "2026-12-03T18:00:31.826Z",
  "games": [
   {
    "time": "7:00 PM ET",
@@ -509,7 +509,7 @@
    "teams": [
     {
      "team": "Colorado Avalanche",
-     "goalie": "Mackenzie Blackwood",
+     "goalie": "Scott Wedgewood",
      "groups": [
       {
        "label": "Line 1",
@@ -555,26 +555,6 @@
        "label": "Line 3",
        "players": [
         {
-         "n": "Jaden Schwartz",
-         "pos": "W",
-         "pp": "PP2"
-        },
-        {
-         "n": "Fedor Svechkov",
-         "pos": "C",
-         "pp": ""
-        },
-        {
-         "n": "Adam Beckman",
-         "pos": "W",
-         "pp": "PP1"
-        }
-       ]
-      },
-      {
-       "label": "Line 4",
-       "players": [
-        {
          "n": "Logan O'Connor",
          "pos": "W",
          "pp": ""
@@ -588,6 +568,21 @@
          "n": "Taylor Makar",
          "pos": "W",
          "pp": ""
+        }
+       ]
+      },
+      {
+       "label": "Line 4",
+       "players": [
+        {
+         "n": "Jaden Schwartz",
+         "pos": "W",
+         "pp": "PP1"
+        },
+        {
+         "n": "Adam Beckman",
+         "pos": "W",
+         "pp": "PP2"
         }
        ]
       },
@@ -1516,9 +1511,9 @@
          "pp": "PP1"
         },
         {
-         "n": "Teuvo Teravainen",
+         "n": "Tyler Bertuzzi",
          "pos": "W",
-         "pp": "PP2"
+         "pp": "PP1"
         },
         {
          "n": "Anton Frondell",
@@ -1551,19 +1546,19 @@
        "label": "Line 3",
        "players": [
         {
-         "n": "Dillon Boucher",
-         "pos": "W",
-         "pp": ""
-        },
-        {
          "n": "Jordan Greenway",
          "pos": "W",
          "pp": ""
         },
         {
+         "n": "Teuvo Teravainen",
+         "pos": "W",
+         "pp": "PP2"
+        },
+        {
          "n": "Ryan Greene",
          "pos": "C",
-         "pp": "PP1"
+         "pp": "PP2"
         }
        ]
       },
@@ -1583,7 +1578,7 @@
         {
          "n": "Andrew Mangiapane",
          "pos": "W",
-         "pp": "PP2"
+         "pp": ""
         }
        ]
       },
@@ -1601,11 +1596,6 @@
          "pp": "PP1"
         },
         {
-         "n": "Artyom Levshunov",
-         "pos": "D",
-         "pp": "PP2"
-        },
-        {
          "n": "Ian Cole",
          "pos": "D",
          "pp": ""
@@ -1614,6 +1604,11 @@
          "n": "Wyatt Kaiser",
          "pos": "D",
          "pp": ""
+        },
+        {
+         "n": "Artyom Levshunov",
+         "pos": "D",
+         "pp": "PP2"
         },
         {
          "n": "Ethan Del Mastro",
@@ -1754,7 +1749,7 @@
    "teams": [
     {
      "team": "Buffalo Sabres",
-     "goalie": "Alex Lyon",
+     "goalie": "Ukko-Pekka Luukkonen",
      "groups": [
       {
        "label": "Line 1",
@@ -1942,11 +1937,6 @@
        "players": [
         {
          "n": "Maxim Tsyplakov",
-         "pos": "W",
-         "pp": ""
-        },
-        {
-         "n": "Aydar Suniev",
          "pos": "W",
          "pp": "PP2"
         },
@@ -2170,7 +2160,7 @@
        "label": "Line 3",
        "players": [
         {
-         "n": "Owen Michaels",
+         "n": "Jason Dickinson",
          "pos": "C",
          "pp": ""
         },
