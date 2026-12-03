@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-03",
- "updated": "2026-12-03T16:04:47.071Z",
+ "updated": "2026-12-03T16:35:06.090Z",
  "games": [
   {
    "time": "7:00 PM ET",
@@ -17,14 +17,14 @@
        "label": "Line 1",
        "players": [
         {
-         "n": "Collin Graf",
-         "pos": "W",
-         "pp": ""
-        },
-        {
          "n": "Ivar Stenberg",
          "pos": "W",
          "pp": "PP1"
+        },
+        {
+         "n": "Will Smith",
+         "pos": "W",
+         "pp": "PP2"
         },
         {
          "n": "Macklin Celebrini",
@@ -42,14 +42,14 @@
          "pp": "PP1"
         },
         {
+         "n": "Collin Graf",
+         "pos": "W",
+         "pp": ""
+        },
+        {
          "n": "Tyler Toffoli",
          "pos": "W",
          "pp": "PP1"
-        },
-        {
-         "n": "Michael Misa",
-         "pos": "W",
-         "pp": "PP2"
         }
        ]
       },
@@ -67,7 +67,7 @@
          "pp": ""
         },
         {
-         "n": "Will Smith",
+         "n": "Michael Misa",
          "pos": "W",
          "pp": "PP2"
         }
@@ -77,6 +77,11 @@
        "label": "Line 4",
        "players": [
         {
+         "n": "Barclay Goodrow",
+         "pos": "W",
+         "pp": ""
+        },
+        {
          "n": "Zack Ostapchuk",
          "pos": "C",
          "pp": ""
@@ -85,11 +90,6 @@
          "n": "Adam Gaudette",
          "pos": "W",
          "pp": "PP2"
-        },
-        {
-         "n": "Cam Lund",
-         "pos": "W",
-         "pp": ""
         }
        ]
       },
@@ -1159,14 +1159,14 @@
          "pp": "PP1"
         },
         {
+         "n": "Warren Foegele",
+         "pos": "W",
+         "pp": ""
+        },
+        {
          "n": "Shane Pinto",
          "pos": "C",
          "pp": "PP2"
-        },
-        {
-         "n": "Philip Tomasino",
-         "pos": "W",
-         "pp": ""
         }
        ]
       },
