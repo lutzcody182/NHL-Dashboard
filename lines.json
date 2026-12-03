@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-03",
- "updated": "2026-12-03T19:04:46.248Z",
+ "updated": "2026-12-03T20:05:07.887Z",
  "games": [
   {
    "time": "7:00 PM ET",
@@ -2242,7 +2242,7 @@
    "teams": [
     {
      "team": "Dallas Stars",
-     "goalie": "Jake Oettinger",
+     "goalie": "Casey DeSmith",
      "groups": [
       {
        "label": "Line 1",
@@ -2793,7 +2793,7 @@
         {
          "n": "Michael McCarron",
          "pos": "C",
-         "pp": ""
+         "pp": "PP2"
         }
        ]
       },
@@ -2823,7 +2823,17 @@
         {
          "n": "Brock Faber",
          "pos": "D",
+         "pp": "PP2"
+        },
+        {
+         "n": "Quinn Hughes",
+         "pos": "D",
          "pp": "PP1"
+        },
+        {
+         "n": "Jared Spurgeon",
+         "pos": "D",
+         "pp": ""
         },
         {
          "n": "Jonas Brodin",
@@ -2831,24 +2841,14 @@
          "pp": ""
         },
         {
-         "n": "Matt Kiersted",
-         "pos": "D",
-         "pp": ""
-        },
-        {
-         "n": "Jared Spurgeon",
-         "pos": "D",
-         "pp": "PP2"
-        },
-        {
          "n": "Zach Bogosian",
          "pos": "D",
          "pp": ""
         },
         {
-         "n": "David Spacek",
+         "n": "Matt Kiersted",
          "pos": "D",
-         "pp": "PP2"
+         "pp": ""
         }
        ]
       }
