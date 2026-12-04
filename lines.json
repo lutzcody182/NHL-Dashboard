@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-03",
- "updated": "2026-12-04T00:00:23.515Z",
+ "updated": "2026-12-04T00:30:27.873Z",
  "games": [
   {
    "time": "7:00 PM ET",
@@ -1383,9 +1383,9 @@
          "pp": "PP2"
         },
         {
-         "n": "Michael Bunting",
+         "n": "Porter Martone",
          "pos": "W",
-         "pp": ""
+         "pp": "PP1"
         },
         {
          "n": "Christian Dvorak",
@@ -1443,9 +1443,9 @@
          "pp": ""
         },
         {
-         "n": "Porter Martone",
+         "n": "Michael Bunting",
          "pos": "W",
-         "pp": "PP1"
+         "pp": ""
         },
         {
          "n": "Sean Couturier",
