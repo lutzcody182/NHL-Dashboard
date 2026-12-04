@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-03",
- "updated": "2026-12-04T00:30:27.873Z",
+ "updated": "2026-12-04T01:05:03.394Z",
  "games": [
   {
    "time": "7:00 PM ET",
@@ -1757,12 +1757,12 @@
         {
          "n": "Jiri Kulich",
          "pos": "C",
-         "pp": "PP1"
+         "pp": "PP2"
         },
         {
-         "n": "Peyton Krebs",
+         "n": "Zach Benson",
          "pos": "W",
-         "pp": ""
+         "pp": "PP1"
         },
         {
          "n": "Tage Thompson",
@@ -1780,9 +1780,9 @@
          "pp": "PP1"
         },
         {
-         "n": "Konsta Helenius",
-         "pos": "C",
-         "pp": "PP2"
+         "n": "Peyton Krebs",
+         "pos": "W",
+         "pp": ""
         },
         {
          "n": "Josh Norris",
@@ -1800,7 +1800,7 @@
          "pp": "PP2"
         },
         {
-         "n": "Ryan McLeod",
+         "n": "Konsta Helenius",
          "pos": "C",
          "pp": "PP2"
         },
@@ -1820,13 +1820,13 @@
          "pp": ""
         },
         {
-         "n": "Beck Malenstyn",
-         "pos": "W",
+         "n": "Ryan McLeod",
+         "pos": "C",
          "pp": ""
         },
         {
-         "n": "Justin Danforth",
-         "pos": "C",
+         "n": "Beck Malenstyn",
+         "pos": "W",
          "pp": ""
         }
        ]
