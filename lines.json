@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-03",
- "updated": "2026-12-03T23:30:18.073Z",
+ "updated": "2026-12-04T00:00:23.515Z",
  "games": [
   {
    "time": "7:00 PM ET",
@@ -148,9 +148,9 @@
          "pp": "PP1"
         },
         {
-         "n": "Pavel Dorofeyev",
+         "n": "Eeli Tolvanen",
          "pos": "W",
-         "pp": "PP1"
+         "pp": "PP2"
         }
        ]
       },
@@ -165,7 +165,7 @@
         {
          "n": "Tye Kartye",
          "pos": "W",
-         "pp": ""
+         "pp": "PP1"
         },
         {
          "n": "J.T. Miller",
@@ -178,14 +178,14 @@
        "label": "Line 3",
        "players": [
         {
-         "n": "Noah Laba",
+         "n": "Max Sasson",
          "pos": "C",
          "pp": ""
         },
         {
-         "n": "Eeli Tolvanen",
-         "pos": "W",
-         "pp": "PP2"
+         "n": "Noah Laba",
+         "pos": "C",
+         "pp": ""
         },
         {
          "n": "Jaroslav Chmelar",
@@ -198,13 +198,13 @@
        "label": "Line 4",
        "players": [
         {
-         "n": "Max Sasson",
-         "pos": "C",
+         "n": "Matt Rempe",
+         "pos": "W",
          "pp": ""
         },
         {
-         "n": "Matt Rempe",
-         "pos": "W",
+         "n": "Glenn Gawdin",
+         "pos": "C",
          "pp": ""
         },
         {
@@ -387,7 +387,7 @@
        "label": "Line 1",
        "players": [
         {
-         "n": "Andrei Svechnikov",
+         "n": "Seth Jarvis",
          "pos": "W",
          "pp": "PP1"
         },
@@ -427,11 +427,6 @@
        "label": "Line 3",
        "players": [
         {
-         "n": "Seth Jarvis",
-         "pos": "W",
-         "pp": "PP1"
-        },
-        {
          "n": "Jordan Martinook",
          "pos": "W",
          "pp": ""
@@ -440,6 +435,11 @@
          "n": "Jordan Staal",
          "pos": "C",
          "pp": ""
+        },
+        {
+         "n": "Mark Jankowski",
+         "pos": "C",
+         "pp": "PP2"
         }
        ]
       },
@@ -454,12 +454,12 @@
         {
          "n": "Jesperi Kotkaniemi",
          "pos": "C",
-         "pp": ""
+         "pp": "PP1"
         },
         {
-         "n": "Mark Jankowski",
-         "pos": "C",
-         "pp": "PP2"
+         "n": "Nicolas Deslauriers",
+         "pos": "W",
+         "pp": ""
         }
        ]
       },
@@ -555,6 +555,11 @@
        "label": "Line 3",
        "players": [
         {
+         "n": "Jaden Schwartz",
+         "pos": "W",
+         "pp": "PP2"
+        },
+        {
          "n": "Logan O'Connor",
          "pos": "W",
          "pp": ""
@@ -563,11 +568,6 @@
          "n": "Parker Kelly",
          "pos": "C",
          "pp": ""
-        },
-        {
-         "n": "Taylor Makar",
-         "pos": "W",
-         "pp": ""
         }
        ]
       },
@@ -575,14 +575,14 @@
        "label": "Line 4",
        "players": [
         {
-         "n": "Jaden Schwartz",
-         "pos": "W",
-         "pp": "PP2"
-        },
-        {
          "n": "Adam Beckman",
          "pos": "W",
          "pp": "PP1"
+        },
+        {
+         "n": "Taylor Makar",
+         "pos": "W",
+         "pp": ""
         }
        ]
       },
@@ -656,9 +656,9 @@
          "pp": "PP1"
         },
         {
-         "n": "Marco Kasper",
-         "pos": "W",
-         "pp": ""
+         "n": "Kirby Dach",
+         "pos": "C",
+         "pp": "PP2"
         },
         {
          "n": "Viktor Arvidsson",
@@ -676,9 +676,9 @@
          "pp": "PP2"
         },
         {
-         "n": "Kirby Dach",
-         "pos": "C",
-         "pp": "PP2"
+         "n": "Marco Kasper",
+         "pos": "W",
+         "pp": ""
         },
         {
          "n": "J.T. Compher",
