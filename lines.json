@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-04",
- "updated": "2026-12-04T19:34:44.840Z",
+ "updated": "2026-12-04T21:30:19.652Z",
  "games": [
   {
    "time": "7:00 PM ET",
@@ -62,9 +62,9 @@
          "pp": "PP2"
         },
         {
-         "n": "Ty Dellandrea",
-         "pos": "C",
-         "pp": ""
+         "n": "Kiefer Sherwood",
+         "pos": "W",
+         "pp": "PP2"
         },
         {
          "n": "Michael Misa",
@@ -77,8 +77,8 @@
        "label": "Line 4",
        "players": [
         {
-         "n": "Barclay Goodrow",
-         "pos": "W",
+         "n": "Ty Dellandrea",
+         "pos": "C",
          "pp": ""
         },
         {
@@ -89,7 +89,7 @@
         {
          "n": "Adam Gaudette",
          "pos": "W",
-         "pp": "PP2"
+         "pp": ""
         }
        ]
       },
