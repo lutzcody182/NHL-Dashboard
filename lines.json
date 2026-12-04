@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-04",
- "updated": "2026-12-04T21:30:19.652Z",
+ "updated": "2026-12-04T22:00:34.786Z",
  "games": [
   {
    "time": "7:00 PM ET",
@@ -77,17 +77,17 @@
        "label": "Line 4",
        "players": [
         {
+         "n": "Barclay Goodrow",
+         "pos": "W",
+         "pp": ""
+        },
+        {
          "n": "Ty Dellandrea",
          "pos": "C",
          "pp": ""
         },
         {
-         "n": "Zack Ostapchuk",
-         "pos": "C",
-         "pp": ""
-        },
-        {
-         "n": "Adam Gaudette",
+         "n": "Cam Lund",
          "pos": "W",
          "pp": ""
         }
@@ -107,7 +107,7 @@
          "pp": ""
         },
         {
-         "n": "Nolan Allan",
+         "n": "Sam Dickinson",
          "pos": "D",
          "pp": ""
         },
