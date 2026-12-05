@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-05",
- "updated": "2026-12-05T18:34:57.662Z",
+ "updated": "2026-12-05T19:34:47.600Z",
  "games": [
   {
    "time": "1:00 PM ET",
@@ -2597,7 +2597,7 @@
     },
     {
      "team": "Los Angeles Kings",
-     "goalie": "Darcy Kuemper",
+     "goalie": "Anton Forsberg",
      "groups": [
       {
        "label": "Line 1",
@@ -2645,7 +2645,7 @@
         {
          "n": "Trevor Moore",
          "pos": "W",
-         "pp": ""
+         "pp": "PP2"
         },
         {
          "n": "Joel Armia",
@@ -2663,9 +2663,9 @@
        "label": "Line 4",
        "players": [
         {
-         "n": "Corey Perry",
+         "n": "Alex Turcotte",
          "pos": "W",
-         "pp": "PP2"
+         "pp": ""
         },
         {
          "n": "Scott Laughton",
