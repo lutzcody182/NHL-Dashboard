@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-04",
- "updated": "2026-12-04T22:00:34.786Z",
+ "updated": "2026-12-05T00:34:35.845Z",
  "games": [
   {
    "time": "7:00 PM ET",
@@ -143,7 +143,7 @@
          "pp": "PP1"
         },
         {
-         "n": "Brayden Schenn",
+         "n": "Matias Maccelli",
          "pos": "W",
          "pp": "PP1"
         },
@@ -178,18 +178,18 @@
        "label": "Line 3",
        "players": [
         {
-         "n": "Matias Maccelli",
-         "pos": "W",
-         "pp": "PP1"
-        },
-        {
          "n": "Calum Ritchie",
          "pos": "W",
          "pp": "PP2"
         },
         {
-         "n": "Jean-Gabriel Pageau",
-         "pos": "C",
+         "n": "Brayden Schenn",
+         "pos": "W",
+         "pp": "PP1"
+        },
+        {
+         "n": "Pierre Engvall",
+         "pos": "W",
          "pp": ""
         }
        ]
@@ -203,14 +203,14 @@
          "pp": ""
         },
         {
-         "n": "Mitchell Chaffee",
-         "pos": "W",
-         "pp": ""
-        },
-        {
          "n": "Ondrej Palat",
          "pos": "W",
          "pp": "PP2"
+        },
+        {
+         "n": "Jean-Gabriel Pageau",
+         "pos": "C",
+         "pp": ""
         }
        ]
       },
@@ -218,17 +218,17 @@
        "label": "Defensive Pairs",
        "players": [
         {
-         "n": "Ben Hutton",
-         "pos": "D",
-         "pp": ""
-        },
-        {
          "n": "Matthew Schaefer",
          "pos": "D",
          "pp": "PP1"
         },
         {
          "n": "Adam Pelech",
+         "pos": "D",
+         "pp": ""
+        },
+        {
+         "n": "Ben Hutton",
          "pos": "D",
          "pp": ""
         },
@@ -243,7 +243,7 @@
          "pp": ""
         },
         {
-         "n": "Matthew Kessel",
+         "n": "Scott Mayfield",
          "pos": "D",
          "pp": ""
         }
@@ -437,8 +437,8 @@
          "pp": "PP2"
         },
         {
-         "n": "Pavel Buchnevich",
-         "pos": "C",
+         "n": "Connor McMichael",
+         "pos": "W",
          "pp": "PP2"
         }
        ]
