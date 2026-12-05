@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-05",
- "updated": "2026-12-05T13:04:31.524Z",
+ "updated": "2026-12-05T16:00:21.576Z",
  "games": [
   {
    "time": "1:00 PM ET",
@@ -11,7 +11,7 @@
    "teams": [
     {
      "team": "Florida Panthers",
-     "goalie": "Jacob Markstrom",
+     "goalie": "Akira Schmid",
      "groups": [
       {
        "label": "Line 1",
@@ -1500,7 +1500,7 @@
    "teams": [
     {
      "team": "Colorado Avalanche",
-     "goalie": "Mackenzie Blackwood",
+     "goalie": "Scott Wedgewood",
      "groups": [
       {
        "label": "Line 1",
@@ -1908,12 +1908,12 @@
         {
          "n": "Ridly Greig",
          "pos": "C",
-         "pp": "PP2"
+         "pp": ""
         },
         {
          "n": "Michael Amadio",
          "pos": "W",
-         "pp": ""
+         "pp": "PP2"
         },
         {
          "n": "Claude Giroux",
@@ -2109,7 +2109,7 @@
     },
     {
      "team": "Carolina Hurricanes",
-     "goalie": "Pyotr Kochetkov",
+     "goalie": "Brandon Bussi",
      "groups": [
       {
        "label": "Line 1",
