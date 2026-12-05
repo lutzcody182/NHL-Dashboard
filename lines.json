@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-04",
- "updated": "2026-12-05T00:34:35.845Z",
+ "updated": "2026-12-05T01:00:22.758Z",
  "games": [
   {
    "time": "7:00 PM ET",
@@ -271,12 +271,12 @@
          "pp": "PP1"
         },
         {
-         "n": "Tyler Bertuzzi",
+         "n": "Andrew Mangiapane",
          "pos": "W",
-         "pp": "PP1"
+         "pp": "PP2"
         },
         {
-         "n": "Anton Frondell",
+         "n": "Tyler Bertuzzi",
          "pos": "W",
          "pp": "PP1"
         }
@@ -316,9 +316,9 @@
          "pp": "PP2"
         },
         {
-         "n": "Ryan Greene",
-         "pos": "C",
-         "pp": "PP2"
+         "n": "Anton Frondell",
+         "pos": "W",
+         "pp": "PP1"
         }
        ]
       },
@@ -331,12 +331,12 @@
          "pp": ""
         },
         {
-         "n": "Cole Smith",
+         "n": "Dillon Boucher",
          "pos": "W",
          "pp": ""
         },
         {
-         "n": "Andrew Mangiapane",
+         "n": "Cole Smith",
          "pos": "W",
          "pp": ""
         }
