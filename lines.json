@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-05",
- "updated": "2026-12-05T20:34:44.707Z",
+ "updated": "2026-12-05T21:04:39.649Z",
  "games": [
   {
    "time": "1:00 PM ET",
@@ -1785,16 +1785,6 @@
        "label": "Line 3",
        "players": [
         {
-         "n": "Dominic James",
-         "pos": "C",
-         "pp": "PP2"
-        }
-       ]
-      },
-      {
-       "label": "Line 4",
-       "players": [
-        {
          "n": "Lucas Mercuri",
          "pos": "C",
          "pp": ""
@@ -1808,6 +1798,16 @@
          "n": "Jeffrey Viel",
          "pos": "W",
          "pp": ""
+        }
+       ]
+      },
+      {
+       "label": "Line 4",
+       "players": [
+        {
+         "n": "Dominic James",
+         "pos": "C",
+         "pp": "PP2"
         }
        ]
       },
@@ -1830,14 +1830,14 @@
          "pp": ""
         },
         {
-         "n": "Ryan McDonagh",
-         "pos": "D",
-         "pp": ""
-        },
-        {
          "n": "J.J. Moser",
          "pos": "D",
          "pp": "PP2"
+        },
+        {
+         "n": "Ryan McDonagh",
+         "pos": "D",
+         "pp": ""
         },
         {
          "n": "Emil Lilleberg",
@@ -2582,7 +2582,7 @@
          "pp": ""
         },
         {
-         "n": "Tomas Lavoie",
+         "n": "Nick DeSimone",
          "pos": "D",
          "pp": ""
         },
