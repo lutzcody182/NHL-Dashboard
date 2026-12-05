@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-05",
- "updated": "2026-12-05T21:04:39.649Z",
+ "updated": "2026-12-05T22:04:52.797Z",
  "games": [
   {
    "time": "1:00 PM ET",
@@ -1151,7 +1151,7 @@
         {
          "n": "Rory Kerins",
          "pos": "C",
-         "pp": ""
+         "pp": "PP2"
         },
         {
          "n": "Yegor Sharangovich",
@@ -1186,7 +1186,7 @@
         {
          "n": "Maxim Tsyplakov",
          "pos": "W",
-         "pp": "PP2"
+         "pp": ""
         },
         {
          "n": "Adam Klapka",
@@ -1501,9 +1501,9 @@
        "label": "Line 1",
        "players": [
         {
-         "n": "T.J. Hughes",
+         "n": "Martin Necas",
          "pos": "W",
-         "pp": "PP2"
+         "pp": "PP1"
         },
         {
          "n": "Artturi Lehkonen",
@@ -1546,9 +1546,9 @@
          "pp": "PP2"
         },
         {
-         "n": "Logan O'Connor",
+         "n": "T.J. Hughes",
          "pos": "W",
-         "pp": ""
+         "pp": "PP2"
         },
         {
          "n": "Parker Kelly",
@@ -1561,9 +1561,14 @@
        "label": "Line 4",
        "players": [
         {
+         "n": "Logan O'Connor",
+         "pos": "W",
+         "pp": ""
+        },
+        {
          "n": "Adam Beckman",
          "pos": "C",
-         "pp": "PP1"
+         "pp": ""
         },
         {
          "n": "Taylor Makar",
@@ -1596,12 +1601,12 @@
          "pp": "PP2"
         },
         {
-         "n": "Mike Reilly",
+         "n": "Brent Burns",
          "pos": "D",
          "pp": ""
         },
         {
-         "n": "Brent Burns",
+         "n": "Noah Juulsen",
          "pos": "D",
          "pp": ""
         }
@@ -1611,7 +1616,7 @@
     },
     {
      "team": "New York Rangers",
-     "goalie": "Dylan Garand",
+     "goalie": "Joonas Korpisalo",
      "groups": [
       {
        "label": "Line 1",
