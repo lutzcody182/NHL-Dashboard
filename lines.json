@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-05",
- "updated": "2026-12-05T16:00:21.576Z",
+ "updated": "2026-12-05T17:00:24.378Z",
  "games": [
   {
    "time": "1:00 PM ET",
@@ -1750,9 +1750,9 @@
        "label": "Line 1",
        "players": [
         {
-         "n": "Sam O'Reilly",
-         "pos": "C",
-         "pp": "PP2"
+         "n": "Gage Goncalves",
+         "pos": "W",
+         "pp": "PP1"
         },
         {
          "n": "Brayden Point",
@@ -1789,11 +1789,6 @@
       {
        "label": "Line 3",
        "players": [
-        {
-         "n": "Gage Goncalves",
-         "pos": "W",
-         "pp": "PP1"
-        },
         {
          "n": "Dominic James",
          "pos": "C",
