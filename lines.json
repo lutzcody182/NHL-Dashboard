@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-05",
- "updated": "2026-12-05T19:34:47.600Z",
+ "updated": "2026-12-05T20:34:44.707Z",
  "games": [
   {
    "time": "1:00 PM ET",
@@ -864,8 +864,8 @@
          "pp": ""
         },
         {
-         "n": "Brenden Dillon",
-         "pos": "D",
+         "n": "Anton Silayev",
+         "pos": "",
          "pp": ""
         }
        ]
@@ -1003,14 +1003,14 @@
        "label": "Line 1",
        "players": [
         {
+         "n": "Alex Tuch",
+         "pos": "W",
+         "pp": "PP1"
+        },
+        {
          "n": "Aliaksei Protas",
          "pos": "W",
          "pp": ""
-        },
-        {
-         "n": "Tom Wilson",
-         "pos": "W",
-         "pp": "PP2"
         },
         {
          "n": "Pierre-Luc Dubois",
@@ -1028,9 +1028,9 @@
          "pp": "PP1"
         },
         {
-         "n": "Alex Tuch",
+         "n": "Tom Wilson",
          "pos": "W",
-         "pp": "PP1"
+         "pp": "PP2"
         },
         {
          "n": "Ryan Leonard",
@@ -2522,17 +2522,17 @@
        "label": "Line 3",
        "players": [
         {
+         "n": "Yegor Borikov",
+         "pos": "W",
+         "pp": "PP2"
+        },
+        {
          "n": "Barrett Hayton",
          "pos": "C",
          "pp": "PP2"
         },
         {
          "n": "Daniil But",
-         "pos": "W",
-         "pp": ""
-        },
-        {
-         "n": "Jack McBain",
          "pos": "W",
          "pp": ""
         }
@@ -2547,13 +2547,13 @@
          "pp": ""
         },
         {
-         "n": "Yegor Borikov",
-         "pos": "W",
-         "pp": "PP2"
-        },
-        {
          "n": "Kevin Stenlund",
          "pos": "C",
+         "pp": ""
+        },
+        {
+         "n": "Jack McBain",
+         "pos": "W",
          "pp": ""
         }
        ]
@@ -2791,11 +2791,6 @@
        "label": "Line 4",
        "players": [
         {
-         "n": "David Perron",
-         "pos": "W",
-         "pp": "PP2"
-        },
-        {
          "n": "Joel Kiviranta",
          "pos": "W",
          "pp": ""
@@ -2803,6 +2798,11 @@
         {
          "n": "Oskar Back",
          "pos": "C",
+         "pp": ""
+        },
+        {
+         "n": "Colin Blackwell",
+         "pos": "W",
          "pp": ""
         }
        ]
@@ -2813,7 +2813,7 @@
         {
          "n": "Esa Lindell",
          "pos": "D",
-         "pp": ""
+         "pp": "PP2"
         },
         {
          "n": "Miro Heiskanen",
