@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-05",
- "updated": "2026-12-05T17:30:17.659Z",
+ "updated": "2026-12-05T18:04:44.280Z",
  "games": [
   {
    "time": "1:00 PM ET",
@@ -138,27 +138,7 @@
        "label": "Line 1",
        "players": [
         {
-         "n": "Ivan Demidov",
-         "pos": "W",
-         "pp": "PP1"
-        },
-        {
          "n": "Nick Suzuki",
-         "pos": "C",
-         "pp": "PP1"
-        },
-        {
-         "n": "Alex Newhook",
-         "pos": "W",
-         "pp": "PP2"
-        }
-       ]
-      },
-      {
-       "label": "Line 2",
-       "players": [
-        {
-         "n": "Dylan Larkin",
          "pos": "C",
          "pp": "PP1"
         },
@@ -169,6 +149,26 @@
         },
         {
          "n": "Juraj Slafkovsky",
+         "pos": "W",
+         "pp": "PP2"
+        }
+       ]
+      },
+      {
+       "label": "Line 2",
+       "players": [
+        {
+         "n": "Ivan Demidov",
+         "pos": "W",
+         "pp": "PP1"
+        },
+        {
+         "n": "Dylan Larkin",
+         "pos": "C",
+         "pp": "PP1"
+        },
+        {
+         "n": "Alex Newhook",
          "pos": "W",
          "pp": "PP2"
         }
@@ -208,7 +208,7 @@
          "pp": "PP2"
         },
         {
-         "n": "Florian Xhekaj",
+         "n": "Owen Beck",
          "pos": "W",
          "pp": ""
         }
@@ -291,8 +291,8 @@
          "pp": "PP1"
         },
         {
-         "n": "Marco Kasper",
-         "pos": "W",
+         "n": "Nate Danielson",
+         "pos": "C",
          "pp": ""
         },
         {
@@ -326,12 +326,12 @@
        "label": "Line 4",
        "players": [
         {
-         "n": "Nate Danielson",
-         "pos": "C",
+         "n": "Keegan Kolesar",
+         "pos": "W",
          "pp": ""
         },
         {
-         "n": "Keegan Kolesar",
+         "n": "Marco Kasper",
          "pos": "W",
          "pp": ""
         },
