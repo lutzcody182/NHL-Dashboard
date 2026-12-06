@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-05",
- "updated": "2026-12-05T22:04:52.797Z",
+ "updated": "2026-12-06T00:00:21.049Z",
  "games": [
   {
    "time": "1:00 PM ET",
@@ -1246,7 +1246,7 @@
    "teams": [
     {
      "team": "Winnipeg Jets",
-     "goalie": "Stuart Skinner",
+     "goalie": "Nico Daws",
      "groups": [
       {
        "label": "Line 1",
@@ -1367,7 +1367,7 @@
     },
     {
      "team": "Vegas Golden Knights",
-     "goalie": "Adin Hill",
+     "goalie": "Carter Hart",
      "groups": [
       {
        "label": "Line 1",
@@ -1418,14 +1418,14 @@
          "pp": "PP1"
         },
         {
+         "n": "Alexander Holtz",
+         "pos": "W",
+         "pp": ""
+        },
+        {
          "n": "Tomas Hertl",
          "pos": "C",
          "pp": "PP1"
-        },
-        {
-         "n": "Brett Howden",
-         "pos": "W",
-         "pp": ""
         }
        ]
       },
@@ -1443,8 +1443,8 @@
          "pp": ""
         },
         {
-         "n": "Nic Dowd",
-         "pos": "C",
+         "n": "Brett Howden",
+         "pos": "W",
          "pp": ""
         }
        ]
@@ -1501,9 +1501,9 @@
        "label": "Line 1",
        "players": [
         {
-         "n": "Martin Necas",
+         "n": "T.J. Hughes",
          "pos": "W",
-         "pp": "PP1"
+         "pp": "PP2"
         },
         {
          "n": "Artturi Lehkonen",
@@ -1521,12 +1521,12 @@
        "label": "Line 2",
        "players": [
         {
-         "n": "Gabriel Landeskog",
+         "n": "Martin Necas",
          "pos": "W",
          "pp": "PP1"
         },
         {
-         "n": "Nicolas Roy",
+         "n": "Gabriel Landeskog",
          "pos": "W",
          "pp": "PP1"
         },
@@ -1546,14 +1546,14 @@
          "pp": "PP2"
         },
         {
-         "n": "T.J. Hughes",
-         "pos": "W",
-         "pp": "PP2"
-        },
-        {
-         "n": "Parker Kelly",
+         "n": "Adam Beckman",
          "pos": "C",
          "pp": ""
+        },
+        {
+         "n": "Nicolas Roy",
+         "pos": "W",
+         "pp": "PP1"
         }
        ]
       },
@@ -1566,7 +1566,7 @@
          "pp": ""
         },
         {
-         "n": "Adam Beckman",
+         "n": "Parker Kelly",
          "pos": "C",
          "pp": ""
         },
@@ -1674,7 +1674,7 @@
         {
          "n": "Noah Laba",
          "pos": "C",
-         "pp": ""
+         "pp": "PP2"
         }
        ]
       },
@@ -1702,7 +1702,7 @@
        "label": "Defensive Pairs",
        "players": [
         {
-         "n": "Adam Fox",
+         "n": "Sean Durzi",
          "pos": "D",
          "pp": "PP1"
         },
@@ -1712,17 +1712,17 @@
          "pp": ""
         },
         {
+         "n": "Braden Schneider",
+         "pos": "D",
+         "pp": ""
+        },
+        {
          "n": "Marcus Pettersson",
          "pos": "D",
          "pp": ""
         },
         {
-         "n": "Sean Durzi",
-         "pos": "D",
-         "pp": "PP2"
-        },
-        {
-         "n": "Braden Schneider",
+         "n": "Matthew Robertson",
          "pos": "D",
          "pp": ""
         },
@@ -1863,7 +1863,7 @@
         {
          "n": "Fabian Zetterlund",
          "pos": "W",
-         "pp": ""
+         "pp": "PP2"
         },
         {
          "n": "Tim Stutzle",
@@ -1931,9 +1931,9 @@
          "pp": ""
         },
         {
-         "n": "Andre Burakovsky",
+         "n": "Hayden Hodgson",
          "pos": "W",
-         "pp": "PP2"
+         "pp": ""
         }
        ]
       },
@@ -1991,7 +1991,7 @@
         {
          "n": "Nick Paul",
          "pos": "W",
-         "pp": ""
+         "pp": "PP2"
         },
         {
          "n": "Jack Roslovic",
@@ -2016,7 +2016,7 @@
         {
          "n": "William Nylander",
          "pos": "W",
-         "pp": "PP2"
+         "pp": "PP1"
         },
         {
          "n": "John Tavares",
@@ -2059,9 +2059,9 @@
          "pp": ""
         },
         {
-         "n": "Gavin McKenna",
-         "pos": "W",
-         "pp": "PP1"
+         "n": "Zack MacEwen",
+         "pos": "C",
+         "pp": ""
         }
        ]
       },
