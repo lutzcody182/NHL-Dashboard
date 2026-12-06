@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-05",
- "updated": "2026-12-06T00:00:21.049Z",
+ "updated": "2026-12-06T01:04:56.682Z",
  "games": [
   {
    "time": "1:00 PM ET",
@@ -1674,7 +1674,7 @@
         {
          "n": "Noah Laba",
          "pos": "C",
-         "pp": "PP2"
+         "pp": ""
         }
        ]
       },
@@ -1704,12 +1704,12 @@
         {
          "n": "Sean Durzi",
          "pos": "D",
-         "pp": "PP1"
+         "pp": "PP2"
         },
         {
          "n": "Vladislav Gavrikov",
          "pos": "D",
-         "pp": ""
+         "pp": "PP2"
         },
         {
          "n": "Braden Schneider",
@@ -1729,7 +1729,7 @@
         {
          "n": "Scott Morrow",
          "pos": "D",
-         "pp": "PP2"
+         "pp": "PP1"
         }
        ]
       }
@@ -1802,7 +1802,7 @@
         {
          "n": "Jeffrey Viel",
          "pos": "W",
-         "pp": ""
+         "pp": "PP2"
         }
        ]
       },
@@ -2399,7 +2399,7 @@
        "label": "Line 3",
        "players": [
         {
-         "n": "Yakov Trenin",
+         "n": "Marcus Foligno",
          "pos": "W",
          "pp": ""
         },
@@ -2419,17 +2419,17 @@
        "label": "Line 4",
        "players": [
         {
-         "n": "Marcus Foligno",
-         "pos": "W",
-         "pp": ""
-        },
-        {
          "n": "Nico Sturm",
          "pos": "C",
          "pp": ""
         },
         {
          "n": "Nick Foligno",
+         "pos": "W",
+         "pp": ""
+        },
+        {
+         "n": "Tyler Pitlick",
          "pos": "W",
          "pp": ""
         }
