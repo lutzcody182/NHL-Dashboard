@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-06",
- "updated": "2026-12-06T13:04:52.026Z",
+ "updated": "2026-12-06T16:04:48.596Z",
  "games": [
   {
    "time": "3:00 PM ET",
@@ -631,13 +631,13 @@
          "pp": "PP1"
         },
         {
-         "n": "Andrew Mangiapane",
-         "pos": "W",
-         "pp": "PP2"
-        },
-        {
          "n": "Tyler Bertuzzi",
          "pos": "W",
+         "pp": "PP1"
+        },
+        {
+         "n": "Anton Frondell",
+         "pos": "C",
          "pp": "PP1"
         }
        ]
@@ -666,6 +666,11 @@
        "label": "Line 3",
        "players": [
         {
+         "n": "Landon Slaggert",
+         "pos": "W",
+         "pp": ""
+        },
+        {
          "n": "Jordan Greenway",
          "pos": "W",
          "pp": ""
@@ -674,11 +679,6 @@
          "n": "Teuvo Teravainen",
          "pos": "W",
          "pp": "PP2"
-        },
-        {
-         "n": "Anton Frondell",
-         "pos": "C",
-         "pp": "PP1"
         }
        ]
       },
@@ -691,14 +691,14 @@
          "pp": ""
         },
         {
-         "n": "Dillon Boucher",
+         "n": "Cole Smith",
          "pos": "W",
          "pp": ""
         },
         {
-         "n": "Cole Smith",
+         "n": "Andrew Mangiapane",
          "pos": "W",
-         "pp": ""
+         "pp": "PP2"
         }
        ]
       },
@@ -706,14 +706,14 @@
        "label": "Defensive Pairs",
        "players": [
         {
-         "n": "Alex Vlasic",
+         "n": "Wyatt Kaiser",
          "pos": "D",
          "pp": ""
         },
         {
-         "n": "Sam Rinzel",
+         "n": "Alex Vlasic",
          "pos": "D",
-         "pp": "PP1"
+         "pp": ""
         },
         {
          "n": "Ian Cole",
@@ -721,9 +721,9 @@
          "pp": ""
         },
         {
-         "n": "Wyatt Kaiser",
+         "n": "Sam Rinzel",
          "pos": "D",
-         "pp": ""
+         "pp": "PP1"
         },
         {
          "n": "Artyom Levshunov",
