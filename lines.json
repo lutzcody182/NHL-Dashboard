@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-06",
- "updated": "2026-12-06T23:00:22.391Z",
+ "updated": "2026-12-06T23:34:54.005Z",
  "games": [
   {
    "time": "3:00 PM ET",
@@ -882,7 +882,7 @@
         {
          "n": "Juraj Slafkovsky",
          "pos": "W",
-         "pp": "PP2"
+         "pp": "PP1"
         }
        ]
       },
@@ -890,9 +890,9 @@
        "label": "Line 2",
        "players": [
         {
-         "n": "Ivan Demidov",
+         "n": "Alexandre Texier",
          "pos": "W",
-         "pp": "PP1"
+         "pp": "PP2"
         },
         {
          "n": "Dylan Larkin",
@@ -930,14 +930,14 @@
        "label": "Line 4",
        "players": [
         {
-         "n": "Alexandre Texier",
-         "pos": "W",
-         "pp": "PP2"
-        },
-        {
          "n": "Oliver Kapanen",
          "pos": "C",
          "pp": "PP2"
+        },
+        {
+         "n": "Florian Xhekaj",
+         "pos": "W",
+         "pp": ""
         },
         {
          "n": "Owen Beck",
@@ -1362,7 +1362,7 @@
     },
     {
      "team": "Anaheim Ducks",
-     "goalie": "Ville Husso",
+     "goalie": "Lukas Dostal",
      "groups": [
       {
        "label": "Line 1",
