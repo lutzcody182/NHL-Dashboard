@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-06",
- "updated": "2026-12-06T16:04:48.596Z",
+ "updated": "2026-12-06T18:30:17.168Z",
  "games": [
   {
    "time": "3:00 PM ET",
@@ -178,14 +178,14 @@
        "label": "Line 3",
        "players": [
         {
-         "n": "Hendrix Lapierre",
-         "pos": "C",
-         "pp": "PP2"
-        },
-        {
          "n": "Ville Koivunen",
          "pos": "W",
          "pp": "PP2"
+        },
+        {
+         "n": "Avery Hayes",
+         "pos": "C",
+         "pp": ""
         }
        ]
       },
@@ -565,11 +565,6 @@
        "label": "Line 4",
        "players": [
         {
-         "n": "Isaac Howard",
-         "pos": "W",
-         "pp": "PP2"
-        },
-        {
          "n": "Trent Frederic",
          "pos": "W",
          "pp": "PP2"
@@ -587,7 +582,7 @@
         {
          "n": "Mattias Ekholm",
          "pos": "D",
-         "pp": ""
+         "pp": "PP2"
         },
         {
          "n": "Evan Bouchard",
@@ -1118,7 +1113,7 @@
     },
     {
      "team": "Seattle Kraken",
-     "goalie": "Joey Daccord",
+     "goalie": "",
      "groups": [
       {
        "label": "Line 1",
