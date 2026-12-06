@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-06",
- "updated": "2026-12-06T18:30:17.168Z",
+ "updated": "2026-12-06T20:00:25.482Z",
  "games": [
   {
    "time": "3:00 PM ET",
@@ -166,11 +166,6 @@
          "n": "Evgeni Malkin",
          "pos": "W",
          "pp": "PP1"
-        },
-        {
-         "n": "Tommy Novak",
-         "pos": "W",
-         "pp": "PP2"
         }
        ]
       },
@@ -186,6 +181,11 @@
          "n": "Avery Hayes",
          "pos": "C",
          "pp": ""
+        },
+        {
+         "n": "Tommy Novak",
+         "pos": "W",
+         "pp": "PP2"
         }
        ]
       },
@@ -223,7 +223,7 @@
          "pp": ""
         },
         {
-         "n": "Spencer Stastney",
+         "n": "Declan Carlile",
          "pos": "D",
          "pp": ""
         },
