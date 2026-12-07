@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-07",
- "updated": "2026-12-07T17:00:25.631Z",
+ "updated": "2026-12-07T18:05:08.044Z",
  "games": [
   {
    "time": "1:00 PM ET",
@@ -223,12 +223,12 @@
          "pp": "PP1"
         },
         {
-         "n": "Adam Pelech",
+         "n": "Matthew Kessel",
          "pos": "D",
          "pp": ""
         },
         {
-         "n": "Ben Hutton",
+         "n": "Adam Pelech",
          "pos": "D",
          "pp": ""
         },
@@ -238,7 +238,7 @@
          "pp": "PP2"
         },
         {
-         "n": "Matthew Kessel",
+         "n": "Ben Hutton",
          "pos": "D",
          "pp": ""
         },
@@ -331,12 +331,12 @@
          "pp": ""
         },
         {
-         "n": "Isac Lundestrom",
-         "pos": "C",
+         "n": "Jack Williams",
+         "pos": "W",
          "pp": ""
         },
         {
-         "n": "Jack Williams",
+         "n": "Conor Garland",
          "pos": "W",
          "pp": ""
         }
@@ -880,14 +880,14 @@
          "pp": "PP1"
         },
         {
-         "n": "Drew O'Connor",
-         "pos": "W",
-         "pp": "PP2"
-        },
-        {
          "n": "Brock Boeser",
          "pos": "W",
          "pp": "PP1"
+        },
+        {
+         "n": "Arshdeep Bains",
+         "pos": "W",
+         "pp": ""
         }
        ]
       },
@@ -903,11 +903,6 @@
          "n": "Liam Ohgren",
          "pos": "W",
          "pp": "PP1"
-        },
-        {
-         "n": "Ty Mueller",
-         "pos": "C",
-         "pp": ""
         }
        ]
       },
@@ -915,19 +910,19 @@
        "label": "Line 3",
        "players": [
         {
-         "n": "Jacob Quillan",
+         "n": "Ty Mueller",
          "pos": "C",
          "pp": ""
         },
         {
-         "n": "Paul Cotter",
+         "n": "Drew O'Connor",
          "pos": "W",
          "pp": "PP2"
         },
         {
-         "n": "Arshdeep Bains",
+         "n": "Linus Karlsson",
          "pos": "W",
-         "pp": ""
+         "pp": "PP2"
         }
        ]
       },
@@ -935,17 +930,17 @@
        "label": "Line 4",
        "players": [
         {
+         "n": "Jacob Quillan",
+         "pos": "C",
+         "pp": ""
+        },
+        {
          "n": "Chase Wouters",
          "pos": "C",
          "pp": ""
         },
         {
-         "n": "Cole Reinhardt",
-         "pos": "W",
-         "pp": ""
-        },
-        {
-         "n": "Linus Karlsson",
+         "n": "Paul Cotter",
          "pos": "W",
          "pp": "PP2"
         }
@@ -982,7 +977,7 @@
         {
          "n": "Kirill Kudryavtsev",
          "pos": "D",
-         "pp": "PP2"
+         "pp": ""
         }
        ]
       }
