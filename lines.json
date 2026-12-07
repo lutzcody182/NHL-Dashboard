@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-07",
- "updated": "2026-12-07T16:30:22.188Z",
+ "updated": "2026-12-07T17:00:25.631Z",
  "games": [
   {
    "time": "1:00 PM ET",
@@ -11,7 +11,7 @@
    "teams": [
     {
      "team": "Colorado Avalanche",
-     "goalie": "",
+     "goalie": "Ilya Nabokov",
      "groups": [
       {
        "label": "Line 1",
@@ -203,14 +203,14 @@
          "pp": ""
         },
         {
+         "n": "Mitchell Chaffee",
+         "pos": "W",
+         "pp": ""
+        },
+        {
          "n": "Ondrej Palat",
          "pos": "W",
          "pp": "PP2"
-        },
-        {
-         "n": "Pierre Engvall",
-         "pos": "W",
-         "pp": ""
         }
        ]
       },
@@ -238,7 +238,7 @@
          "pp": "PP2"
         },
         {
-         "n": "Logan Stanley",
+         "n": "Matthew Kessel",
          "pos": "D",
          "pp": ""
         },
@@ -387,9 +387,9 @@
        "label": "Line 1",
        "players": [
         {
-         "n": "Gage Goncalves",
+         "n": "Yanni Gourde",
          "pos": "W",
-         "pp": "PP1"
+         "pp": "PP2"
         },
         {
          "n": "Brayden Point",
@@ -412,14 +412,9 @@
          "pp": ""
         },
         {
-         "n": "Yanni Gourde",
-         "pos": "W",
-         "pp": "PP2"
-        },
-        {
          "n": "Ilya Mikheyev",
          "pos": "W",
-         "pp": ""
+         "pp": "PP2"
         }
        ]
       },
@@ -427,14 +422,14 @@
        "label": "Line 3",
        "players": [
         {
-         "n": "Dominic James",
-         "pos": "C",
-         "pp": "PP2"
+         "n": "Gage Goncalves",
+         "pos": "W",
+         "pp": "PP1"
         },
         {
-         "n": "Dylan Duke",
-         "pos": "W",
-         "pp": ""
+         "n": "Dominic James",
+         "pos": "C",
+         "pp": "PP1"
         },
         {
          "n": "Jakob Pelletier",
@@ -469,7 +464,7 @@
         {
          "n": "John Carlson",
          "pos": "D",
-         "pp": "PP1"
+         "pp": "PP2"
         },
         {
          "n": "Charle-Edouard D'Astous",
@@ -484,7 +479,7 @@
         {
          "n": "Victor Hedman",
          "pos": "D",
-         "pp": "PP2"
+         "pp": ""
         },
         {
          "n": "Max Crozier",
@@ -555,29 +550,9 @@
        "label": "Line 3",
        "players": [
         {
-         "n": "Jesper Boqvist",
-         "pos": "W",
-         "pp": ""
-        },
-        {
-         "n": "Cody Glass",
-         "pos": "C",
-         "pp": ""
-        },
-        {
          "n": "Evan Rodrigues",
          "pos": "W",
          "pp": "PP2"
-        }
-       ]
-      },
-      {
-       "label": "Line 4",
-       "players": [
-        {
-         "n": "Lenni Hameenaho",
-         "pos": "W",
-         "pp": ""
         },
         {
          "n": "Stefan Noesen",
@@ -592,6 +567,26 @@
        ]
       },
       {
+       "label": "Line 4",
+       "players": [
+        {
+         "n": "Jesper Boqvist",
+         "pos": "W",
+         "pp": ""
+        },
+        {
+         "n": "Cody Glass",
+         "pos": "C",
+         "pp": ""
+        },
+        {
+         "n": "Lenni Hameenaho",
+         "pos": "W",
+         "pp": ""
+        }
+       ]
+      },
+      {
        "label": "Defensive Pairs",
        "players": [
         {
@@ -600,13 +595,13 @@
          "pp": "PP1"
         },
         {
-         "n": "Anton Silayev",
-         "pos": "",
+         "n": "Jonas Siegenthaler",
+         "pos": "D",
          "pp": ""
         },
         {
-         "n": "Jonas Siegenthaler",
-         "pos": "D",
+         "n": "Anton Silayev",
+         "pos": "",
          "pp": ""
         },
         {
@@ -636,6 +631,21 @@
        "label": "Line 1",
        "players": [
         {
+         "n": "Will Cuylle",
+         "pos": "W",
+         "pp": "PP2"
+        },
+        {
+         "n": "Mika Zibanejad",
+         "pos": "C",
+         "pp": "PP1"
+        }
+       ]
+      },
+      {
+       "label": "Line 2",
+       "players": [
+        {
          "n": "Alexis Lafreniere",
          "pos": "W",
          "pp": "PP1"
@@ -653,17 +663,17 @@
        ]
       },
       {
-       "label": "Line 2",
+       "label": "Line 3",
        "players": [
         {
-         "n": "Mika Zibanejad",
+         "n": "Noah Laba",
          "pos": "C",
-         "pp": "PP1"
+         "pp": ""
         },
         {
          "n": "Eeli Tolvanen",
          "pos": "W",
-         "pp": "PP2"
+         "pp": ""
         },
         {
          "n": "Jaroslav Chmelar",
@@ -673,36 +683,16 @@
        ]
       },
       {
-       "label": "Line 3",
+       "label": "Line 4",
        "players": [
-        {
-         "n": "Will Cuylle",
-         "pos": "W",
-         "pp": "PP1"
-        },
         {
          "n": "Max Sasson",
          "pos": "W",
          "pp": ""
         },
         {
-         "n": "Noah Laba",
-         "pos": "C",
-         "pp": ""
-        }
-       ]
-      },
-      {
-       "label": "Line 4",
-       "players": [
-        {
          "n": "Matt Rempe",
          "pos": "W",
-         "pp": ""
-        },
-        {
-         "n": "Glenn Gawdin",
-         "pos": "C",
          "pp": ""
         },
         {
@@ -716,17 +706,12 @@
        "label": "Defensive Pairs",
        "players": [
         {
-         "n": "Sean Durzi",
+         "n": "Adam Fox",
          "pos": "D",
-         "pp": "PP2"
+         "pp": "PP1"
         },
         {
          "n": "Vladislav Gavrikov",
-         "pos": "D",
-         "pp": "PP2"
-        },
-        {
-         "n": "Braden Schneider",
          "pos": "D",
          "pp": ""
         },
@@ -736,14 +721,19 @@
          "pp": ""
         },
         {
-         "n": "Matthew Robertson",
+         "n": "Sean Durzi",
+         "pos": "D",
+         "pp": "PP2"
+        },
+        {
+         "n": "Braden Schneider",
          "pos": "D",
          "pp": ""
         },
         {
          "n": "Scott Morrow",
          "pos": "D",
-         "pp": "PP1"
+         "pp": "PP2"
         }
        ]
       }
