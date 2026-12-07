@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-06",
- "updated": "2026-12-06T23:34:54.005Z",
+ "updated": "2026-12-07T00:05:00.212Z",
  "games": [
   {
    "time": "3:00 PM ET",
@@ -701,17 +701,7 @@
        "label": "Defensive Pairs",
        "players": [
         {
-         "n": "Wyatt Kaiser",
-         "pos": "D",
-         "pp": ""
-        },
-        {
          "n": "Alex Vlasic",
-         "pos": "D",
-         "pp": ""
-        },
-        {
-         "n": "Ian Cole",
          "pos": "D",
          "pp": ""
         },
@@ -719,6 +709,16 @@
          "n": "Sam Rinzel",
          "pos": "D",
          "pp": "PP1"
+        },
+        {
+         "n": "Ian Cole",
+         "pos": "D",
+         "pp": ""
+        },
+        {
+         "n": "Wyatt Kaiser",
+         "pos": "D",
+         "pp": ""
         },
         {
          "n": "Artyom Levshunov",
