@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-08",
- "updated": "2026-12-08T16:04:51.142Z",
+ "updated": "2026-12-08T16:35:04.305Z",
  "games": [
   {
    "time": "7:00 PM ET",
@@ -1372,7 +1372,7 @@
     },
     {
      "team": "Pittsburgh Penguins",
-     "goalie": "Arturs Silovs",
+     "goalie": "Sergei Murashov",
      "groups": [
       {
        "label": "Line 1",
@@ -1406,6 +1406,11 @@
          "n": "Evgeni Malkin",
          "pos": "W",
          "pp": "PP1"
+        },
+        {
+         "n": "Tommy Novak",
+         "pos": "C",
+         "pp": "PP2"
         }
        ]
       },
@@ -1413,18 +1418,13 @@
        "label": "Line 3",
        "players": [
         {
-         "n": "Ville Koivunen",
-         "pos": "W",
+         "n": "Hendrix Lapierre",
+         "pos": "C",
          "pp": "PP2"
         },
         {
-         "n": "Avery Hayes",
+         "n": "Ville Koivunen",
          "pos": "W",
-         "pp": ""
-        },
-        {
-         "n": "Tommy Novak",
-         "pos": "C",
          "pp": "PP2"
         }
        ]
