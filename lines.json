@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-08",
- "updated": "2026-12-08T19:30:21.348Z",
+ "updated": "2026-12-08T20:05:02.330Z",
  "games": [
   {
    "time": "7:00 PM ET",
@@ -268,7 +268,7 @@
         {
          "n": "Ivan Barbashev",
          "pos": "W",
-         "pp": ""
+         "pp": "PP2"
         },
         {
          "n": "Jack Eichel",
@@ -321,12 +321,12 @@
        "label": "Line 4",
        "players": [
         {
-         "n": "Braeden Bowman",
+         "n": "Marc Gatcomb",
          "pos": "W",
-         "pp": "PP2"
+         "pp": ""
         },
         {
-         "n": "Marc Gatcomb",
+         "n": "Raphael Lavoie",
          "pos": "W",
          "pp": ""
         },
