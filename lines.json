@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-08",
- "updated": "2026-12-08T21:05:01.770Z",
+ "updated": "2026-12-08T22:00:21.980Z",
  "games": [
   {
    "time": "7:00 PM ET",
@@ -2303,6 +2303,11 @@
        "label": "Line 4",
        "players": [
         {
+         "n": "Bobby McMann",
+         "pos": "W",
+         "pp": "PP2"
+        },
+        {
          "n": "Jacob Melanson",
          "pos": "W",
          "pp": ""
@@ -2311,11 +2316,6 @@
          "n": "Ben Meyers",
          "pos": "C",
          "pp": ""
-        },
-        {
-         "n": "Jani Nyman",
-         "pos": "W",
-         "pp": "PP2"
         }
        ]
       },
