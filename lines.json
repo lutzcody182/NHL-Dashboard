@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-08",
- "updated": "2026-12-08T13:04:53.989Z",
+ "updated": "2026-12-08T16:04:51.142Z",
  "games": [
   {
    "time": "7:00 PM ET",
@@ -731,12 +731,12 @@
          "pp": ""
         },
         {
-         "n": "Dmitry Kulikov",
+         "n": "Uvis Balinskis",
          "pos": "D",
          "pp": ""
         },
         {
-         "n": "Radko Gudas",
+         "n": "Dmitry Kulikov",
          "pos": "D",
          "pp": ""
         }
@@ -880,11 +880,6 @@
        "label": "Line 1",
        "players": [
         {
-         "n": "Fabian Zetterlund",
-         "pos": "W",
-         "pp": ""
-        },
-        {
          "n": "Tim Stutzle",
          "pos": "C",
          "pp": "PP1"
@@ -893,12 +888,22 @@
          "n": "Dylan Cozens",
          "pos": "W",
          "pp": "PP1"
+        },
+        {
+         "n": "Andre Burakovsky",
+         "pos": "W",
+         "pp": "PP2"
         }
        ]
       },
       {
        "label": "Line 2",
        "players": [
+        {
+         "n": "Fabian Zetterlund",
+         "pos": "W",
+         "pp": ""
+        },
         {
          "n": "Drake Batherson",
          "pos": "W",
@@ -907,11 +912,6 @@
         {
          "n": "Shane Pinto",
          "pos": "C",
-         "pp": "PP2"
-        },
-        {
-         "n": "Andre Burakovsky",
-         "pos": "W",
          "pp": "PP2"
         }
        ]
@@ -965,7 +965,7 @@
          "pp": "PP1"
         },
         {
-         "n": "Artem Zub",
+         "n": "Nikolas Matinpalo",
          "pos": "D",
          "pp": ""
         },
@@ -980,14 +980,14 @@
          "pp": "PP2"
         },
         {
-         "n": "Nikolas Matinpalo",
+         "n": "Tyler Kleven",
          "pos": "D",
          "pp": ""
         },
         {
-         "n": "Tyler Kleven",
+         "n": "Carter Yakemchuk",
          "pos": "D",
-         "pp": ""
+         "pp": "PP2"
         }
        ]
       }
@@ -1123,7 +1123,7 @@
     },
     {
      "team": "Winnipeg Jets",
-     "goalie": "Stuart Skinner",
+     "goalie": "Nico Daws",
      "groups": [
       {
        "label": "Line 1",
