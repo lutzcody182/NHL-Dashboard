@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-08",
- "updated": "2026-12-08T20:05:02.330Z",
+ "updated": "2026-12-08T21:05:01.770Z",
  "games": [
   {
    "time": "7:00 PM ET",
@@ -15,21 +15,6 @@
      "groups": [
       {
        "label": "Line 1",
-       "players": [
-        {
-         "n": "Will Cuylle",
-         "pos": "W",
-         "pp": "PP2"
-        },
-        {
-         "n": "Mika Zibanejad",
-         "pos": "C",
-         "pp": "PP1"
-        }
-       ]
-      },
-      {
-       "label": "Line 2",
        "players": [
         {
          "n": "Alexis Lafreniere",
@@ -49,28 +34,48 @@
        ]
       },
       {
-       "label": "Line 3",
+       "label": "Line 2",
        "players": [
         {
-         "n": "Max Sasson",
+         "n": "Will Cuylle",
          "pos": "W",
-         "pp": ""
+         "pp": "PP1"
         },
         {
-         "n": "Noah Laba",
-         "pos": "C",
-         "pp": ""
-        },
-        {
-         "n": "Jaroslav Chmelar",
+         "n": "Max Sasson",
          "pos": "W",
          "pp": ""
         }
        ]
       },
       {
+       "label": "Line 3",
+       "players": [
+        {
+         "n": "Noah Laba",
+         "pos": "C",
+         "pp": "PP2"
+        },
+        {
+         "n": "Jaroslav Chmelar",
+         "pos": "W",
+         "pp": ""
+        },
+        {
+         "n": "Taylor Raddysh",
+         "pos": "W",
+         "pp": "PP2"
+        }
+       ]
+      },
+      {
        "label": "Line 4",
        "players": [
+        {
+         "n": "Justin Dowling",
+         "pos": "C",
+         "pp": ""
+        },
         {
          "n": "Matt Rempe",
          "pos": "W",
@@ -80,11 +85,6 @@
          "n": "Glenn Gawdin",
          "pos": "C",
          "pp": ""
-        },
-        {
-         "n": "Taylor Raddysh",
-         "pos": "W",
-         "pp": "PP2"
         }
        ]
       },
