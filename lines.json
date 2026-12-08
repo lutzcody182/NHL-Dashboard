@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-08",
- "updated": "2026-12-08T16:35:04.305Z",
+ "updated": "2026-12-08T17:00:23.767Z",
  "games": [
   {
    "time": "7:00 PM ET",
@@ -1068,7 +1068,7 @@
        "label": "Line 4",
        "players": [
         {
-         "n": "Cole Knuble",
+         "n": "Noel Acciari",
          "pos": "W",
          "pp": ""
         },
@@ -1181,7 +1181,7 @@
         {
          "n": "Alex Iafallo",
          "pos": "W",
-         "pp": "PP2"
+         "pp": ""
         }
        ]
       },
@@ -1189,14 +1189,14 @@
        "label": "Line 4",
        "players": [
         {
-         "n": "Brayden Yager",
-         "pos": "C",
+         "n": "Vladislav Namestnikov",
+         "pos": "W",
          "pp": "PP2"
         },
         {
-         "n": "Isak Rosen",
-         "pos": "W",
-         "pp": ""
+         "n": "Brayden Yager",
+         "pos": "C",
+         "pp": "PP2"
         },
         {
          "n": "Cole Koepke",
@@ -1616,7 +1616,7 @@
     },
     {
      "team": "Calgary Flames",
-     "goalie": "Dustin Wolf",
+     "goalie": "Devin Cooley",
      "groups": [
       {
        "label": "Line 1",
@@ -1938,7 +1938,7 @@
         {
          "n": "Pius Suter",
          "pos": "C",
-         "pp": ""
+         "pp": "PP2"
         },
         {
          "n": "Alexey Toropchenko",
@@ -1951,6 +1951,11 @@
        "label": "Defensive Pairs",
        "players": [
         {
+         "n": "Colton Parayko",
+         "pos": "D",
+         "pp": ""
+        },
+        {
          "n": "Philip Broberg",
          "pos": "D",
          "pp": "PP1"
@@ -1959,11 +1964,6 @@
          "n": "Justin Barron",
          "pos": "D",
          "pp": "PP2"
-        },
-        {
-         "n": "Colton Parayko",
-         "pos": "D",
-         "pp": ""
         },
         {
          "n": "Cam Fowler",
