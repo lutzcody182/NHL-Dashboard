@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-09",
- "updated": "2026-12-09T13:00:22.807Z",
+ "updated": "2026-12-09T17:05:07.886Z",
  "games": [
   {
    "time": "7:00 PM ET",
@@ -178,11 +178,6 @@
        "label": "Line 3",
        "players": [
         {
-         "n": "Evan Rodrigues",
-         "pos": "C",
-         "pp": "PP2"
-        },
-        {
          "n": "Stefan Noesen",
          "pos": "W",
          "pp": "PP2"
@@ -200,12 +195,7 @@
         {
          "n": "Jesper Boqvist",
          "pos": "W",
-         "pp": ""
-        },
-        {
-         "n": "Cody Glass",
-         "pos": "C",
-         "pp": ""
+         "pp": "PP2"
         },
         {
          "n": "Lenni Hameenaho",
@@ -260,7 +250,7 @@
    "teams": [
     {
      "team": "Toronto Maple Leafs",
-     "goalie": "Anthony Stolarz",
+     "goalie": "Sergei Bobrovsky",
      "groups": [
       {
        "label": "Line 1",
