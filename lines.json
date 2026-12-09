@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-08",
- "updated": "2026-12-09T00:00:23.232Z",
+ "updated": "2026-12-09T01:04:59.185Z",
  "games": [
   {
    "time": "7:00 PM ET",
@@ -1496,14 +1496,14 @@
          "pp": "PP1"
         },
         {
-         "n": "Mavrik Bourque",
-         "pos": "W",
-         "pp": "PP2"
-        },
-        {
          "n": "Ryan O'Reilly",
          "pos": "C",
          "pp": "PP1"
+        },
+        {
+         "n": "Ross Colton",
+         "pos": "W",
+         "pp": "PP2"
         }
        ]
       },
@@ -1531,13 +1531,13 @@
        "label": "Line 3",
        "players": [
         {
-         "n": "Reid Schaefer",
-         "pos": "W",
-         "pp": ""
-        },
-        {
          "n": "Alexander Kerfoot",
          "pos": "C",
+         "pp": "PP2"
+        },
+        {
+         "n": "Vitali Pinchuk",
+         "pos": "W",
          "pp": "PP2"
         },
         {
@@ -1551,13 +1551,13 @@
        "label": "Line 4",
        "players": [
         {
-         "n": "Jack Drury",
-         "pos": "C",
+         "n": "Reid Schaefer",
+         "pos": "W",
          "pp": ""
         },
         {
-         "n": "Ross Colton",
-         "pos": "W",
+         "n": "Jack Drury",
+         "pos": "C",
          "pp": ""
         },
         {
@@ -1734,7 +1734,7 @@
    "teams": [
     {
      "team": "Colorado Avalanche",
-     "goalie": "Scott Wedgewood",
+     "goalie": "Ilya Nabokov",
      "groups": [
       {
        "label": "Line 1",
