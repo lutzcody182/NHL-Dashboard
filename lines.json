@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-08",
- "updated": "2026-12-08T23:35:06.702Z",
+ "updated": "2026-12-09T00:00:23.232Z",
  "games": [
   {
    "time": "7:00 PM ET",
@@ -42,9 +42,9 @@
          "pp": "PP1"
         },
         {
-         "n": "Max Sasson",
-         "pos": "W",
-         "pp": ""
+         "n": "Noah Laba",
+         "pos": "C",
+         "pp": "PP2"
         }
        ]
       },
@@ -52,9 +52,9 @@
        "label": "Line 3",
        "players": [
         {
-         "n": "Noah Laba",
-         "pos": "C",
-         "pp": "PP2"
+         "n": "Max Sasson",
+         "pos": "W",
+         "pp": ""
         },
         {
          "n": "Jaroslav Chmelar",
@@ -71,11 +71,6 @@
       {
        "label": "Line 4",
        "players": [
-        {
-         "n": "Justin Dowling",
-         "pos": "C",
-         "pp": ""
-        },
         {
          "n": "Matt Rempe",
          "pos": "W",
@@ -394,7 +389,7 @@
         {
          "n": "Juraj Slafkovsky",
          "pos": "W",
-         "pp": "PP2"
+         "pp": "PP1"
         }
        ]
       },
@@ -402,9 +397,9 @@
        "label": "Line 2",
        "players": [
         {
-         "n": "Ivan Demidov",
+         "n": "Alexandre Texier",
          "pos": "W",
-         "pp": "PP1"
+         "pp": "PP2"
         },
         {
          "n": "Dylan Larkin",
@@ -442,14 +437,14 @@
        "label": "Line 4",
        "players": [
         {
-         "n": "Alexandre Texier",
-         "pos": "W",
-         "pp": "PP2"
-        },
-        {
          "n": "Oliver Kapanen",
          "pos": "C",
          "pp": "PP2"
+        },
+        {
+         "n": "Florian Xhekaj",
+         "pos": "W",
+         "pp": ""
         },
         {
          "n": "Owen Beck",
@@ -764,7 +759,7 @@
          "pp": "PP1"
         },
         {
-         "n": "Troy Terry",
+         "n": "Judd Caulfield",
          "pos": "W",
          "pp": "PP2"
         },
@@ -804,13 +799,13 @@
          "pp": ""
         },
         {
-         "n": "Judd Caulfield",
-         "pos": "W",
+         "n": "Ryan Poehling",
+         "pos": "C",
          "pp": "PP2"
         },
         {
-         "n": "Tim Washe",
-         "pos": "C",
+         "n": "A.J. Greer",
+         "pos": "W",
          "pp": ""
         }
        ]
@@ -819,17 +814,17 @@
        "label": "Line 4",
        "players": [
         {
-         "n": "Ryan Poehling",
-         "pos": "C",
-         "pp": "PP2"
-        },
-        {
-         "n": "Nikita Nesterenko",
+         "n": "Frank Vatrano",
          "pos": "W",
          "pp": ""
         },
         {
-         "n": "A.J. Greer",
+         "n": "Troy Terry",
+         "pos": "W",
+         "pp": "PP2"
+        },
+        {
+         "n": "Nikita Nesterenko",
          "pos": "W",
          "pp": ""
         }
@@ -1008,26 +1003,6 @@
        "label": "Line 1",
        "players": [
         {
-         "n": "Tyson Foerster",
-         "pos": "W",
-         "pp": "PP2"
-        },
-        {
-         "n": "Cole Knuble",
-         "pos": "W",
-         "pp": ""
-        },
-        {
-         "n": "Christian Dvorak",
-         "pos": "C",
-         "pp": "PP2"
-        }
-       ]
-      },
-      {
-       "label": "Line 2",
-       "players": [
-        {
          "n": "Matvei Michkov",
          "pos": "W",
          "pp": "PP1"
@@ -1045,13 +1020,8 @@
        ]
       },
       {
-       "label": "Line 3",
+       "label": "Line 2",
        "players": [
-        {
-         "n": "Denver Barkey",
-         "pos": "C",
-         "pp": "PP1"
-        },
         {
          "n": "Trevor Zegras",
          "pos": "W",
@@ -1061,6 +1031,31 @@
          "n": "Owen Tippett",
          "pos": "W",
          "pp": "PP2"
+        },
+        {
+         "n": "Christian Dvorak",
+         "pos": "C",
+         "pp": "PP2"
+        }
+       ]
+      },
+      {
+       "label": "Line 3",
+       "players": [
+        {
+         "n": "Tyson Foerster",
+         "pos": "W",
+         "pp": "PP2"
+        },
+        {
+         "n": "Cole Knuble",
+         "pos": "W",
+         "pp": ""
+        },
+        {
+         "n": "Denver Barkey",
+         "pos": "C",
+         "pp": "PP1"
         }
        ]
       },
@@ -1129,9 +1124,9 @@
        "label": "Line 1",
        "players": [
         {
-         "n": "Gabriel Vilardi",
+         "n": "Viggo Bjorck",
          "pos": "W",
-         "pp": "PP1"
+         "pp": "PP2"
         },
         {
          "n": "Mark Scheifele",
@@ -1174,14 +1169,14 @@
          "pp": ""
         },
         {
-         "n": "Viggo Bjorck",
+         "n": "Isak Rosen",
          "pos": "W",
          "pp": "PP2"
         },
         {
-         "n": "Alex Iafallo",
+         "n": "Gabriel Vilardi",
          "pos": "W",
-         "pp": ""
+         "pp": "PP1"
         }
        ]
       },
@@ -1191,11 +1186,6 @@
         {
          "n": "Vladislav Namestnikov",
          "pos": "W",
-         "pp": "PP2"
-        },
-        {
-         "n": "Brayden Yager",
-         "pos": "C",
          "pp": "PP2"
         },
         {
