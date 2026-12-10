@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-10",
- "updated": "2026-12-10T23:05:06.591Z",
+ "updated": "2026-12-10T23:30:19.069Z",
  "games": [
   {
    "time": "7:00 PM ET",
@@ -353,7 +353,7 @@
         {
          "n": "Tristan Luneau",
          "pos": "D",
-         "pp": "PP2"
+         "pp": ""
         },
         {
          "n": "Stian Solberg",
@@ -474,7 +474,7 @@
         {
          "n": "Mike Matheson",
          "pos": "D",
-         "pp": "PP2"
+         "pp": ""
         },
         {
          "n": "Kaiden Guhle",
@@ -1576,7 +1576,7 @@
          "pp": "PP1"
         },
         {
-         "n": "David Spacek",
+         "n": "Matt Kiersted",
          "pos": "D",
          "pp": ""
         },
@@ -1591,7 +1591,7 @@
          "pp": ""
         },
         {
-         "n": "Matt Kiersted",
+         "n": "David Spacek",
          "pos": "D",
          "pp": ""
         }
@@ -1697,14 +1697,14 @@
          "pp": "PP1"
         },
         {
+         "n": "Denton Mateychuk",
+         "pos": "D",
+         "pp": ""
+        },
+        {
          "n": "Ivan Provorov",
          "pos": "D",
          "pp": "PP2"
-        },
-        {
-         "n": "Dante Fabbro",
-         "pos": "D",
-         "pp": ""
         },
         {
          "n": "Erik Gudbranson",
@@ -1712,7 +1712,7 @@
          "pp": ""
         },
         {
-         "n": "Denton Mateychuk",
+         "n": "Dante Fabbro",
          "pos": "D",
          "pp": ""
         }
@@ -2620,12 +2620,12 @@
         {
          "n": "Chandler Stephenson",
          "pos": "W",
-         "pp": "PP1"
+         "pp": "PP2"
         },
         {
          "n": "Freddy Gaudreau",
          "pos": "C",
-         "pp": ""
+         "pp": "PP1"
         }
        ]
       },
@@ -2680,7 +2680,7 @@
         {
          "n": "Ryker Evans",
          "pos": "D",
-         "pp": "PP2"
+         "pp": ""
         },
         {
          "n": "Brandon Montour",
