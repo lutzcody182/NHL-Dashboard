@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-10",
- "updated": "2026-12-10T19:35:13.443Z",
+ "updated": "2026-12-10T20:04:58.722Z",
  "games": [
   {
    "time": "7:00 PM ET",
@@ -327,11 +327,6 @@
        "players": [
         {
          "n": "Frank Vatrano",
-         "pos": "W",
-         "pp": ""
-        },
-        {
-         "n": "Sam Colangelo",
          "pos": "W",
          "pp": ""
         },
