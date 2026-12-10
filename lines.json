@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-10",
- "updated": "2026-12-10T20:04:58.722Z",
+ "updated": "2026-12-10T21:34:55.729Z",
  "games": [
   {
    "time": "7:00 PM ET",
@@ -260,7 +260,7 @@
    "teams": [
     {
      "team": "Anaheim Ducks",
-     "goalie": "Lukas Dostal",
+     "goalie": "Ville Husso",
      "groups": [
       {
        "label": "Line 1",
@@ -269,11 +269,6 @@
          "n": "Cutter Gauthier",
          "pos": "W",
          "pp": "PP1"
-        },
-        {
-         "n": "Judd Caulfield",
-         "pos": "W",
-         "pp": "PP2"
         },
         {
          "n": "Leo Carlsson",
@@ -316,9 +311,9 @@
          "pp": "PP2"
         },
         {
-         "n": "A.J. Greer",
+         "n": "Judd Caulfield",
          "pos": "W",
-         "pp": ""
+         "pp": "PP2"
         }
        ]
       },
@@ -326,13 +321,18 @@
        "label": "Line 4",
        "players": [
         {
-         "n": "Frank Vatrano",
+         "n": "Sam Colangelo",
          "pos": "W",
          "pp": ""
         },
         {
          "n": "Nikita Nesterenko",
          "pos": "C",
+         "pp": ""
+        },
+        {
+         "n": "A.J. Greer",
+         "pos": "W",
          "pp": ""
         }
        ]
