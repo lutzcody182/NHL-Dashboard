@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-10",
- "updated": "2026-12-10T17:05:06.096Z",
+ "updated": "2026-12-10T17:35:00.913Z",
  "games": [
   {
    "time": "7:00 PM ET",
@@ -748,20 +748,20 @@
    "teams": [
     {
      "team": "Boston Bruins",
-     "goalie": "Jeremy Swayman",
+     "goalie": "Michael DiPietro",
      "groups": [
       {
        "label": "Line 1",
        "players": [
         {
-         "n": "Casey Mittelstadt",
+         "n": "Morgan Geekie",
          "pos": "W",
          "pp": "PP1"
         },
         {
-         "n": "James Hagens",
+         "n": "Casey Mittelstadt",
          "pos": "W",
-         "pp": "PP2"
+         "pp": "PP1"
         },
         {
          "n": "Pavel Zacha",
@@ -774,14 +774,14 @@
        "label": "Line 2",
        "players": [
         {
-         "n": "Morgan Geekie",
+         "n": "JJ Peterka",
          "pos": "W",
          "pp": "PP1"
         },
         {
-         "n": "JJ Peterka",
-         "pos": "W",
-         "pp": "PP1"
+         "n": "Matthew Poitras",
+         "pos": "C",
+         "pp": "PP2"
         },
         {
          "n": "Fraser Minten",
@@ -804,8 +804,8 @@
          "pp": ""
         },
         {
-         "n": "Matthew Poitras",
-         "pos": "C",
+         "n": "James Hagens",
+         "pos": "W",
          "pp": "PP2"
         }
        ]
@@ -815,11 +815,6 @@
        "players": [
         {
          "n": "Mark Kastelic",
-         "pos": "W",
-         "pp": ""
-        },
-        {
-         "n": "Tanner Jeannot",
          "pos": "W",
          "pp": ""
         },
@@ -834,9 +829,9 @@
        "label": "Defensive Pairs",
        "players": [
         {
-         "n": "Hampus Lindholm",
+         "n": "Frederic Brunet",
          "pos": "D",
-         "pp": "PP2"
+         "pp": ""
         },
         {
          "n": "Charlie McAvoy",
@@ -854,9 +849,9 @@
          "pp": ""
         },
         {
-         "n": "Will Borgen",
+         "n": "Hampus Lindholm",
          "pos": "D",
-         "pp": ""
+         "pp": "PP2"
         },
         {
          "n": "Mason Lohrei",
@@ -2603,12 +2598,12 @@
        "label": "Line 1",
        "players": [
         {
-         "n": "Kaapo Kakko",
+         "n": "Jordan Eberle",
          "pos": "W",
-         "pp": "PP1"
+         "pp": "PP2"
         },
         {
-         "n": "Mackie Samoskevich",
+         "n": "Kaapo Kakko",
          "pos": "W",
          "pp": "PP1"
         },
@@ -2623,14 +2618,14 @@
        "label": "Line 2",
        "players": [
         {
-         "n": "Jordan Eberle",
-         "pos": "W",
-         "pp": "PP2"
-        },
-        {
          "n": "Chandler Stephenson",
          "pos": "W",
-         "pp": "PP2"
+         "pp": "PP1"
+        },
+        {
+         "n": "Jagger Firkus",
+         "pos": "W",
+         "pp": "PP1"
         },
         {
          "n": "Freddy Gaudreau",
@@ -2648,9 +2643,9 @@
          "pp": "PP2"
         },
         {
-         "n": "Jagger Firkus",
+         "n": "Jacob Melanson",
          "pos": "W",
-         "pp": "PP1"
+         "pp": ""
         },
         {
          "n": "Ryan Winterton",
@@ -2666,11 +2661,6 @@
          "n": "Bobby McMann",
          "pos": "W",
          "pp": "PP2"
-        },
-        {
-         "n": "Jacob Melanson",
-         "pos": "W",
-         "pp": ""
         },
         {
          "n": "Ben Meyers",
@@ -2695,7 +2685,7 @@
         {
          "n": "Ryker Evans",
          "pos": "D",
-         "pp": ""
+         "pp": "PP2"
         },
         {
          "n": "Brandon Montour",
