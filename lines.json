@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-10",
- "updated": "2026-12-10T13:05:10.873Z",
+ "updated": "2026-12-10T16:05:05.739Z",
  "games": [
   {
    "time": "7:00 PM ET",
@@ -223,7 +223,7 @@
          "pp": "PP1"
         },
         {
-         "n": "Nikolas Matinpalo",
+         "n": "Artem Zub",
          "pos": "D",
          "pp": ""
         },
@@ -238,14 +238,14 @@
          "pp": "PP2"
         },
         {
-         "n": "Tyler Kleven",
+         "n": "Nikolas Matinpalo",
          "pos": "D",
          "pp": ""
         },
         {
-         "n": "Carter Yakemchuk",
+         "n": "Tyler Kleven",
          "pos": "D",
-         "pp": "PP2"
+         "pp": ""
         }
        ]
       }
@@ -690,11 +690,6 @@
       {
        "label": "Line 4",
        "players": [
-        {
-         "n": "Lars Eller",
-         "pos": "C",
-         "pp": ""
-        },
         {
          "n": "Sandis Vilmanis",
          "pos": "W",
@@ -1367,7 +1362,7 @@
     },
     {
      "team": "Buffalo Sabres",
-     "goalie": "Ukko-Pekka Luukkonen",
+     "goalie": "Colten Ellis",
      "groups": [
       {
        "label": "Line 1",
@@ -1865,7 +1860,7 @@
     },
     {
      "team": "Winnipeg Jets",
-     "goalie": "Stuart Skinner",
+     "goalie": "Nico Daws",
      "groups": [
       {
        "label": "Line 1",
