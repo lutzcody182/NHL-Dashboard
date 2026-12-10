@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-10",
- "updated": "2026-12-10T17:35:00.913Z",
+ "updated": "2026-12-10T19:35:13.443Z",
  "games": [
   {
    "time": "7:00 PM ET",
@@ -331,9 +331,9 @@
          "pp": ""
         },
         {
-         "n": "Troy Terry",
+         "n": "Sam Colangelo",
          "pos": "W",
-         "pp": "PP2"
+         "pp": ""
         },
         {
          "n": "Nikita Nesterenko",
@@ -358,7 +358,7 @@
         {
          "n": "Tristan Luneau",
          "pos": "D",
-         "pp": ""
+         "pp": "PP2"
         },
         {
          "n": "Stian Solberg",
@@ -1199,12 +1199,12 @@
          "pp": "PP1"
         },
         {
-         "n": "Matthew Kessel",
+         "n": "Adam Pelech",
          "pos": "D",
          "pp": ""
         },
         {
-         "n": "Adam Pelech",
+         "n": "Matthew Kessel",
          "pos": "D",
          "pp": ""
         },
@@ -1214,12 +1214,12 @@
          "pp": "PP2"
         },
         {
-         "n": "Ben Hutton",
+         "n": "Logan Stanley",
          "pos": "D",
          "pp": ""
         },
         {
-         "n": "Scott Mayfield",
+         "n": "Ben Hutton",
          "pos": "D",
          "pp": ""
         }
@@ -1443,7 +1443,7 @@
        "label": "Defensive Pairs",
        "players": [
         {
-         "n": "Zach Metsa",
+         "n": "Olen Zellweger",
          "pos": "D",
          "pp": ""
         },
@@ -1463,7 +1463,7 @@
          "pp": "PP2"
         },
         {
-         "n": "Olen Zellweger",
+         "n": "Zach Metsa",
          "pos": "D",
          "pp": ""
         },
@@ -2598,11 +2598,6 @@
        "label": "Line 1",
        "players": [
         {
-         "n": "Jordan Eberle",
-         "pos": "W",
-         "pp": "PP2"
-        },
-        {
          "n": "Kaapo Kakko",
          "pos": "W",
          "pp": "PP1"
@@ -2611,6 +2606,11 @@
          "n": "Matty Beniers",
          "pos": "C",
          "pp": "PP1"
+        },
+        {
+         "n": "Jagger Firkus",
+         "pos": "W",
+         "pp": "PP1"
         }
        ]
       },
@@ -2618,12 +2618,12 @@
        "label": "Line 2",
        "players": [
         {
-         "n": "Chandler Stephenson",
+         "n": "Jordan Eberle",
          "pos": "W",
-         "pp": "PP1"
+         "pp": "PP2"
         },
         {
-         "n": "Jagger Firkus",
+         "n": "Chandler Stephenson",
          "pos": "W",
          "pp": "PP1"
         },
@@ -2638,14 +2638,14 @@
        "label": "Line 3",
        "players": [
         {
-         "n": "Matthew Wood",
-         "pos": "C",
+         "n": "Bobby McMann",
+         "pos": "W",
          "pp": "PP2"
         },
         {
-         "n": "Jacob Melanson",
-         "pos": "W",
-         "pp": ""
+         "n": "Matthew Wood",
+         "pos": "C",
+         "pp": "PP2"
         },
         {
          "n": "Ryan Winterton",
@@ -2658,9 +2658,9 @@
        "label": "Line 4",
        "players": [
         {
-         "n": "Bobby McMann",
+         "n": "Jacob Melanson",
          "pos": "W",
-         "pp": "PP2"
+         "pp": ""
         },
         {
          "n": "Ben Meyers",
