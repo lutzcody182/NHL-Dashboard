@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-10",
- "updated": "2026-12-10T16:30:23.388Z",
+ "updated": "2026-12-10T17:05:06.096Z",
  "games": [
   {
    "time": "7:00 PM ET",
@@ -935,14 +935,14 @@
        "label": "Line 4",
        "players": [
         {
-         "n": "Dominic James",
-         "pos": "C",
-         "pp": ""
-        },
-        {
          "n": "Yanni Gourde",
          "pos": "W",
          "pp": "PP2"
+        },
+        {
+         "n": "Jansen Harkins",
+         "pos": "C",
+         "pp": ""
         }
        ]
       },
@@ -1241,7 +1241,7 @@
    "teams": [
     {
      "team": "Edmonton Oilers",
-     "goalie": "Devon Levi",
+     "goalie": "Tristan Jarry",
      "groups": [
       {
        "label": "Line 1",
@@ -1490,7 +1490,7 @@
    "teams": [
     {
      "team": "Minnesota Wild",
-     "goalie": "Jesper Wallstedt",
+     "goalie": "Filip Gustavsson",
      "groups": [
       {
        "label": "Line 1",
@@ -1566,8 +1566,8 @@
          "pp": ""
         },
         {
-         "n": "Tyler Pitlick",
-         "pos": "W",
+         "n": "Dylan Gambrell",
+         "pos": "C",
          "pp": ""
         }
        ]
@@ -1586,14 +1586,14 @@
          "pp": "PP1"
         },
         {
+         "n": "David Spacek",
+         "pos": "D",
+         "pp": ""
+        },
+        {
          "n": "Jared Spurgeon",
          "pos": "D",
          "pp": "PP2"
-        },
-        {
-         "n": "Jonas Brodin",
-         "pos": "D",
-         "pp": ""
         },
         {
          "n": "Zach Bogosian",
@@ -1739,7 +1739,7 @@
    "teams": [
     {
      "team": "Chicago Blackhawks",
-     "goalie": "Spencer Knight",
+     "goalie": "Drew Commesso",
      "groups": [
       {
        "label": "Line 1",
@@ -1770,7 +1770,7 @@
          "pp": "PP2"
         },
         {
-         "n": "Oliver Moore",
+         "n": "Teuvo Teravainen",
          "pos": "W",
          "pp": "PP2"
         },
@@ -1785,8 +1785,8 @@
        "label": "Line 3",
        "players": [
         {
-         "n": "Landon Slaggert",
-         "pos": "C",
+         "n": "Dillon Boucher",
+         "pos": "W",
          "pp": ""
         },
         {
@@ -1795,8 +1795,8 @@
          "pp": ""
         },
         {
-         "n": "Teuvo Teravainen",
-         "pos": "W",
+         "n": "Ryan Greene",
+         "pos": "C",
          "pp": "PP2"
         }
        ]
@@ -1827,7 +1827,7 @@
         {
          "n": "Alex Vlasic",
          "pos": "D",
-         "pp": ""
+         "pp": "PP2"
         },
         {
          "n": "Sam Rinzel",
@@ -1845,9 +1845,9 @@
          "pp": ""
         },
         {
-         "n": "Artyom Levshunov",
+         "n": "Connor Mackey",
          "pos": "D",
-         "pp": "PP2"
+         "pp": ""
         },
         {
          "n": "Ethan Del Mastro",
