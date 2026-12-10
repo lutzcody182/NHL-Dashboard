@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-10",
- "updated": "2026-12-10T16:05:05.739Z",
+ "updated": "2026-12-10T16:30:23.388Z",
  "games": [
   {
    "time": "7:00 PM ET",
@@ -467,9 +467,9 @@
        "label": "Defensive Pairs",
        "players": [
         {
-         "n": "David Reinbacher",
+         "n": "Noah Dobson",
          "pos": "D",
-         "pp": ""
+         "pp": "PP2"
         },
         {
          "n": "Lane Hutson",
@@ -477,14 +477,14 @@
          "pp": "PP1"
         },
         {
+         "n": "Mike Matheson",
+         "pos": "D",
+         "pp": "PP2"
+        },
+        {
          "n": "Kaiden Guhle",
          "pos": "D",
          "pp": ""
-        },
-        {
-         "n": "Noah Dobson",
-         "pos": "D",
-         "pp": "PP2"
         },
         {
          "n": "Arber Xhekaj",
@@ -1254,7 +1254,7 @@
         {
          "n": "Vasily Podkolzin",
          "pos": "W",
-         "pp": "PP1"
+         "pp": "PP2"
         },
         {
          "n": "Leon Draisaitl",
@@ -1279,7 +1279,7 @@
         {
          "n": "Kasperi Kapanen",
          "pos": "W",
-         "pp": "PP2"
+         "pp": "PP1"
         }
        ]
       },
@@ -1611,7 +1611,7 @@
     },
     {
      "team": "Columbus Blue Jackets",
-     "goalie": "Cam Talbot",
+     "goalie": "Jet Greaves",
      "groups": [
       {
        "label": "Line 1",
