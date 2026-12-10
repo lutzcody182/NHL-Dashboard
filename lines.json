@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-09",
- "updated": "2026-12-10T00:00:25.765Z",
+ "updated": "2026-12-10T02:30:21.883Z",
  "games": [
   {
    "time": "7:00 PM ET",
@@ -85,11 +85,6 @@
          "n": "Kirby Dach",
          "pos": "C",
          "pp": "PP2"
-        },
-        {
-         "n": "Carter Mazur",
-         "pos": "W",
-         "pp": ""
         }
        ]
       },
@@ -545,14 +540,14 @@
        "label": "Line 3",
        "players": [
         {
-         "n": "Kiefer Sherwood",
+         "n": "Mason Marchment",
          "pos": "W",
          "pp": "PP2"
         },
         {
-         "n": "Cam Lund",
+         "n": "Kiefer Sherwood",
          "pos": "W",
-         "pp": ""
+         "pp": "PP2"
         },
         {
          "n": "Michael Misa",
@@ -575,9 +570,9 @@
          "pp": ""
         },
         {
-         "n": "Adam Gaudette",
+         "n": "Cam Lund",
          "pos": "W",
-         "pp": "PP2"
+         "pp": ""
         }
        ]
       },
