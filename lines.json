@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-10",
- "updated": "2026-12-11T02:00:20.858Z",
+ "updated": "2026-12-11T02:35:01.188Z",
  "games": [
   {
    "time": "7:00 PM ET",
@@ -2552,7 +2552,7 @@
        "label": "Defensive Pairs",
        "players": [
         {
-         "n": "Martin Fehervary",
+         "n": "Rasmus Sandin",
          "pos": "D",
          "pp": ""
         },
@@ -2562,7 +2562,12 @@
          "pp": ""
         },
         {
-         "n": "Jack St. Ivany",
+         "n": "Martin Fehervary",
+         "pos": "D",
+         "pp": ""
+        },
+        {
+         "n": "Vincent Desharnais",
          "pos": "D",
          "pp": ""
         },
@@ -2572,12 +2577,7 @@
          "pp": "PP1"
         },
         {
-         "n": "Rasmus Sandin",
-         "pos": "D",
-         "pp": ""
-        },
-        {
-         "n": "Vincent Desharnais",
+         "n": "Timothy Liljegren",
          "pos": "D",
          "pp": ""
         }
