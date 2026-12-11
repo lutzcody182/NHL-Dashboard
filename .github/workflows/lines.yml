@@ -1,13 +1,14 @@
 
 # Updates lines.json with today's NHL forward lines, defense pairs and goalies from RotoGrinders, and props.json with
-# DraftKings anytime and first goal scorer odds (The Odds API) plus period-by-period ice time from the NHL's shift charts.
-# The same run saves the models' pre-game picks to picks.json and grades finished games. Evening runs also record the
-# price just before puck drop (closing line value) and re-run both models when a starting goalie is confirmed or changed.
+# period-by-period ice time and line combinations from the NHL's shift charts (sportsbook odds are turned off since Nov 28, 2026).
+# The same run saves the models' pre-game projections to picks.json (game model win chances, every player's expected shots
+# and chance to score) and grades finished games. Evening runs re-run the models when a starting goalie is confirmed or changed.
+# Slimmed Dec 11, 2026: no betting picks, closing prices, recommendations or phone alerts for bets.
 #
 # Timing comes from an outside scheduler (cron-job.org) instead of GitHub's own schedule, which often runs hours late or
 # skips runs. It starts this workflow through GitHub's API with one of these tasks:
-#   lines  every 30 minutes, 10 AM to 12:30 AM Eastern: lines + closing prices + goalie re-picks
-#   props  every 2 hours, 11:07 AM to 7:07 PM Eastern: DraftKings odds, Post Hockey ratings, shift charts, picks and grading
+#   lines  lines + goalie re-runs
+#   props  Post Hockey ratings, shift charts, projections and grading
 #   all    lines + props (the default when you press "Run workflow" in the Actions tab)
 name: Update NHL lines
 run-name: "${{ github.event.inputs.task || 'all' }} · Update NHL lines"
@@ -16,7 +17,7 @@ on:
   workflow_dispatch:
     inputs:
       task:
-        description: 'What to run: all = lines + odds/picks, lines = lines + closing prices + goalie re-picks, props = odds + picks'
+        description: 'What to run: all = lines + projections, lines = lines + goalie re-runs, props = projections and grading'
         type: choice
         options: [all, lines, props]
         default: all
@@ -534,15 +535,13 @@ jobs:
       - name: Install page runner
         run: npm install --prefix "$RUNNER_TEMP/tk" jsdom@24 --no-audit --no-fund --silent
 
-      - name: Save and grade goal scorer and game model picks
-        env:
-          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}   # phone notifications for new recommended bets (optional)
-          ICE_STATUS: props                     # quiet "pick run done" notification after each run
+      - name: Save and grade projections (game model, shots, goals)
         run: |
           cat > "$RUNNER_TEMP/track.js" <<'EOF'
-          // Pick tracker: runs the dashboard's own models (from index.html) headlessly. Saves today's pre-game goal scorer picks
-          // (DraftKings prices) and Game model v2 moneyline picks to picks.json, grades finished ones, and records each day's
-          // model test scores so the dashboard can chart accuracy over time.
+          // Projection tracker (slimmed Dec 11, 2026: odds are off, so no bets, recommendations or phone alerts). Runs the dashboard's
+          // own models (from index.html) headlessly: saves the game model's pre-game win chances and every player's shots on goal
+          // and goal projections to picks.json, grades them from the box scores, and records each day's model test scores.
+          // Older betting data already in picks.json (picks, first, sog, xm, recs, books) is kept as it was, for the history.
           const fs = require('fs');
           const { JSDOM } = require('jsdom');
           const ET = d => new Date(d).toLocaleDateString('en-CA', { timeZone: 'America/New_York' }).replace(/-/g, '');
@@ -585,46 +584,44 @@ jobs:
             try {
               const all = preload ? [...T.A.games.values()].filter(g => g && g.final) : await T.gmCollect(() => {});
               const M = T.gmTrain(all);
-              if (M.error) log('Game model: ' + M.error); else { T.GM.model = M; gmOK = true; log(`Game model trained on ${M.nRows} games · test accuracy ${(M.sKeep.acc * 100).toFixed(1)}% · rest: ${M.restV === 'v2' ? 'back-to-backs + long layoffs' : 'per-day difference'} · lineup vs. usual: ${M.luV === 'v2' ? 'one combined factor' : 'two separate factors'} · factors: ${M.slimV === 'slim' ? 'slim model' : 'full model'}${M.bt ? ` · vs. closing line on ${M.bt.n} held-out games: model ${(M.bt.model * 1000).toFixed(1)}, close ${(M.bt.market * 1000).toFixed(1)}` : ''}`); }
+              if (M.error) log('Game model: ' + M.error); else { T.GM.model = M; gmOK = true; log(`Game model trained on ${M.nRows} games · test accuracy ${(M.sKeep.acc * 100).toFixed(1)}%`); }
             } catch (e) { log('Game model error: ' + (e.stack || e.message)); }
             fs.mkdirSync('.cache', { recursive: true });
             fs.writeFileSync('.cache/games.json', JSON.stringify([...T.A.games.values()].filter(g => g && g.final)));
 
-            const picks = readJSON('picks.json', { picks: [] });
-            const byKey = new Map((picks.picks || []).map(p => [p.k, p])), gByKey = new Map((picks.games || []).map(g => [g.k, g])), fByKey = new Map((picks.first || []).map(p => [p.k, p])), sByKey = new Map((picks.sog || []).map(p => [p.k, p])), xByKey = new Map((picks.xm || []).map(p => [p.k, p])); // xm = trial markets (alternate shots lines, goalie saves, puck line)
-            let xAdded = 0;
-            // one-time fix: before Oct 18 2026 the forward Elias Pettersson was given the defenseman Elias Pettersson's prices (same name), so those picks were never real
-            for (const M of [byKey, fByKey]) for (const [k, p] of M) if (p.pid === '4233566' && p.date <= '20261017') M.delete(k);
+            const picks = readJSON('picks.json', {});
+            const gByKey = new Map((picks.games || []).map(g => [g.k, g])), pByKey = new Map((picks.proj || []).map(p => [p.k, p]));
+            // same learned settings the page uses (home ice / favorite effect on shots, game model vs. market)
+            try { T.gsBlendFit(picks); T.sogBlendFit(picks); T.gmBlendFit(picks); T.unitsProof(picks); } catch (e) { log('Settings fit error: ' + e.message); }
 
-            // 1) today's pre-game picks
+            // 1) today's pre-game projections
             const today = ET(now);
             let sb = null; try { sb = await T.getJSON(`${T.API}/scoreboard?dates=${today}`); } catch (e) { log('Scoreboard error: ' + e.message); }
             const PF = readJSON('props.json', null), LF = readJSON('lines.json', null); T.setLinesData(LF); // starting goalies come from RotoGrinders' lines
             await T.dobPrep(PF); // birth years for same-named players (e.g. the two Elias Petterssons)
-            let added = 0, updated = 0, gAdded = 0, dropped = 0, sAdded = 0;
-            T.gsBlendFit(picks); T.sogBlendFit(picks); T.gmBlendFit(picks); T.unitsProof(picks); log(`Game model: trusting the model ${Math.round(T.GMB.w * 100)}% vs. the betting line (learned from ${T.GMB.n} graded live picks). Bet sizes keep ${['goal', 'fg', 'sog'].map(m => m + ' ' + Math.round(((T.UNITS.hair || {})[m] || { h: .5 }).h * 100) + '%').join(', ')} of the edge.`); log(`Goal scorer chances: ${Math.round(T.GS.blendWUp * 100)}% model when it's above the books, ${Math.round(T.GS.blendWDn * 100)}% when below (learned from ${T.GS.blendN} graded picks). Shots on goal: home ×${Math.exp(T.SOGHA.A / 2).toFixed(3)}, a 60% favorite ×${Math.exp(T.SOGHA.B * .1).toFixed(3)} (from ${T.SOGHA.n} graded player-games).`);
-            // last season is the goal scorer model's starting point (counted at half weight)
-            T.GS.prior = [...T.A.games.values()].filter(g => g && g.final && T.seasonOf(g.date) === T.S.curSeason - 1);
+            T.GS.prior = [...T.A.games.values()].filter(g => g && g.final && T.seasonOf(g.date) === T.S.curSeason - 1); // last season: the goal model's starting point
             const gs = T.A.filtered.length || T.GS.prior.length ? T.gsGetState() : null;
-            if (gs) log(`Goal scorer model: ${T.A.filtered.length} games this season + ${T.GS.prior.length} from last season.`);
             const MATE = gs && sb ? T.gsMateMap(gs.S, LF, sb.events || []) : null;
-            // first goal scorer model (period ice time from props.json → shifts, first-period habits learned from real first goals)
-            let fgFitV = null, fgATT = null, fAdded = 0;
-            if (gs && PF) { try { T.fgShiftIdx(PF); const fgGames = [...T.GS.prior, ...T.A.filtered]; fgATT = T.fgAttempts(fgGames); fgFitV = T.fgFit(fgGames, PF); log(`First goal model: early ice weight ${fgFitV.a}, P1 shooting weight ${fgFitV.b}${fgFitV.untested ? ' (not tested yet)' : ''}${PF.shifts ? '' : ', no shift data yet'}.`); } catch (e) { log('First goal model error: ' + (e.stack || e.message)); } }
+            // simple baseline to compare against: each player's own season average so far (shots per game; goals per game → chance of 1+),
+            // padded with 5 games at his position's typical rate so a hot or cold start doesn't swing it (forwards 2.2 shots and .16 goals a game, defensemen 1.4 and .05)
+            const BASE = {};
+            for (const g of T.A.filtered) for (const [pid, s] of Object.entries(g.sk || {})) if (s && s.toi > 0) { const b = BASE[pid] || (BASE[pid] = { gp: 0, s: 0, g: 0 }); b.gp++; b.s += s.sog || 0; b.g += s.g || 0; }
+            const r3 = x => Number.isFinite(x) ? +x.toFixed(3) : null;
+            let gAdded = 0, pAdded = 0, pUpd = 0;
+            let St = null; try { St = gs ? T.sogState() : null; } catch (e) { log('Shots model error: ' + e.message); }
             if (sb) for (const e of sb.events || []) {
               const c = e.competitions[0];
               if (c.status.type.state !== 'pre' || new Date(e.date) <= now) continue; // only games that haven't started
               const inj = await T.getInjuries(e.id);
-              let gpX = null; // this game's model pick (also used for the puck line)
-              // game model moneyline pick
+              // game model win chance (DraftKings' moneyline comes free from ESPN, kept for comparison)
               if (gmOK) {
-                const gp = T.gmEventPick(e, inj, LF, PF); gpX = gp;
-                if (gp && gp.side) {
-                  const k = 'g|' + e.id, out = [...gp.r.inj.h.who, ...gp.r.inj.a.who].map(w => w.n);
-                  const rec = { k, date: today, gid: String(e.id), start: e.date, h: gp.H, a: gp.Aw, ha: gp.ha, aa: gp.aa, mlH: gp.ml ? gp.ml.h : null, mlA: gp.ml ? gp.ml.a : null, fdH: gp.fd ? gp.fd.h : null, fdA: gp.fd ? gp.fd.a : null, bH: gp.bH ? gp.bH.price : null, bA: gp.bA ? gp.bA.price : null, book: gp.side.book, p: +(Number.isFinite(gp.r.pModel) ? gp.r.pModel : gp.r.p).toFixed(4), pl: +gp.r.p.toFixed(4), p0: +gp.r.p0.toFixed(4), pb: Number.isFinite(gp.r.pb) ? +gp.r.pb.toFixed(4) : null, mk: Number.isFinite(gp.r.mk) ? +gp.r.mk.toFixed(4) : null, mkSrc: gp.r.mkSrc || null, mkDk: Number.isFinite(gp.r.mkDk) ? +gp.r.mkDk.toFixed(4) : null, pnH: gp.fd && gp.fd.pn ? gp.fd.pn.h : null, pnA: gp.fd && gp.fd.pn ? gp.fd.pn.a : null, side: gp.side.s, edge: +gp.side.edge.toFixed(4), u: (T.unitsFor('ml', gp.side.q, gp.side.price) || {}).u || 0, verdict: gp.verdict, gH: gp.gHn, gA: gp.gAn, gHs: gp.gHs || (T.probableGoalies(e)[gp.H] || {}).st || '', gAs: gp.gAs || (T.probableGoalies(e)[gp.Aw] || {}).st || '', inj: out, refs: gp.r.ref.names, crew: +gp.r.ref.crew.toFixed(3), hw: null, saved: now.toISOString() };
+                const gp = T.gmEventPick(e, inj, LF, PF);
+                if (gp) {
+                  const k = 'g|' + e.id, out = [...gp.r.inj.h.who, ...gp.r.inj.a.who].map(w => w.n), s = gp.side || {};
+                  const rec = { k, date: today, gid: String(e.id), start: e.date, h: gp.H, a: gp.Aw, ha: gp.ha, aa: gp.aa, mlH: gp.ml ? gp.ml.h : null, mlA: gp.ml ? gp.ml.a : null, bH: gp.bH ? gp.bH.price : null, bA: gp.bA ? gp.bA.price : null, book: s.book || null, p: +(Number.isFinite(gp.r.pModel) ? gp.r.pModel : gp.r.p).toFixed(4), pl: +gp.r.p.toFixed(4), p0: +gp.r.p0.toFixed(4), pb: Number.isFinite(gp.r.pb) ? +gp.r.pb.toFixed(4) : null, mk: Number.isFinite(gp.r.mk) ? +gp.r.mk.toFixed(4) : null, mkSrc: gp.r.mkSrc || null, side: s.s || null, edge: Number.isFinite(s.edge) ? +s.edge.toFixed(4) : null, u: 0, verdict: 'off', gH: gp.gHn, gA: gp.gAn, gHs: gp.gHs || (T.probableGoalies(e)[gp.H] || {}).st || '', gAs: gp.gAs || (T.probableGoalies(e)[gp.Aw] || {}).st || '', inj: out, refs: gp.r.ref.names, crew: +gp.r.ref.crew.toFixed(3), hw: null, saved: now.toISOString() };
                   if (!gByKey.has(k) || gByKey.get(k).hw == null) {
-                    const old = gByKey.get(k); if (old) for (const f of ['mlCloseH', 'mlCloseA', 'pnCloseH', 'pnCloseA', 'closeAt', 'nt', 'ntU']) if (old[f] != null) rec[f] = old[f]; /* keep closing prices already recorded */
-                    // line history: one snapshot per run when anything changed (fair chance, market price, goalies), with each factor's share, so the dashboard can chart and explain the moves
+                    const old = gByKey.get(k);
+                    // line history: one snapshot per run when anything changed (win chance, market price, goalies)
                     const snap = { t: now.toISOString(), p: rec.p, mlH: rec.mlH, mlA: rec.mlA, gH: rec.gH, gA: rec.gA, gHs: rec.gHs, gAs: rec.gAs, inj: out, crew: rec.crew, f: Object.fromEntries((gp.r.parts || []).map(x => [x.k, +x.d.toFixed(4)])) };
                     const hist = (old && old.hist) || [], prev = hist[hist.length - 1];
                     const same = prev && Math.abs(prev.p - snap.p) < .001 && prev.mlH === snap.mlH && prev.mlA === snap.mlA && prev.gH === snap.gH && prev.gA === snap.gA && prev.gHs === snap.gHs && prev.gAs === snap.gAs;
@@ -633,399 +630,54 @@ jobs:
                   }
                 }
               }
-              if (gs) {
-                const allRows = T.gsTonight(gs.S, e, LF, PF, inj, MATE), rows = allRows.filter(r => r.best != null); // priced at any of the five books
-                // shots on goal: the over and the under for every player with a line
+              // player projections: shots on goal (expected shots) and chance of scoring, for everyone in the projected lineup
+              if (gs && St) {
                 try {
-                  const r4 = x => Number.isFinite(x) ? +x.toFixed(4) : null, sKeep = new Set(), xKeep = new Set();
-                  const SR = T.sogTonight(T.sogState(), e, allRows, PF);
-                  for (const r of SR.filter(x => x.line != null)) {
-                    for (const s of ['o', 'u']) {
-                      if (r[s + 'Best'] == null) continue;
-                      const x = s === 'o' ? r.mk.ov : r.mk.un, k = `s|${e.id}|${r.pid}|${s}`; sKeep.add(k);
-                      const rec = { k, date: today, gid: String(e.id), start: e.date, pid: r.pid, n: r.n, pos: r.pos, tm: r.tm, opp: r.opp, side: s, line: r.line, mu: r4(r.mu), q: Number.isFinite(r.q) ? r4(r.q) : null, haF: r4(r.haF), lineF: Number.isFinite(r.lineF) ? r4(r.lineF) : null, evP: Math.round(r.evSec || 0), ppP: Math.round(r.ppSec || 0), p: r4(s === 'o' ? r.pO : r.pU), pRaw: r4(s === 'o' ? r.pModelO : 1 - r.pModelO), fair: r4(s === 'o' ? r.mk.fair : 1 - r.mk.fair), dk: x.dk, fd: x.fd, ox: x.ox, best: r[s + 'Best'], book: r[s + 'Book'], u: (T.unitsFor('sog', s === 'o' ? r.pO : r.pU, r[s + 'Best'], { shaky: r.lowN }) || {}).u || 0, imp: r4(T.amImplied(r[s + 'Best'])), edge: r4(r[s + 'Edge']), ev: Number.isFinite(r[s + 'Ev']) ? +r[s + 'Ev'].toFixed(2) : null, roi: r4(r[s + 'Roi']), saved: now.toISOString() };
-                      if (sByKey.has(k)) { if (sByKey.get(k).res == null) Object.assign(sByKey.get(k), rec); } else { sByKey.set(k, rec); sAdded++; }
-                    }
+                  const rows = T.gsTonight(gs.S, e, LF, PF, inj, MATE), SR = T.sogTonight(St, e, rows, PF), mu = {};
+                  for (const r of SR) mu[r.pid] = r.mu;
+                  const keep = new Set();
+                  for (const r of rows) {
+                    if (r.inj && /out|injured|ir\b/i.test(r.inj)) continue;
+                    const k = `${e.id}|${r.pid}`, b = BASE[r.pid] || { gp: 0, s: 0, g: 0 }; keep.add(k);
+                    const pg = Number.isFinite(r.pModel) ? r.pModel : r.p;
+                    const rec = { k, d: today, gid: String(e.id), start: e.date, pid: r.pid, n: r.n, pos: r.pos, tm: r.tm, opp: r.opp, mu: r3(mu[r.pid]), kk: r3(St.k), pg: r3(pg), bs: r3((b.s + 5 * (r.pos === 'D' ? 1.4 : 2.2)) / (b.gp + 5)), bg: r3(1 - Math.exp(-(b.g + 5 * (r.pos === 'D' ? .05 : .16)) / (b.gp + 5))), bgp: b.gp };
+                    const old = pByKey.get(k);
+                    if (!old) { pByKey.set(k, rec); pAdded++; } else if (old.s == null && !old.v) { Object.assign(old, rec); pUpd++; }
                   }
-                  if (sKeep.size) for (const [k, p] of sByKey) if (p.gid === String(e.id) && p.res == null && !sKeep.has(k)) { sByKey.delete(k); dropped++; }
-                  // trial: alternate shots lines with a positive edge (the main line is already saved above)
-                  for (const r of SR) for (const a of r.alts || []) {
-                    if (!(a.edge > 0) || r.lowN) continue;
-                    const k = `a|${e.id}|${r.pid}|${a.side}|${a.line}`, uu = T.unitsFor('sogAlt', a.p, a.best) || {}; xKeep.add(k);
-                    const rec = { k, m: 'sogAlt', date: today, gid: String(e.id), start: e.date, pid: r.pid, n: r.n, pos: r.pos, tm: r.tm, opp: r.opp, side: a.side, line: a.line, main: r.line, mu: r4(r.mu), muMkt: r4(r.muMkt), p: r4(a.p), pRaw: r4(a.pModel), pb: r4(a.pMkt), dk: a.dk, fd: a.fd, ox: a.ox, best: a.best, book: a.book, edge: r4(a.edge), ev: r4(a.ev), u: uu.u || 0, uT: uu.uT || uu.u || 0 };
-                    if (xByKey.has(k)) { if (xByKey.get(k).res == null) Object.assign(xByKey.get(k), rec); } else { xByKey.set(k, rec); xAdded++; }
-                  }
-                  for (const [k, p] of xByKey) if (p.m === 'sogAlt' && p.gid === String(e.id) && p.res == null && !xKeep.has(k)) { xByKey.delete(k); dropped++; }
-                } catch (err) { log(`Game ${e.id}: shots on goal model error: ${err.message}`); }
-                // trial: goalie saves (both sides of every priced starter) and the puck line (both sides)
-                try {
-                  const r4 = x => Number.isFinite(x) ? +x.toFixed(4) : null, keep = new Set();
-                  for (const r of T.svTonight(T.svState(), e, PF)) {
-                    if (r.line == null) continue;
-                    for (const s of ['o', 'u']) {
-                      if (r[s + 'Best'] == null) continue;
-                      const P_ = s === 'o' ? r.pO : r.pU, k = `v|${e.id}|${r.pid}|${s}`, uu = T.unitsFor('sv', P_, r[s + 'Best']) || {}, x = s === 'o' ? r.mk.ov : r.mk.un; keep.add(k);
-                      const rec = { k, m: 'sv', date: today, gid: String(e.id), start: e.date, pid: r.pid, n: r.n, gst: r.st || '', tm: r.tm, opp: r.opp, side: s, line: r.line, mu: r4(r.mu), shotsE: r4(r.shots), svE: r4(r.sv), p: r4(P_), pRaw: r4(s === 'o' ? r.pModelO : 1 - r.pModelO), pb: r4(s === 'o' ? r.mk.fair : 1 - r.mk.fair), dk: x.dk, fd: x.fd, ox: x.ox, best: r[s + 'Best'], book: r[s + 'Book'], edge: r4(r[s + 'Edge']), u: uu.u || 0, uT: uu.uT || uu.u || 0 };
-                      if (xByKey.has(k)) { if (xByKey.get(k).res == null) Object.assign(xByKey.get(k), rec); } else { xByKey.set(k, rec); xAdded++; }
-                    }
-                  }
-                  for (const r of T.plTonight(e, PF, gpX)) {
-                    const k = `p|${e.id}|${r.side}`, uu = T.unitsFor('pl', r.p, r.best) || {}; keep.add(k);
-                    const rec = { k, m: 'pl', date: today, gid: String(e.id), start: e.date, side: r.side, line: r.pt, tm: r.tm, opp: r.opp, ha: r.ha, aa: r.aa, h: r.h, a: r.a, pWin: r4(r.pWin), p: r4(r.p), pb: r4(r.pb), dk: r.dk, fd: r.fd, ox: r.ox, best: r.best, book: r.book, edge: r4(r.edge), ev: r4(r.ev), u: uu.u || 0, uT: uu.uT || uu.u || 0 };
-                    if (xByKey.has(k)) { if (xByKey.get(k).res == null) Object.assign(xByKey.get(k), rec); } else { xByKey.set(k, rec); xAdded++; }
-                  }
-                  // trial: blocked shots, assists, points (both sides of every priced line)
-                  const XPK = { blk: 'k', ast: 'i', pts: 'q' };
-                  for (const r of T.xpTonight(e, PF, allRows)) {
-                    for (const s of ['o', 'u']) {
-                      if (r[s + 'Best'] == null) continue;
-                      const P_ = s === 'o' ? r.pO : r.pU, k = `${XPK[r.m]}|${e.id}|${r.pid}|${s}|${r.line}`, uu = T.unitsFor(r.m, P_, r[s + 'Best']) || {}, x = s === 'o' ? r.mk.ov : r.mk.un; keep.add(k);
-                      const rec = { k, m: r.m, date: today, gid: String(e.id), start: e.date, pid: r.pid, n: r.n, pos: r.pos, tm: r.tm, opp: r.opp, side: s, line: r.line, mu: r4(r.mu), toi: Math.round(r.toi || 0), p: r4(P_), pRaw: r4(s === 'o' ? r.pModelO : 1 - r.pModelO), pb: Number.isFinite(r.mk.fair) ? r4(s === 'o' ? r.mk.fair : 1 - r.mk.fair) : null, dk: x.dk, fd: x.fd, ox: x.ox, best: r[s + 'Best'], book: r[s + 'Book'], edge: r4(r[s + 'Edge']), ev: r4(r[s + 'Ev']), u: uu.u || 0, uT: uu.uT || uu.u || 0 };
-                      if (xByKey.has(k)) { if (xByKey.get(k).res == null) Object.assign(xByKey.get(k), rec); } else { xByKey.set(k, rec); xAdded++; }
-                    }
-                  }
-                  for (const [k, p] of xByKey) if ((p.m === 'sv' || p.m === 'pl' || p.m === 'blk' || p.m === 'ast' || p.m === 'pts') && p.gid === String(e.id) && p.res == null && !keep.has(k)) { xByKey.delete(k); dropped++; }
-                } catch (err) { log(`Game ${e.id}: saves / puck line error: ${err.message}`); }
-                // first goal scorer: every player with a DraftKings first goal price
-                if (fgFitV) {
-                  try {
-                    const r4 = x => Number.isFinite(x) ? +x.toFixed(4) : null;
-                    const fKeep = new Set();
-                    for (const r of T.fgGame(gs.S, e, allRows, PF, fgATT, fgFitV).filter(x => x.fBest != null)) {
-                      const k = `f|${e.id}|${r.pid}`; fKeep.add(k); const rec = { k, date: today, gid: String(e.id), start: e.date, pid: r.pid, n: r.n, tm: r.tm, opp: r.opp, p: r4(r.fp), pt: r4(r.pTeam), dk: r.fdk, fd: r.ffd, ox: r.fox || null, best: r.fBest, book: r.fBook, u: (T.unitsFor('fg', r.fp, r.fBest, { shaky: r.lowN }) || {}).u || 0, imp: r4(r.fImp), fair: r4(r.fFair), edge: r4(r.fEdge), ev: Number.isFinite(r.fEv) ? +r.fEv.toFixed(2) : null, roi: r4(r.fRoi), x: r4(r.X), sh: r4(r.R), saved: now.toISOString() };
-                      if (fByKey.has(k)) { if (fByKey.get(k).res == null) Object.assign(fByKey.get(k), rec); } else { fByKey.set(k, rec); fAdded++; }
-                    }
-                    if (fKeep.size) for (const [k, p] of fByKey) if (p.gid === String(e.id) && p.res == null && !fKeep.has(k)) { fByKey.delete(k); dropped++; } // price gone or no longer matched to him
-                  } catch (err) { log(`Game ${e.id}: first goal model error: ${err.message}`); }
-                }
-                if (!rows.length) { log(`Game ${e.id}: no sportsbook prices matched yet`); continue; }
-                for (const r of rows) {
-                  const k = `${e.id}|${r.pid}`;
-                  const rec = { k, date: today, gid: String(e.id), start: e.date, pid: r.pid, n: r.n, pos: r.pos, tm: r.tm, opp: r.opp, gl: r.gl ? r.gl.n : '', glSt: r.gl ? r.gl.st || '' : '', role: r.role || '', gp: r.gp, crew: +(r.crew || 1).toFixed(3), mate: Number.isFinite(r.mate) ? +r.mate.toFixed(3) : null, p: +r.p.toFixed(4), pRaw: +r.pModel.toFixed(4), fair: +r.dkFair.toFixed(4), fairEven: Number.isFinite(r.dkFairEven) ? +r.dkFairEven.toFixed(4) : null, dk: r.dk, fd: r.fd != null ? r.fd : null, ox: r.ox || null, best: r.best, book: r.book, u: (T.unitsFor('goal', r.p, r.best, { shaky: r.lowN }) || {}).u || 0, imp: Number.isFinite(r.dkImp) ? +r.dkImp.toFixed(4) : null, edge: +r.edgeP.toFixed(4), ev: +r.ev.toFixed(2), roi: +r.roi.toFixed(4), res: null, saved: now.toISOString() };
-                  if (byKey.has(k)) { if (byKey.get(k).res == null) { Object.assign(byKey.get(k), rec); updated++; } } else { byKey.set(k, rec); added++; }
-                }
-                // a pending pick whose price disappeared (or no longer matches him, like a same-name mix-up) is removed instead of staying with a wrong price
-                { const keep = new Set(rows.map(r => `${e.id}|${r.pid}`)); for (const [k, p] of byKey) if (p.gid === String(e.id) && p.res == null && !keep.has(k)) { byKey.delete(k); dropped++; } }
+                  // a pending projection for a player no longer in the lineup is dropped
+                  if (keep.size) for (const [k, p] of pByKey) if (p.gid === String(e.id) && p.s == null && !p.v && !keep.has(k)) pByKey.delete(k);
+                } catch (err) { log(`Game ${e.id}: projection error: ${err.message}`); }
               }
             }
-            log(`Goal scorer picks saved: ${added} new, ${updated} refreshed. Game picks: ${gAdded} new. First goal prices: ${fAdded} new. Shots on goal: ${sAdded} new. Removed ${dropped} pending picks that lost their price.`);
+            log(`Game model win chances: ${gAdded} new games. Player projections: ${pAdded} new, ${pUpd} refreshed.`);
 
-            // 2) grade finished games
-            let graded = 0;
-            const open = [...byKey.values()].filter(p => p.res == null && new Date(p.start) < new Date(now - 4 * 3600e3));
-            const gids = [...new Set(open.map(p => p.gid))];
-            for (const gid of gids) {
-              let g = null; try { g = await T.getGame(gid); } catch (e) { log(`Game ${gid}: ${e.message}`); }
-              if (!g || !g.final) continue;
-              for (const p of open.filter(x => x.gid === gid)) {
-                const s = g.sk[p.pid];
-                if (!s || !(s.toi > 0)) { p.res = 'V'; p.goals = 0; } // didn't play: sportsbooks void the bet
-                else { p.goals = s.g; p.res = s.g > 0 ? 'W' : 'L'; }
-                { const px = p.best != null ? p.best : p.dk; p.profit = p.res === 'W' ? (px < 0 ? 100 : px) : p.res === 'L' ? -(px < 0 ? -px : 100) : 0; } // the better book's price
-                graded++;
-              }
-            }
-            // grade game picks
-            let gGraded = 0;
-            for (const p of [...gByKey.values()].filter(p => p.hw == null && new Date(p.start) < new Date(now - 4 * 3600e3))) {
-              let g = null; try { g = await T.getGame(p.gid); } catch (e) { log(`Game ${p.gid}: ${e.message}`); }
-              if (!g || !g.final) continue;
+            // 2) grade finished games from the official box score
+            let gGraded = 0, pGraded = 0; const GC = {};
+            const getG = async gid => { if (gid in GC) return GC[gid]; let g = null; try { g = await T.getGame(gid); } catch (e) { log(`Game ${gid}: ${e.message}`); } return (GC[gid] = g); };
+            const done = x => new Date(x.start) < new Date(now - 4 * 3600e3);
+            for (const p of [...gByKey.values()].filter(p => p.hw == null && done(p))) {
+              const g = await getG(p.gid); if (!g || !g.final) continue;
               p.hs = g.home.score; p.as = g.away.score; p.hw = g.home.score > g.away.score; p.ot = !!(g.ot || g.so);
-              const price = p.side === 'h' ? (p.bH != null ? p.bH : p.mlH) : (p.bA != null ? p.bA : p.mlA), won = p.side === 'h' ? p.hw : !p.hw; // the better book's price
-              p.profit = won ? (price < 0 ? 100 : price) : -(price < 0 ? -price : 100);
               gGraded++;
             }
-            // grade first goal scorer picks (a shootout isn't a goal; a player who didn't play is void)
-            let fGraded = 0; const fOpen = [...fByKey.values()].filter(p => p.res == null && new Date(p.start) < new Date(now - 4 * 3600e3));
-            for (const gid of [...new Set(fOpen.map(p => p.gid))]) {
-              let g = null; try { g = await T.getGame(gid); } catch (e) { log(`Game ${gid}: ${e.message}`); }
-              if (!g || !g.final) continue;
-              const fg = (g.shots || []).filter(x => x.t === 0 && x.per >= 1 && x.per <= 4).sort((a, b) => a.per - b.per || a.sec - b.sec)[0], first = fg ? fg.pl : null;
-              for (const p of fOpen.filter(x => x.gid === gid)) {
-                const s = g.sk[p.pid];
-                p.res = !s || !(s.toi > 0) ? 'V' : first === p.pid ? 'W' : 'L';
-                { const px = p.best != null ? p.best : p.dk; p.profit = p.res === 'W' ? (px < 0 ? 100 : px) : p.res === 'L' ? -(px < 0 ? -px : 100) : 0; } // the better book's price
-                fGraded++;
-              }
+            for (const p of [...pByKey.values()].filter(p => p.s == null && !p.v && done(p))) {
+              const g = await getG(p.gid); if (!g || !g.final) continue;
+              const s = g.sk[p.pid];
+              if (!s || !(s.toi > 0)) p.v = 1; // didn't play: not counted
+              else { p.s = s.sog || 0; p.g = s.g || 0; p.toi = Math.round(s.toi); }
+              pGraded++;
             }
-            // grade shots on goal picks from the official box score (a player who didn't play is void; landing exactly on the line is a push)
-            let sGraded = 0; const sOpen = [...sByKey.values()].filter(p => p.res == null && new Date(p.start) < new Date(now - 4 * 3600e3));
-            for (const gid of [...new Set(sOpen.map(p => p.gid))]) {
-              let g = null; try { g = await T.getGame(gid); } catch (e) { log(`Game ${gid}: ${e.message}`); }
-              if (!g || !g.final) continue;
-              for (const p of sOpen.filter(x => x.gid === gid)) {
-                const s = g.sk[p.pid];
-                if (s) { p.evA = Math.max(0, (s.toi || 0) - (s.pp || 0)); p.ppA = s.pp || 0; } // actual minutes, to check the projection later
-                if (!s || !(s.toi > 0)) { p.res = 'V'; p.shots = 0; } else { p.shots = s.sog || 0; p.res = p.shots === p.line ? 'PU' : (p.shots > p.line) === (p.side === 'o') ? 'W' : 'L'; }
-                { const px = p.best; p.profit = p.res === 'W' ? (px < 0 ? 100 : px) : p.res === 'L' ? -(px < 0 ? -px : 100) : 0; }
-                sGraded++;
-              }
-            }
-            // grade trial-market picks from the official box score
-            let xGraded = 0; const xOpen = [...xByKey.values()].filter(p => p.res == null && new Date(p.start) < new Date(now - 4 * 3600e3));
-            try { for (const gid of [...new Set(xOpen.map(p => p.gid))]) {
-              let g = null; try { g = await T.getGame(gid); } catch (e) { log(`Game ${gid}: ${e.message}`); }
-              if (!g || !g.final) continue;
-              for (const p of xOpen.filter(x => x.gid === gid)) {
-                if (p.m === 'sogAlt') { const s = g.sk[p.pid]; if (!s || !(s.toi > 0)) { p.res = 'V'; p.shots = 0; } else { p.shots = s.sog || 0; p.res = p.shots === p.line ? 'PU' : (p.shots > p.line) === (p.side === 'o') ? 'W' : 'L'; } }
-                else if (p.m === 'sv') { const q = (g.gk || {})[p.pid]; if (!q || !(q.toi > 0)) { p.res = 'V'; p.saves = 0; } else { p.saves = q.sv || 0; p.toiA = q.toi; p.res = p.saves === p.line ? 'PU' : (p.saves > p.line) === (p.side === 'o') ? 'W' : 'L'; } }
-                else if (p.m === 'blk' || p.m === 'ast' || p.m === 'pts') { const q = g.sk[p.pid]; if (!q || !(q.toi > 0)) { p.res = 'V'; p[p.m] = 0; } else { const v = p.m === 'blk' ? (q.bs || 0) : p.m === 'ast' ? (q.a || 0) : (q.g || 0) + (q.a || 0); p[p.m] = v; p.toiA = q.toi; p.res = v === p.line ? 'PU' : (v > p.line) === (p.side === 'o') ? 'W' : 'L'; } }
-                else if (p.m === 'pl') { const m = g.home.score - g.away.score, v = (p.side === 'h' ? m : -m) + p.line; p.score = `${g.away.score}-${g.home.score}`; p.res = v > 0 ? 'W' : v < 0 ? 'L' : 'PU'; }
-                xGraded++;
-              }
-            } } catch (err) { log(`Trial-market grading error: ${err.message}`); }
-            try { T.trialFit({ xm: [...xByKey.values()], games: [...gByKey.values()] }); } catch (err) { log(`Trial check error: ${err.message}`); }
-            log(`Graded ${graded} goal scorer picks, ${gGraded} game picks, ${fGraded} first goal prices, ${sGraded} shots on goal picks and ${xGraded} trial-market picks. Trial markets: ${T.TRIAL_MKTS.map(m => { const x = T.UNITS.trial[m] || { n: 0 }; return `${m} ${x.n} graded${x.ok ? ' (passed)' : ''}`; }).join(', ')}.`);
+            log(`Graded ${gGraded} games and ${pGraded} player projections.`);
             // today's model test scores, for the accuracy-over-time charts (one snapshot per day)
             const hist = (picks.hist || []).filter(h => h.date !== today), snap = { date: today };
             if (gmOK) { const M = T.GM.model; snap.gm = { n: M.nRows, test: M.nTest, acc: +M.sKeep.acc.toFixed(4), ll: +M.sKeep.ll.toFixed(4), base: +M.sBase.ll.toFixed(4), mktAcc: M.market ? +M.market.acc.toFixed(4) : null, mktLl: M.market ? +M.market.ll.toFixed(4) : null }; }
             if (gs && gs.bt) snap.gs = { n: gs.bt.n, games: T.A.filtered.length, brier: +gs.bt.brier.toFixed(5), brierBase: +gs.bt.brierBase.toFixed(5) };
             if (snap.gm || snap.gs) hist.push(snap);
-            let recs = picks.recs || []; const RM = { byKey, fByKey, sByKey, gByKey, xByKey, LF, watch0: picks.watch || [], watch: picks.watch || [], oddsOff: !!(PF && PF.oddsOff) };
-            try { recs = await updateRecs(T, RM, picks.recs, now); } catch (err) { log(`Recommendation log error: ${err.message}`); }
-            const sent = await notifyNew({ byKey, fByKey, sByKey, gByKey, xByKey }, now, recs);
-            await notifyStatus(now, { byKey, sByKey, gByKey, xByKey, sent, graded: graded + gGraded + fGraded + sGraded + xGraded });
-            const out = { updated: now.toISOString(), picks: [...byKey.values()].sort((a, b) => a.start < b.start ? -1 : a.start > b.start ? 1 : b.ev - a.ev), games: [...gByKey.values()].sort((a, b) => a.start < b.start ? -1 : 1), first: [...fByKey.values()].sort((a, b) => a.start < b.start ? -1 : a.start > b.start ? 1 : b.p - a.p), sog: [...sByKey.values()].sort((a, b) => a.start < b.start ? -1 : a.start > b.start ? 1 : b.ev - a.ev), hist: hist.sort((a, b) => a.date < b.date ? -1 : 1), recs, watch: RM.watch, books: (() => { try { return bookTally(picks.books, now); } catch (err) { log(`Book report error: ${err.message}`); return picks.books || null; } })(), xm: [...xByKey.values()].sort((a, b) => a.start < b.start ? -1 : a.start > b.start ? 1 : 0) };
+            const out = { ...picks, updated: now.toISOString(), games: [...gByKey.values()].sort((a, b) => a.start < b.start ? -1 : 1), hist: hist.sort((a, b) => a.date < b.date ? -1 : 1), proj: [...pByKey.values()].sort((a, b) => a.start < b.start ? -1 : a.start > b.start ? 1 : 0), watch: [] };
             fs.writeFileSync('picks.json', JSON.stringify(out));
             return out;
           }
-          // phone notifications through ntfy.sh: each recommended bet (0.5u+) once, before its game starts, and again only if its
-          // recommended size goes up. Needs the NTFY_TOPIC secret; without it nothing is sent and nothing is marked.
-          async function notifyNew(M, now, recs = []) {
-            const topic = (process.env.NTFY_TOPIC || '').trim(); if (!topic) return;
-            const BKN = { dk: 'DraftKings', fd: 'FanDuel', cz: 'Caesars', fn: 'Fanatics', sc: 'theScore' };
-            const am = v => v == null || !Number.isFinite(+v) ? '–' : (+v > 0 ? '+' : '') + Math.round(+v);
-            const tm = d => new Date(d).toLocaleTimeString('en-US', { timeZone: 'America/New_York', hour: 'numeric', minute: '2-digit' });
-            const ed = e => Number.isFinite(e) ? ` · edge ${e > 0 ? '+' : '−'}${Math.abs(e * 100).toFixed(1)} pts` : '';
-            const act = new Set(recs.filter(r => r.status === 'active').map(r => r.id));
-            const due = (p, id) => p.res == null && new Date(p.start) > now && (p.u || 0) >= .5 && act.has(id) && (!p.nt || p.u >= (p.ntU || 0) + .5);
-            const items = [];
-            for (const p of M.byKey.values()) if (due(p, `goal|${p.gid}|${p.pid}`)) items.push([p, `🥅 ${p.n} anytime goal · ${am(p.best != null ? p.best : p.dk)} ${BKN[p.book] || ''} · ${p.u}u${ed(p.edge)}`]);
-            for (const p of M.fByKey.values()) if (due(p, `fg|${p.gid}|${p.pid}`)) items.push([p, `🚨 ${p.n} FIRST goal · ${am(p.best != null ? p.best : p.dk)} ${BKN[p.book] || ''} · ${p.u}u${ed(p.edge)}`]);
-            for (const p of M.sByKey.values()) if (due(p, `sog|${p.gid}|${p.pid}|${p.side}|${p.line}`)) items.push([p, `🏒 ${p.n} ${p.side === 'o' ? 'OVER' : 'UNDER'} ${p.line} shots · ${am(p.best)} ${BKN[p.book] || ''} · ${p.u}u${ed(p.edge)}`]);
-            for (const p of (M.xByKey ? M.xByKey.values() : [])) if (due(p, `${p.m}|${p.gid}|${p.pid || '-'}|${p.side}|${p.line}`)) items.push([p, p.m === 'sv' ? `🧤 ${p.n} ${p.side === 'o' ? 'OVER' : 'UNDER'} ${p.line} saves · ${am(p.best)} ${BKN[p.book] || ''} · ${p.u}u${ed(p.edge)}` : p.m === 'pl' ? `🏒 ${p.side === 'h' ? p.ha : p.aa} ${p.line > 0 ? '+' : ''}${p.line} puck line · ${am(p.best)} ${BKN[p.book] || ''} · ${p.u}u${ed(p.edge)}` : `${({ blk: '🧱', ast: '🅰️', pts: '⭐' })[p.m] || '🪜'} ${p.n} ${p.side === 'o' ? 'OVER' : 'UNDER'} ${p.line} ${({ blk: 'blocked shots', ast: 'assists', pts: 'points' })[p.m] || 'shots (alt)'} · ${am(p.best)} ${BKN[p.book] || ''} · ${p.u}u${ed(p.edge)}`]);
-            for (const p of M.gByKey.values()) if (p.hw == null && due(p, `ml|${p.gid}|${p.side}`)) { const h = p.side === 'h'; items.push([p, `🧠 ${h ? p.ha : p.aa} moneyline vs ${h ? p.aa : p.ha} · ${am(h ? (p.bH != null ? p.bH : p.mlH) : (p.bA != null ? p.bA : p.mlA))} ${BKN[p.book] || ''} · ${p.u}u${ed(p.edge)}`]); }
-            // recommendations that ended before their game: ask whether you bet them (once each)
-            const gone = recs.filter(r => r.status === 'expired' && !r.ntE && new Date(r.start) > now);
-            const recLbl = r => r.m === 'ml' ? `${r.tmA} moneyline` : r.m === 'pl' ? `${r.tmA} ${r.line > 0 ? '+' : ''}${r.line} puck line` : r.m === 'sv' ? `${r.n} ${r.side === 'o' ? 'OVER' : 'UNDER'} ${r.line} saves` : r.m === 'sogAlt' ? `${r.n} ${r.side === 'o' ? 'OVER' : 'UNDER'} ${r.line} shots (alt)` : (r.m === 'blk' || r.m === 'ast' || r.m === 'pts') ? `${r.n} ${r.side === 'o' ? 'OVER' : 'UNDER'} ${r.line} ${({ blk: 'blocked shots', ast: 'assists', pts: 'points' })[r.m]}` : r.m === 'sog' ? `${r.n} ${r.side === 'o' ? 'OVER' : 'UNDER'} ${r.line} shots` : r.m === 'fg' ? `${r.n} FIRST goal` : `${r.n} anytime goal`;
-            if (!items.length && !gone.length) { log('Notifications: nothing new.'); return 0; }
-              if (!items.length) { log(`Notifications: ${gone.length} recommendation(s) ended, no new bets, so nothing sent (Nov 20, 2026: phone alerts only for new recommended bets; ended ones show on the Recommended Bets tab).`); return 0; }
-            items.sort((a, b) => a[0].start < b[0].start ? -1 : a[0].start > b[0].start ? 1 : b[0].u - a[0].u);
-            const lines = []; let lastT = '';
-            for (const [p, txt] of items.slice(0, 20)) { const t = tm(p.start); if (t !== lastT) { lines.push(`— ${t} ET —`); lastT = t; } lines.push(txt + (p.nt ? ' (size raised)' : '')); }
-            if (items.length > 20) lines.push(`+${items.length - 20} more on the dashboard`);
-            if (gone.length) { lines.push('— No longer recommended: did you bet these? Record it under Recommended Bets —'); for (const r of gone.slice(0, 10)) lines.push(`⚠️ ${recLbl(r)} · was ${am(r.first.price)} ${BKN[r.first.book] || ''} ${r.first.u}u · ${r.why}`); if (gone.length > 10) lines.push(`+${gone.length - 10} more`); }
-            const units = items.reduce((s, [p]) => s + p.u, 0);
-            try {
-              const r = await fetch('https://ntfy.sh/' + encodeURIComponent(topic), { method: 'POST', body: lines.join('\n'), headers: { Title: items.length ? `Ice Lab: ${items.length} new recommended bet${items.length === 1 ? '' : 's'} (${units}u)${gone.length ? ` + ${gone.length} ended` : ''}` : `Ice Lab: ${gone.length} recommendation${gone.length === 1 ? '' : 's'} ended - did you bet ${gone.length === 1 ? 'it' : 'them'}?`, Priority: items.length ? 'high' : '1', Tags: 'ice_hockey', Click: 'https://lutzcody182.github.io/NHL-Dashboard/#recs' } });
-              if (!r.ok) { log('::warning::Notification failed: HTTP ' + r.status); return 0; }
-              for (const [p] of items) { p.nt = now.toISOString(); p.ntU = p.u; }
-              for (const r of gone) r.ntE = now.toISOString();
-              log(`Notifications: sent ${items.length} new recommended bet${items.length === 1 ? '' : 's'} and ${gone.length} ended recommendation${gone.length === 1 ? '' : 's'} to your phone.`);
-              return items.length;
-            } catch (e) { log('::warning::Notification failed: ' + e.message); return 0; }
-          }
-          /* BOOK REPORT: running tallies per book, for shots on goal (main lines) and anytime goal, from every pick run's odds file.
-             For each prop it keeps the first price each book showed and the latest prices; once the game starts it scores each book:
-             best = how often it had the best price at the last pick run before puck drop, margin = its built-in margin (shots),
-             off = how far its FIRST price was from where the books ended up (lower = a sharper book that moves early). */
-          function bookTally(B0, now) {
-            let PF = null; try { PF = JSON.parse(fs.readFileSync('props.json', 'utf8')); } catch (e) { return B0 || null; }
-            const B = B0 && B0.v === 1 ? B0 : { v: 1, since: now.toISOString(), open: {}, t: { sog: {}, goal: {} } };
-            const BKS = ['dk', 'fd', 'cz', 'fn', 'sc', 'pn'], imp = a => a > 0 ? 100 / (a + 100) : -a / (-a + 100);
-            const nm = v => String(v || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z]/g, '');
-            const tl = (m, b) => B.t[m][b] || (B.t[m][b] = { n: 0, best: 0, bestN: 0, marg: 0, margN: 0, off: 0, offN: 0 });
-            for (const g of PF.games || []) {
-              const st = new Date(g.commence); if (!(st > now)) continue;
-              for (const r of g.sog || []) for (const b of BKS) { const v = r[b]; if (!(Array.isArray(v) && v.length === 3 && v[1] != null && v[2] != null)) continue;
-                const k = `s|${g.id}|${nm(r.n)}|${v[0]}`, o = B.open[k] || (B.open[k] = { s: g.commence, f: {}, l: {} }); const fair = imp(v[1]) / (imp(v[1]) + imp(v[2]));
-                if (o.f[b] == null) o.f[b] = +fair.toFixed(4); o.l[b] = [v[1], v[2]]; }
-              for (const r of g.players || []) for (const b of BKS) { const v = b === 'dk' ? r.price : r[b]; if (!Number.isFinite(v)) continue;
-                const k = `g|${g.id}|${nm(r.n)}`, o = B.open[k] || (B.open[k] = { s: g.commence, f: {}, l: {} }); if (o.f[b] == null) o.f[b] = +imp(v).toFixed(4); o.l[b] = v; }
-            }
-            // games that have started: score each book on that prop, then forget it
-            for (const [k, o] of Object.entries(B.open)) {
-              if (new Date(o.s) > now) continue; delete B.open[k];
-              const bs = Object.keys(o.l); if (bs.length < 3) continue;
-              if (k[0] === 's') {
-                const fair = b => imp(o.l[b][0]) / (imp(o.l[b][0]) + imp(o.l[b][1])), cons = bs.reduce((a, b) => a + fair(b), 0) / bs.length, bet = bs.filter(b => b !== 'pn');
-                for (const b of bs) { const t = tl('sog', b); t.n++; t.marg += imp(o.l[b][0]) + imp(o.l[b][1]) - 1; t.margN++; if (o.f[b] != null) { t.off += Math.abs(o.f[b] - cons); t.offN++; } }
-                if (bet.length >= 2) for (const i of [0, 1]) { const top = Math.max(...bet.map(b => o.l[b][i])); for (const b of bet) { const t = tl('sog', b); t.bestN++; if (o.l[b][i] === top) t.best++; } }
-              } else {
-                const ps = bs.map(b => imp(o.l[b])).sort((a, b) => a - b), med = ps.length % 2 ? ps[(ps.length - 1) / 2] : (ps[ps.length / 2 - 1] + ps[ps.length / 2]) / 2, bet = bs.filter(b => b !== 'pn');
-                for (const b of bs) { const t = tl('goal', b); t.n++; if (o.f[b] != null && med > 0) { t.off += Math.abs(o.f[b] - med) / med; t.offN++; } }
-                if (bet.length >= 2) { const top = Math.max(...bet.map(b => o.l[b])); for (const b of bet) { const t = tl('goal', b); t.bestN++; if (o.l[b] === top) t.best++; } }
-              }
-            }
-            B.updated = now.toISOString();
-            return B;
-          }
-          // a quiet "the run worked" notification after every pick run (ICE_STATUS=props) and goalie re-pick (ICE_STATUS=repick),
-          // even when there are no new bets, so a missing one means a run didn't happen. Failed runs send their own alert from the workflow.
-          async function notifyStatus(now, M) {
-            const topic = (process.env.NTFY_TOPIC || '').trim(), kind = (process.env.ICE_STATUS || '').trim(); if (!topic || !kind) return;
-            if (process.env.ICE_STATUS_PUSH !== 'on') { log('Run-status notification: off (phone alerts only for new recommended bets).'); return; }
-            try {
-              const tm = d => new Date(d).toLocaleTimeString('en-US', { timeZone: 'America/New_York', hour: 'numeric', minute: '2-digit' });
-              const up = p => p.res == null && new Date(p.start) > now, cnt = it => [...it].filter(up).length;
-              const games = new Set([...M.gByKey.values(), ...M.byKey.values(), ...M.sByKey.values()].filter(up).map(p => p.gid)).size;
-              let PF = null; try { PF = JSON.parse(fs.readFileSync('props.json', 'utf8')); } catch (e) {}
-              const oddsAge = PF && PF.updated ? Math.round((now - new Date(PF.updated)) / 60000) : null;
-              const lines = [
-                `${games} upcoming game${games === 1 ? '' : 's'} priced · ${cnt(M.byKey.values())} goal, ${cnt(M.sByKey.values())} shots, ${cnt(M.gByKey.values())} game and ${cnt(M.xByKey.values())} trial picks saved`,
-                M.sent ? `${M.sent} new recommended bet${M.sent === 1 ? '' : 's'} (sent in a separate alert)` : 'No new recommended bets this run',
-                `${M.graded} finished pick${M.graded === 1 ? '' : 's'} graded`,
-                PF ? `Odds from ${oddsAge != null && oddsAge <= 1 ? 'this run' : oddsAge != null ? (oddsAge < 90 ? `${oddsAge} min ago` : `${Math.round(oddsAge / 60)} hours ago`) : 'unknown time'}${Number.isFinite(+PF.remaining) ? ` · ${(+PF.remaining).toLocaleString('en-US')} API credits left` : ''}` : 'No odds file found'];
-              const r = await fetch('https://ntfy.sh/' + encodeURIComponent(topic), { method: 'POST', body: lines.join('\n'), headers: { Title: `${kind === 'repick' ? 'Goalie re-pick' : 'Pick run'} done - ${tm(now)} ET`, Priority: '1', Tags: kind === 'repick' ? 'repeat' : 'white_check_mark' } });
-              log(r.ok ? 'Run-status notification sent.' : '::warning::Run-status notification failed: HTTP ' + r.status);
-            } catch (e) { log('::warning::Run-status notification failed: ' + e.message); }
-          }
-          // permanent recommendation log (picks.json → recs): every bet the dashboard recommends (0.5u+) gets one record with a unique
-          // ID that is never deleted. If it stops being recommended before its game (price gone, line moved, edge dropped) it's marked
-          // "expired" with the reason; when the game starts it's "closed"; after the game it's graded from the box score. So a bet you
-          // placed on it can always be recorded and checked later, even after the model drops it.
-          async function updateRecs(T, M, recs0, now) {
-            const R = new Map((recs0 || []).map(r => [r.id, r])), cur = new Map(), iso = now.toISOString();
-            const pre = p => p.res == null && new Date(p.start) > now && (p.u || 0) >= .5;
-            const ab = id => { try { return (T.TM(id) || {}).abbr || ''; } catch (e) { return ''; } };
-            for (const p of M.byKey.values()) if (pre(p)) cur.set(`goal|${p.gid}|${p.pid}`, { m: 'goal', p, price: p.best != null ? p.best : p.dk });
-            for (const p of M.fByKey.values()) if (pre(p)) cur.set(`fg|${p.gid}|${p.pid}`, { m: 'fg', p, price: p.best != null ? p.best : p.dk });
-            for (const p of M.sByKey.values()) if (pre(p)) cur.set(`sog|${p.gid}|${p.pid}|${p.side}|${p.line}`, { m: 'sog', p, price: p.best });
-            for (const p of (M.xByKey ? M.xByKey.values() : [])) if (pre(p)) cur.set(`${p.m}|${p.gid}|${p.pid || '-'}|${p.side}|${p.line}`, { m: p.m, p, price: p.best });
-            for (const p of M.gByKey.values()) if (p.hw == null && pre(p)) { const h = p.side === 'h'; cur.set(`ml|${p.gid}|${p.side}`, { m: 'ml', p, price: h ? (p.bH != null ? p.bH : p.mlH) : (p.bA != null ? p.bA : p.mlA) }); }
-            // ODDS TURNED OFF (Nov 28, 2026, your call): the job no longer pulls sportsbook odds from The Odds API, so the saved prices
-            // are old. No sportsbook-priced bet is recommended (any still showing ends); the game model's moneyline uses ESPN's lines.
-            if (M.oddsOff) for (const k of [...cur.keys()]) if (!k.startsWith('ml|')) cur.delete(k);
-            const snap = x => ({ t: iso, price: x.price != null ? +x.price : null, book: x.p.book || 'dk', u: x.p.u, p: Number.isFinite(x.p.p) ? (x.m === 'ml' && x.p.side === 'a' ? +(1 - x.p.p).toFixed(4) : x.p.p) : null, edge: x.p.edge });
-            const pts = e => Number.isFinite(e) ? `${e > 0 ? '+' : '−'}${Math.abs(e * 100).toFixed(1)} pts` : '';
-            const am = v => v == null || !Number.isFinite(+v) ? '–' : (+v > 0 ? '+' : '') + Math.round(+v);
-            let created = 0, ended = 0, graded = 0;
-            /* GATES (Nov 2026): a bet the model likes is only RECOMMENDED when
-                 - puck drop is 3 hours away or less (earlier flags lost money: news comes out during the day),
-                 - both starting goalies are confirmed (not for shots on goal: the goalie isn't in that model),
-                 - the price hasn't moved 2+ pts (of chance) against it since the job first saw it,
-                 - the player hasn't dropped down RotoGrinders' projected lines / off PP1 / out of the lineup since then,
-                 - and, for shots, the edge isn't over 3.5 pts (big edges usually mean missed news).
-               Until then it sits on the watch list (picks.json "watch") with the reasons. */
-            const W = new Map((M.watch0 || []).filter(w => w && new Date(w.start) > now).map(w => [w.id, w]));
-            const imp = a => a == null || !Number.isFinite(+a) ? NaN : +a < 0 ? -a / (-a + 100) : 100 / (+a + 100);
-            const etT = d => new Date(d).toLocaleTimeString('en-US', { timeZone: 'America/New_York', hour: 'numeric', minute: '2-digit' });
-            const nm = v => String(v || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z ]/g, ' ').replace(/\s+/g, ' ').trim();
-            const tmName = id => { try { const t = T.TM(id) || {}; return t.name || t.displayName || ''; } catch (e) { return ''; } };
-            const slotOf = (tmId, name) => {
-              const LF = M.LF; if (!LF || !Array.isArray(LF.games)) return null;
-              const tn = nm(tmName(tmId)), last = tn.split(' ').pop(); if (!tn) return null;
-              let team = null; for (const g of LF.games) for (const t of g.teams || []) { const x = nm(t.team); if (x === tn || (last && x.split(' ').pop() === last)) team = t; }
-              if (!team) return null;
-              if (!(team.groups || []).length) return { posted: false };
-              const pn = nm(name), pl = pn.split(' ').pop(), pf = pn[0];
-              for (const gr of team.groups) { const ps = gr.players || []; for (let i = 0; i < ps.length; i++) { const q = nm(ps[i].n);
-                if (q === pn || (q.split(' ').pop() === pl && q[0] === pf)) { const d = /def/i.test(gr.label || ''), m = String(gr.label || '').match(/\d+/);
-                  return { posted: true, found: true, d, line: d ? Math.floor(i / 2) + 1 : (m ? +m[0] : 9), pp: ps[i].pp || '' }; } } }
-              return { posted: true, found: false };
-            };
-            const slotTxt = q => q.d ? `pair ${q.line}` : `line ${q.line}`;
-            const gates = (x, id) => {
-              const p = x.p, why = [], price = x.price != null ? +x.price : null, skater = ['goal', 'fg', 'sog', 'sogAlt', 'blk', 'ast', 'pts'].includes(x.m) && p.pid;
-              const slot = skater ? slotOf(p.tm, p.n) : null, h = p.side === 'h', gm = x.m === 'ml' || x.m === 'pl';
-              let w = W.get(id);
-              if (!w) { w = { id, m: x.m, gid: p.gid, pid: gm ? null : (p.pid || null), n: x.m === 'ml' ? `${h ? p.ha : p.aa} moneyline` : x.m === 'pl' ? `${h ? p.ha : p.aa} ${p.line > 0 ? '+' : ''}${p.line}` : p.n,
-                tmA: gm ? (h ? p.ha : p.aa) : ab(p.tm), oppA: gm ? (h ? p.aa : p.ha) : ab(p.opp), side: p.side || null, line: p.line != null ? p.line : null, start: p.start, t0: iso, px0: price, slot0: slot && slot.found ? slot : null };
-                W.set(id, w); }
-              else if (!w.slot0 && slot && slot.found) w.slot0 = slot;
-              const s = snap(x); Object.assign(w, { upd: iso, price, book: s.book, u: p.u, p: s.p, edge: p.edge, slot: slot && slot.found ? slot : null });
-              if (x.m === 'sog' && p.edge > .035) why.push({ k: 'cap', t: `edge ${pts(p.edge)} is over 3.5 pts: usually missed news (line change, scratch), check before betting` });
-              if (new Date(p.start) - now > 3 * 3600e3) why.push({ k: 'time', t: `opens 3 hours before puck drop (${etT(new Date(p.start) - 3 * 3600e3)} ET)` });
-              const g = M.gByKey.get(`g|${p.gid}`);
-              // the starting goalie isn't part of the shots model, so shots bets (main and alternate lines) don't wait for goalies
-              if (g && x.m !== 'sog' && x.m !== 'sogAlt' && x.m !== 'blk') { const c = [g.gHs, g.gAs].filter(v => /confirm/i.test(v || '')).length; if (c < 2) why.push({ k: 'goalie', t: c ? 'waiting for the other starting goalie to be confirmed' : 'waiting for both starting goalies to be confirmed' }); }
-              if (Number.isFinite(imp(w.px0)) && Number.isFinite(imp(price)) && imp(price) - imp(w.px0) >= .02) why.push({ k: 'moved', t: `price moved against it: ${am(w.px0)} → ${am(price)} since ${etT(w.t0)} ET` });
-              if (w.slot0 && slot && slot.posted) {
-                if (!slot.found) why.push({ k: 'lineup', t: 'no longer in the projected lineup' });
-                else { if (slot.line > w.slot0.line && slot.d === w.slot0.d) why.push({ k: 'lineup', t: `moved down from ${slotTxt(w.slot0)} to ${slotTxt(slot)}` });
-                  if (w.slot0.pp === 'PP1' && slot.pp !== 'PP1') why.push({ k: 'lineup', t: 'moved off the first power-play unit' }); }
-              }
-              w.why = why; return why;
-            };
-            /* ONE BET PER PLAYER PER GAME (Nov 17, 2026): several bets on one player stack the same risk (a scratch, a quiet night) and
-               can even work against each other (to score + under shots). Among the bets on a player that pass every gate, only the one
-               with the biggest edge is recommended; if he already has an active recommendation in this game, no second one is added. */
-            const WHY = new Map(); for (const [id, x] of cur) WHY.set(id, gates(x, id));
-            const mkTxt = x => ({ goal: 'to score', fg: 'first goal', sog: `${x.p.side === 'o' ? 'over' : 'under'} ${x.p.line} shots`, sogAlt: `${x.p.side === 'o' ? 'over' : 'under'} ${x.p.line} shots (alt)`, blk: `${x.p.side === 'o' ? 'over' : 'under'} ${x.p.line} blocked shots`, ast: `${x.p.side === 'o' ? 'over' : 'under'} ${x.p.line} assists`, pts: `${x.p.side === 'o' ? 'over' : 'under'} ${x.p.line} points` })[x.m] || x.m;
-            const PLY = new Map(); // gid|pid → candidate ids that passed every gate
-            for (const [id, x] of cur) if (x.p.pid && !['ml', 'pl', 'sv'].includes(x.m) && !WHY.get(id).length) { const k = `${x.p.gid}|${x.p.pid}`; (PLY.get(k) || PLY.set(k, []).get(k)).push(id); }
-            for (const [k, ids] of PLY) {
-              const act = [...R.values()].find(r => r.status === 'active' && r.pid && `${r.gid}|${r.pid}` === k); // he already has a live recommendation
-              const keep = act ? (ids.includes(act.id) ? act.id : null) : ids.reduce((a, b) => (cur.get(b).p.edge || 0) > (cur.get(a).p.edge || 0) ? b : a);
-              for (const id of ids) if (id !== keep) {
-                const t = act ? `one bet per player: already recommended ${act.n} ${act.m === 'goal' ? 'to score' : act.m === 'fg' ? 'first goal' : `${act.side === 'o' ? 'over' : 'under'} ${act.line}${act.m === 'sog' ? ' shots' : ''}`}` : `one bet per player: ${mkTxt(cur.get(keep))} has the bigger edge (${pts(cur.get(keep).p.edge)})`;
-                WHY.get(id).push({ k: 'player', t }); const w = W.get(id); if (w) w.why = WHY.get(id);
-              }
-            }
-            for (const [id, x] of cur) {
-              const p = x.p, r = R.get(id), s = snap(x);
-              const why = WHY.get(id);
-              if (why.length) {
-                const hard = why.filter(w => w.k === 'moved' || w.k === 'lineup' || w.k === 'cap');
-                if (r && r.status === 'active') {
-                  if (hard.length) { r.status = 'expired'; r.why = hard.map(w => w.t).join('; '); if (x.price != null) r.endPrice = +x.price; r.ended = iso; r.hist.push({ t: iso, s: 'expired', why: r.why }); ended++; }
-                  else r.last = s; // recommended before the gates existed: kept until its game
-                }
-                continue;
-              }
-              if (!r) {
-                const ml = x.m === 'ml', h = p.side === 'h', gm = ml || x.m === 'pl', lined = ['sog', 'sogAlt', 'sv', 'pl', 'blk', 'ast', 'pts'].includes(x.m);
-                R.set(id, { id, k: p.k || null, m: x.m, gid: p.gid, start: p.start, date: p.date, pid: gm ? null : p.pid, n: ml ? `${h ? p.ha : p.aa} moneyline` : x.m === 'pl' ? `${h ? p.ha : p.aa} ${p.line > 0 ? '+' : ''}${p.line}` : p.n,
-                  tm: gm ? (h ? p.h : p.a) : p.tm, opp: gm ? (h ? p.a : p.h) : p.opp, tmA: gm ? (h ? p.ha : p.aa) : ab(p.tm), oppA: gm ? (h ? p.aa : p.ha) : ab(p.opp), home: gm ? p.ha : null,
-                  side: lined || ml ? p.side : null, line: lined ? p.line : null, first: s, last: s, peak: s, status: 'active', hist: [{ t: iso, s: 'active' }] });
-                created++;
-              } else {
-                r.last = s; if ((s.u || 0) > (r.peak.u || 0)) r.peak = s;
-                if (r.status !== 'active') { r.status = 'active'; r.why = null; r.ended = null; r.hist.push({ t: iso, s: 'active', why: 'recommended again' }); }
-              }
-            }
-            const reason = r => {
-              const pk = r.m === 'goal' ? M.byKey.get(`${r.gid}|${r.pid}`) : r.m === 'fg' ? M.fByKey.get(`f|${r.gid}|${r.pid}`) : r.m === 'sog' ? M.sByKey.get(`s|${r.gid}|${r.pid}|${r.side}`) : r.m === 'ml' ? M.gByKey.get(`g|${r.gid}`) : (M.xByKey && r.k ? M.xByKey.get(r.k) : null);
-              if (!pk) return ['price no longer posted', null];
-              if (r.m === 'sog' && pk.line !== r.line) return [`line moved to ${pk.line}`, pk.best];
-              if (r.m === 'ml' && pk.side !== r.side) return ['model now favors the other team', null];
-              if ((r.m === 'sv' || r.m === 'pl' || r.m === 'blk' || r.m === 'ast' || r.m === 'pts') && pk.line !== r.line) return [`line moved to ${pk.line}`, pk.best];
-              const px = r.m === 'ml' ? (r.side === 'h' ? (pk.bH != null ? pk.bH : pk.mlH) : (pk.bA != null ? pk.bA : pk.mlA)) : pk.best != null ? pk.best : pk.dk;
-              return [`edge dropped to ${pts(pk.edge) || 'none'} at ${am(px)}`, px];
-            };
-            for (const r of R.values()) {
-              if (r.status !== 'active' || cur.has(r.id)) continue;
-              if (new Date(r.start) <= now) { r.status = 'closed'; r.why = 'game started'; }
-              else { const [why, px] = reason(r); r.status = 'expired'; r.why = why; if (px != null) r.endPrice = +px; }
-              r.ended = iso; r.hist.push({ t: iso, s: r.status, why: r.why }); ended++;
-            }
-            // grade from the official box score (a player who didn't play is void; landing exactly on a shots line is a push)
-            const G = {};
-            for (const r of R.values()) {
-              if (r.res != null || new Date(r.start) > new Date(now - 4 * 3600e3)) continue;
-              if (!(r.gid in G)) { let g = null; try { g = await T.getGame(r.gid); } catch (e) {} G[r.gid] = g && g.final ? g : null; }
-              const g = G[r.gid]; if (!g) continue;
-              if (r.m === 'ml') { const hw = g.home.score > g.away.score; r.res = (r.side === 'h') === hw ? 'W' : 'L'; r.score = `${g.away.score}-${g.home.score}`; }
-              else if (r.m === 'pl') { const m = g.home.score - g.away.score, v = (r.side === 'h' ? m : -m) + r.line; r.res = v > 0 ? 'W' : v < 0 ? 'L' : 'PU'; r.score = `${g.away.score}-${g.home.score}`; }
-              else if (r.m === 'sv') { const q = (g.gk || {})[r.pid]; if (!q || !(q.toi > 0)) r.res = 'V'; else { r.saves = q.sv || 0; r.res = r.saves === r.line ? 'PU' : (r.saves > r.line) === (r.side === 'o') ? 'W' : 'L'; } }
-              else {
-                const s = g.sk[r.pid];
-                if (!s || !(s.toi > 0)) r.res = 'V';
-                else if (r.m === 'blk' || r.m === 'ast' || r.m === 'pts') { const v = r.m === 'blk' ? (s.bs || 0) : r.m === 'ast' ? (s.a || 0) : (s.g || 0) + (s.a || 0); r[r.m] = v; r.res = v === r.line ? 'PU' : (v > r.line) === (r.side === 'o') ? 'W' : 'L'; }
-                else if (r.m === 'goal') { r.goals = s.g; r.res = s.g > 0 ? 'W' : 'L'; }
-                else if (r.m === 'fg') { const f = (g.shots || []).filter(x => x.t === 0 && x.per >= 1 && x.per <= 4).sort((a, b) => a.per - b.per || a.sec - b.sec)[0]; r.res = f && f.pl === r.pid ? 'W' : 'L'; }
-                else { r.shots = s.sog || 0; r.res = r.shots === r.line ? 'PU' : (r.shots > r.line) === (r.side === 'o') ? 'W' : 'L'; }
-              }
-              r.graded = iso; graded++;
-            }
-            const act = new Set([...R.values()].filter(r => r.status === 'active').map(r => r.id));
-            M.watch = [...W.values()].filter(w => new Date(w.start) > now).map(w => ({ ...w, now: w.upd === iso, rec: act.has(w.id) }));
-            const wNow = M.watch.filter(w => w.now && !w.rec), wc = k => wNow.filter(w => w.why.some(y => y.k === k)).length;
-            log(`Watch list: ${wNow.length} bets the model likes but not recommended yet (waiting on time ${wc('time')}, goalies ${wc('goalie')}, price moved ${wc('moved')}, lineup ${wc('lineup')}, shots edge over 3.5 ${wc('cap')}, one bet per player ${wc('player')}).`);
-            log(`Recommendation log: ${created} new, ${ended} ended (expired or game started), ${graded} graded, ${R.size} kept in all.`);
-            return [...R.values()].sort((a, b) => a.first.t < b.first.t ? -1 : a.first.t > b.first.t ? 1 : 0);
-          }
-          module.exports = { run, notifyNew, updateRecs };
+          module.exports = { run };
           if (require.main === module) run().then(() => process.exit(0)).catch(e => { console.log('::error::' + (e.stack || e.message)); process.exit(1); });
           EOF
           NODE_PATH="$RUNNER_TEMP/tk/node_modules" node "$RUNNER_TEMP/track.js"
@@ -1036,7 +688,7 @@ jobs:
           git config user.email "41898699+github-actions[bot]@users.noreply.github.com"
           git add props.json picks.json posthockey.json 2>/dev/null || git add props.json picks.json
           if git diff --cached --quiet; then echo "No changes to commit."; exit 0; fi
-          git commit -m "Update DraftKings odds, Post Hockey ratings, picks and model accuracy"
+          git commit -m "Update Post Hockey ratings, ice time, projections and model accuracy"
           git pull --rebase --quiet || true
           git push
 
@@ -1050,120 +702,10 @@ jobs:
           curl -sS -o /dev/null -H "Title: Ice Lab pick run FAILED" -H "Priority: 4" -H "Tags: x" -H "Click: $RUN_URL" \
             -d "The pick run failed at $(TZ=America/New_York date '+%-I:%M %p') ET. Tap to open the run log on GitHub." "https://ntfy.sh/$NTFY_TOPIC" || true
 
-  close:
-    # every 30 minutes in the evening: record closing prices for picks starting in the next 90 minutes (the last reading before puck drop wins) (closing line value)
-    needs: lines
-    if: always() && github.event.inputs.task == 'lines'
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v5
-        with:
-          ref: main   # start from the newest commit, not the one from when the run was queued
-
-      - uses: actions/setup-node@v5
-        with:
-          node-version: 22
-
-      - name: Record closing prices for picks starting soon
-        continue-on-error: true   # Odds API key removed Nov 28, 2026 (odds turned off), so this skips its Odds API calls
-        run: |
-          git pull --quiet || true
-          cat > "$RUNNER_TEMP/close.js" <<'EOF'
-          // Closing prices for saved picks: runs every 30 minutes and records the price just before puck drop
-          // (the moneyline from ESPN, and DraftKings' goal scorer and shots on goal prices via The Odds API) so the dashboard can measure closing line value.
-          const fs = require('fs');
-          const log = (...a) => console.log(...a);
-          const normName = x => (x || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^a-z]/g, '');
-          const etDay = d => new Date(d).toLocaleDateString('en-CA', { timeZone: 'America/New_York' }).replace(/-/g, '');
-          async function run({ fetchImpl = fetch, now = Date.now(), key = process.env.ODDS_API_KEY } = {}) {
-            let P; try { P = JSON.parse(fs.readFileSync('picks.json', 'utf8')); } catch (e) { log('No picks.json yet.'); return 0; }
-            const W = 90 * 60e3, LATE = 15 * 60e3, inWin = t => t > now - LATE && t - now <= W, soon = x => inWin(new Date(x.start).getTime()); // up to 90 min before the listed start, and a few minutes after it (puck drop runs late; ESPN must still say pre-game)
-            const fresh = x => !x.closeAt || now - new Date(x.closeAt).getTime() > 20 * 60e3; // refresh at most every 20 minutes
-            const games = (P.games || []).filter(soon), picks = (P.picks || []).filter(p => soon(p) && p.dk != null && fresh(p)); // DraftKings: refreshed every 20 minutes in the last 90 minutes (the last reading before puck drop wins)
-            const sogs = (P.sog || []).filter(p => soon(p) && p.res == null && p.line != null && fresh(p)); // shots on goal: DraftKings' closing line and over/under prices
-            if (!games.length && !picks.length && !sogs.length) { log('No saved picks starting in the next 90 minutes.'); return 0; }
-            let changed = 0;
-            // moneylines (ESPN, free)
-            const pre = new Set(); // games ESPN still lists as pre-game (never record a price once the game is live)
-            for (const day of new Set([...games, ...picks, ...sogs].map(g => etDay(g.start)))) {
-              let sb = null; try { const r = await fetchImpl(`https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/scoreboard?dates=${day}`); sb = r.ok ? await r.json() : null; } catch (e) { log('ESPN error: ' + e.message); }
-              for (const e of (sb && sb.events) || []) if (e.competitions[0].status.type.state === 'pre') pre.add(String(e.id));
-              for (const g of games.filter(x => etDay(x.start) === day)) {
-                const e = sb && (sb.events || []).find(x => String(x.id) === g.gid), c = e && e.competitions[0];
-                if (!c || c.status.type.state !== 'pre') continue;
-                // ESPN moved the moneyline to odds.moneyline.home.close.odds ("-130"); read either place
-                const o = c.odds && c.odds[0], num = x => { const n = x == null ? NaN : parseFloat(String(x).replace(/^even$/i, '100')); return Number.isFinite(n) && Math.abs(n) >= 100 ? n : null; };
-                const nw = s => s ? num(s.close && s.close.odds) ?? num(s.open && s.open.odds) : null, mo = o && o.moneyline;
-                const h = num(o && o.homeTeamOdds && o.homeTeamOdds.moneyLine) ?? nw(mo && mo.home), a = num(o && o.awayTeamOdds && o.awayTeamOdds.moneyLine) ?? nw(mo && mo.away);
-                if (h != null && a != null && h !== '' && a !== '' && isFinite(h) && isFinite(a)) { g.mlCloseH = +h; g.mlCloseA = +a; g.closeAt = new Date(now).toISOString(); changed++; log(`${g.aa} @ ${g.ha}: closing moneyline ${a} / ${h}`); }
-              }
-            }
-            // goal scorer and shots on goal prices (DraftKings via The Odds API; one request per game starting soon)
-            if ((picks.length || sogs.length || games.length) && !key) log('No ODDS_API_KEY: skipping DraftKings and Pinnacle closing prices.');
-            if ((picks.length || sogs.length || games.length) && key) {
-              const BASE = 'https://api.the-odds-api.com/v4/sports/icehockey_nhl';
-              let events = []; try { const r = await fetchImpl(`${BASE}/events?apiKey=${key}`); events = r.ok ? await r.json() : []; } catch (e) { log('Odds API error: ' + e.message); }
-              for (const ev of events) {
-                const t = new Date(ev.commence_time).getTime(); if (!inWin(t)) continue;
-                const near = p => pre.has(String(p.gid)) && Math.abs(new Date(p.start).getTime() - t) < 20 * 60e3;
-                const mine = picks.filter(near), mineS = sogs.filter(near), mineG = games.filter(near); if (!mine.length && !mineS.length && !mineG.length) continue;
-                const mkts = [mine.length ? 'player_goal_scorer_anytime' : '', mineS.length ? 'player_shots_on_goal' : '', mineG.length ? 'h2h' : ''].filter(Boolean).join(','); // each market costs one credit (Pinnacle rides free with DraftKings)
-                try {
-                  const r = await fetchImpl(`${BASE}/events/${ev.id}/odds?apiKey=${key}&regions=us&markets=${mkts}&bookmakers=draftkings,pinnacle&oddsFormat=american`);
-                  if (!r.ok) throw new Error('HTTP ' + r.status);
-                  const data = await r.json(), bk = (data.bookmakers || []).find(b => b.key === 'draftkings'), mk = bk && (bk.markets || []).find(m => m.key === 'player_goal_scorer_anytime');
-                  const m = {}; for (const o of (mk && mk.outcomes) || []) if (!/^no$/i.test(o.name || '') && Number.isFinite(o.price)) m[normName(o.description || o.name)] = o.price;
-                  let n = 0; for (const p of mine) { const price = m[normName(p.n)]; if (price != null) { p.dkClose = price; p.closeAt = new Date(now).toISOString(); n++; changed++; } }
-                  // shots on goal: the same line as the pick if DraftKings still has it, otherwise its main line (so a line move shows up too)
-                  const sm = bk && (bk.markets || []).find(m => m.key === 'player_shots_on_goal'), S = {};
-                  for (const o of (sm && sm.outcomes) || []) { if (!Number.isFinite(o.price) || !Number.isFinite(o.point)) continue; const k = normName(o.description || ''), side = /^over$/i.test(o.name || '') ? 'o' : /^under$/i.test(o.name || '') ? 'u' : ''; if (!k || !side) continue; const L = ((S[k] = S[k] || {})[o.point] = S[k][o.point] || {}); L[side] = o.price; }
-                  const imp = v => v < 0 ? -v / (-v + 100) : 100 / (v + 100); let ns = 0;
-                  for (const p of mineS) {
-                    const lines = S[normName(p.n)]; if (!lines) continue;
-                    const both = Object.entries(lines).filter(([, v]) => v.o != null && v.u != null); if (!both.length) continue;
-                    const pick = both.find(([pt]) => +pt === +p.line) || both.sort((a, b) => Math.abs(imp(a[1].o) - imp(a[1].u)) - Math.abs(imp(b[1].o) - imp(b[1].u)))[0];
-                    p.closeLine = +pick[0]; p.closeO = pick[1].o; p.closeU = pick[1].u; p.dkClose = +pick[0] === +p.line ? (p.side === 'o' ? pick[1].o : pick[1].u) : null; p.closeAt = new Date(now).toISOString(); ns++; changed++;
-                  }
-                  // Pinnacle's closing moneyline (the sharpest closing line) for game picks
-                  const pk = (data.bookmakers || []).find(b => b.key === 'pinnacle'), pm = pk && (pk.markets || []).find(m => m.key === 'h2h');
-                  if (pm) { const ph = (pm.outcomes.find(o => o.name === ev.home_team) || {}).price, pa = (pm.outcomes.find(o => o.name === ev.away_team) || {}).price; if (Number.isFinite(ph) && Number.isFinite(pa)) for (const g of mineG) { g.pnCloseH = ph; g.pnCloseA = pa; g.pnCloseAt = new Date(now).toISOString(); changed++; } }
-                  log(`${ev.away_team} @ ${ev.home_team}: closing DraftKings prices for ${n} goal scorer and ${ns} shots on goal picks${pm ? ', Pinnacle moneyline' : ''}`);
-                } catch (e) { log(`::warning::${ev.away_team} @ ${ev.home_team}: ${e.message}`); }
-              }
-            }
-            if (changed) fs.writeFileSync('picks.json', JSON.stringify(P));
-            log(`Recorded ${changed} closing prices.`);
-            return changed;
-          }
-          module.exports = { run };
-          if (require.main === module) run().then(() => process.exit(0)).catch(e => { console.log('::error::' + (e.stack || e.message)); process.exit(1); });
-          EOF
-          node "$RUNNER_TEMP/close.js"
-
-      - name: Commit picks.json if it changed
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898699+github-actions[bot]@users.noreply.github.com"
-          git add picks.json 2>/dev/null || true
-          if git diff --cached --quiet; then echo "No changes to commit."; exit 0; fi
-          git commit -m "Record closing prices"
-          git pull --rebase --quiet || true
-          git push
-
-      - name: Phone alert if this run failed
-        if: failure() && vars.ICE_FAIL_PUSH == 'on'   # off unless the repository variable ICE_FAIL_PUSH is set to on
-        env:
-          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
-          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
-        run: |
-          [ -n "$NTFY_TOPIC" ] || exit 0
-          curl -sS -o /dev/null -H "Title: Ice Lab closing-price FAILED" -H "Priority: 4" -H "Tags: x" -H "Click: $RUN_URL" \
-            -d "The closing-price failed at $(TZ=America/New_York date '+%-I:%M %p') ET. Tap to open the run log on GitHub." "https://ntfy.sh/$NTFY_TOPIC" || true
-
   repick:
-    # evening, every 30 minutes: if a starting goalie got confirmed or switched for a game with saved picks,
-    # re-run both models and re-save those picks (no Odds API requests used)
-    needs: close
+    # evening, every 30 minutes: re-run the models and re-save projections for games that haven't started
+    # (picks up goalie news and lineup changes)
+    needs: lines
     if: always() && github.event.inputs.task == 'lines'
     runs-on: ubuntu-latest
     steps:
@@ -1230,16 +772,14 @@ jobs:
         if: steps.check.outputs.changed == 'yes'
         run: npm install --prefix "$RUNNER_TEMP/tk" jsdom@24 --no-audit --no-fund --silent
 
-      - name: Re-run models and re-save picks
+      - name: Re-run models and re-save projections
         if: steps.check.outputs.changed == 'yes'
-        env:
-          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}   # phone notifications for new recommended bets (optional)
-          ICE_STATUS: repick                    # quiet "goalie re-pick done" notification after each run
         run: |
           cat > "$RUNNER_TEMP/track.js" <<'EOF'
-          // Pick tracker: runs the dashboard's own models (from index.html) headlessly. Saves today's pre-game goal scorer picks
-          // (DraftKings prices) and Game model v2 moneyline picks to picks.json, grades finished ones, and records each day's
-          // model test scores so the dashboard can chart accuracy over time.
+          // Projection tracker (slimmed Dec 11, 2026: odds are off, so no bets, recommendations or phone alerts). Runs the dashboard's
+          // own models (from index.html) headlessly: saves the game model's pre-game win chances and every player's shots on goal
+          // and goal projections to picks.json, grades them from the box scores, and records each day's model test scores.
+          // Older betting data already in picks.json (picks, first, sog, xm, recs, books) is kept as it was, for the history.
           const fs = require('fs');
           const { JSDOM } = require('jsdom');
           const ET = d => new Date(d).toLocaleDateString('en-CA', { timeZone: 'America/New_York' }).replace(/-/g, '');
@@ -1282,46 +822,44 @@ jobs:
             try {
               const all = preload ? [...T.A.games.values()].filter(g => g && g.final) : await T.gmCollect(() => {});
               const M = T.gmTrain(all);
-              if (M.error) log('Game model: ' + M.error); else { T.GM.model = M; gmOK = true; log(`Game model trained on ${M.nRows} games · test accuracy ${(M.sKeep.acc * 100).toFixed(1)}% · rest: ${M.restV === 'v2' ? 'back-to-backs + long layoffs' : 'per-day difference'} · lineup vs. usual: ${M.luV === 'v2' ? 'one combined factor' : 'two separate factors'} · factors: ${M.slimV === 'slim' ? 'slim model' : 'full model'}${M.bt ? ` · vs. closing line on ${M.bt.n} held-out games: model ${(M.bt.model * 1000).toFixed(1)}, close ${(M.bt.market * 1000).toFixed(1)}` : ''}`); }
+              if (M.error) log('Game model: ' + M.error); else { T.GM.model = M; gmOK = true; log(`Game model trained on ${M.nRows} games · test accuracy ${(M.sKeep.acc * 100).toFixed(1)}%`); }
             } catch (e) { log('Game model error: ' + (e.stack || e.message)); }
             fs.mkdirSync('.cache', { recursive: true });
             fs.writeFileSync('.cache/games.json', JSON.stringify([...T.A.games.values()].filter(g => g && g.final)));
 
-            const picks = readJSON('picks.json', { picks: [] });
-            const byKey = new Map((picks.picks || []).map(p => [p.k, p])), gByKey = new Map((picks.games || []).map(g => [g.k, g])), fByKey = new Map((picks.first || []).map(p => [p.k, p])), sByKey = new Map((picks.sog || []).map(p => [p.k, p])), xByKey = new Map((picks.xm || []).map(p => [p.k, p])); // xm = trial markets (alternate shots lines, goalie saves, puck line)
-            let xAdded = 0;
-            // one-time fix: before Oct 18 2026 the forward Elias Pettersson was given the defenseman Elias Pettersson's prices (same name), so those picks were never real
-            for (const M of [byKey, fByKey]) for (const [k, p] of M) if (p.pid === '4233566' && p.date <= '20261017') M.delete(k);
+            const picks = readJSON('picks.json', {});
+            const gByKey = new Map((picks.games || []).map(g => [g.k, g])), pByKey = new Map((picks.proj || []).map(p => [p.k, p]));
+            // same learned settings the page uses (home ice / favorite effect on shots, game model vs. market)
+            try { T.gsBlendFit(picks); T.sogBlendFit(picks); T.gmBlendFit(picks); T.unitsProof(picks); } catch (e) { log('Settings fit error: ' + e.message); }
 
-            // 1) today's pre-game picks
+            // 1) today's pre-game projections
             const today = ET(now);
             let sb = null; try { sb = await T.getJSON(`${T.API}/scoreboard?dates=${today}`); } catch (e) { log('Scoreboard error: ' + e.message); }
             const PF = readJSON('props.json', null), LF = readJSON('lines.json', null); T.setLinesData(LF); // starting goalies come from RotoGrinders' lines
             await T.dobPrep(PF); // birth years for same-named players (e.g. the two Elias Petterssons)
-            let added = 0, updated = 0, gAdded = 0, dropped = 0, sAdded = 0;
-            T.gsBlendFit(picks); T.sogBlendFit(picks); T.gmBlendFit(picks); T.unitsProof(picks); log(`Game model: trusting the model ${Math.round(T.GMB.w * 100)}% vs. the betting line (learned from ${T.GMB.n} graded live picks). Bet sizes keep ${['goal', 'fg', 'sog'].map(m => m + ' ' + Math.round(((T.UNITS.hair || {})[m] || { h: .5 }).h * 100) + '%').join(', ')} of the edge.`); log(`Goal scorer chances: ${Math.round(T.GS.blendWUp * 100)}% model when it's above the books, ${Math.round(T.GS.blendWDn * 100)}% when below (learned from ${T.GS.blendN} graded picks). Shots on goal: home ×${Math.exp(T.SOGHA.A / 2).toFixed(3)}, a 60% favorite ×${Math.exp(T.SOGHA.B * .1).toFixed(3)} (from ${T.SOGHA.n} graded player-games).`);
-            // last season is the goal scorer model's starting point (counted at half weight)
-            T.GS.prior = [...T.A.games.values()].filter(g => g && g.final && T.seasonOf(g.date) === T.S.curSeason - 1);
+            T.GS.prior = [...T.A.games.values()].filter(g => g && g.final && T.seasonOf(g.date) === T.S.curSeason - 1); // last season: the goal model's starting point
             const gs = T.A.filtered.length || T.GS.prior.length ? T.gsGetState() : null;
-            if (gs) log(`Goal scorer model: ${T.A.filtered.length} games this season + ${T.GS.prior.length} from last season.`);
             const MATE = gs && sb ? T.gsMateMap(gs.S, LF, sb.events || []) : null;
-            // first goal scorer model (period ice time from props.json → shifts, first-period habits learned from real first goals)
-            let fgFitV = null, fgATT = null, fAdded = 0;
-            if (gs && PF) { try { T.fgShiftIdx(PF); const fgGames = [...T.GS.prior, ...T.A.filtered]; fgATT = T.fgAttempts(fgGames); fgFitV = T.fgFit(fgGames, PF); log(`First goal model: early ice weight ${fgFitV.a}, P1 shooting weight ${fgFitV.b}${fgFitV.untested ? ' (not tested yet)' : ''}${PF.shifts ? '' : ', no shift data yet'}.`); } catch (e) { log('First goal model error: ' + (e.stack || e.message)); } }
+            // simple baseline to compare against: each player's own season average so far (shots per game; goals per game → chance of 1+),
+            // padded with 5 games at his position's typical rate so a hot or cold start doesn't swing it (forwards 2.2 shots and .16 goals a game, defensemen 1.4 and .05)
+            const BASE = {};
+            for (const g of T.A.filtered) for (const [pid, s] of Object.entries(g.sk || {})) if (s && s.toi > 0) { const b = BASE[pid] || (BASE[pid] = { gp: 0, s: 0, g: 0 }); b.gp++; b.s += s.sog || 0; b.g += s.g || 0; }
+            const r3 = x => Number.isFinite(x) ? +x.toFixed(3) : null;
+            let gAdded = 0, pAdded = 0, pUpd = 0;
+            let St = null; try { St = gs ? T.sogState() : null; } catch (e) { log('Shots model error: ' + e.message); }
             if (sb) for (const e of sb.events || []) {
               const c = e.competitions[0];
               if (c.status.type.state !== 'pre' || new Date(e.date) <= now) continue; // only games that haven't started
               const inj = await T.getInjuries(e.id);
-              let gpX = null; // this game's model pick (also used for the puck line)
-              // game model moneyline pick
+              // game model win chance (DraftKings' moneyline comes free from ESPN, kept for comparison)
               if (gmOK) {
-                const gp = T.gmEventPick(e, inj, LF, PF); gpX = gp;
-                if (gp && gp.side) {
-                  const k = 'g|' + e.id, out = [...gp.r.inj.h.who, ...gp.r.inj.a.who].map(w => w.n);
-                  const rec = { k, date: today, gid: String(e.id), start: e.date, h: gp.H, a: gp.Aw, ha: gp.ha, aa: gp.aa, mlH: gp.ml ? gp.ml.h : null, mlA: gp.ml ? gp.ml.a : null, fdH: gp.fd ? gp.fd.h : null, fdA: gp.fd ? gp.fd.a : null, bH: gp.bH ? gp.bH.price : null, bA: gp.bA ? gp.bA.price : null, book: gp.side.book, p: +(Number.isFinite(gp.r.pModel) ? gp.r.pModel : gp.r.p).toFixed(4), pl: +gp.r.p.toFixed(4), p0: +gp.r.p0.toFixed(4), pb: Number.isFinite(gp.r.pb) ? +gp.r.pb.toFixed(4) : null, mk: Number.isFinite(gp.r.mk) ? +gp.r.mk.toFixed(4) : null, mkSrc: gp.r.mkSrc || null, mkDk: Number.isFinite(gp.r.mkDk) ? +gp.r.mkDk.toFixed(4) : null, pnH: gp.fd && gp.fd.pn ? gp.fd.pn.h : null, pnA: gp.fd && gp.fd.pn ? gp.fd.pn.a : null, side: gp.side.s, edge: +gp.side.edge.toFixed(4), u: (T.unitsFor('ml', gp.side.q, gp.side.price) || {}).u || 0, verdict: gp.verdict, gH: gp.gHn, gA: gp.gAn, gHs: gp.gHs || (T.probableGoalies(e)[gp.H] || {}).st || '', gAs: gp.gAs || (T.probableGoalies(e)[gp.Aw] || {}).st || '', inj: out, refs: gp.r.ref.names, crew: +gp.r.ref.crew.toFixed(3), hw: null, saved: now.toISOString() };
+                const gp = T.gmEventPick(e, inj, LF, PF);
+                if (gp) {
+                  const k = 'g|' + e.id, out = [...gp.r.inj.h.who, ...gp.r.inj.a.who].map(w => w.n), s = gp.side || {};
+                  const rec = { k, date: today, gid: String(e.id), start: e.date, h: gp.H, a: gp.Aw, ha: gp.ha, aa: gp.aa, mlH: gp.ml ? gp.ml.h : null, mlA: gp.ml ? gp.ml.a : null, bH: gp.bH ? gp.bH.price : null, bA: gp.bA ? gp.bA.price : null, book: s.book || null, p: +(Number.isFinite(gp.r.pModel) ? gp.r.pModel : gp.r.p).toFixed(4), pl: +gp.r.p.toFixed(4), p0: +gp.r.p0.toFixed(4), pb: Number.isFinite(gp.r.pb) ? +gp.r.pb.toFixed(4) : null, mk: Number.isFinite(gp.r.mk) ? +gp.r.mk.toFixed(4) : null, mkSrc: gp.r.mkSrc || null, side: s.s || null, edge: Number.isFinite(s.edge) ? +s.edge.toFixed(4) : null, u: 0, verdict: 'off', gH: gp.gHn, gA: gp.gAn, gHs: gp.gHs || (T.probableGoalies(e)[gp.H] || {}).st || '', gAs: gp.gAs || (T.probableGoalies(e)[gp.Aw] || {}).st || '', inj: out, refs: gp.r.ref.names, crew: +gp.r.ref.crew.toFixed(3), hw: null, saved: now.toISOString() };
                   if (!gByKey.has(k) || gByKey.get(k).hw == null) {
-                    const old = gByKey.get(k); if (old) for (const f of ['mlCloseH', 'mlCloseA', 'pnCloseH', 'pnCloseA', 'closeAt', 'nt', 'ntU']) if (old[f] != null) rec[f] = old[f]; /* keep closing prices already recorded */
-                    // line history: one snapshot per run when anything changed (fair chance, market price, goalies), with each factor's share, so the dashboard can chart and explain the moves
+                    const old = gByKey.get(k);
+                    // line history: one snapshot per run when anything changed (win chance, market price, goalies)
                     const snap = { t: now.toISOString(), p: rec.p, mlH: rec.mlH, mlA: rec.mlA, gH: rec.gH, gA: rec.gA, gHs: rec.gHs, gAs: rec.gAs, inj: out, crew: rec.crew, f: Object.fromEntries((gp.r.parts || []).map(x => [x.k, +x.d.toFixed(4)])) };
                     const hist = (old && old.hist) || [], prev = hist[hist.length - 1];
                     const same = prev && Math.abs(prev.p - snap.p) < .001 && prev.mlH === snap.mlH && prev.mlA === snap.mlA && prev.gH === snap.gH && prev.gA === snap.gA && prev.gHs === snap.gHs && prev.gAs === snap.gAs;
@@ -1330,399 +868,54 @@ jobs:
                   }
                 }
               }
-              if (gs) {
-                const allRows = T.gsTonight(gs.S, e, LF, PF, inj, MATE), rows = allRows.filter(r => r.best != null); // priced at any of the five books
-                // shots on goal: the over and the under for every player with a line
+              // player projections: shots on goal (expected shots) and chance of scoring, for everyone in the projected lineup
+              if (gs && St) {
                 try {
-                  const r4 = x => Number.isFinite(x) ? +x.toFixed(4) : null, sKeep = new Set(), xKeep = new Set();
-                  const SR = T.sogTonight(T.sogState(), e, allRows, PF);
-                  for (const r of SR.filter(x => x.line != null)) {
-                    for (const s of ['o', 'u']) {
-                      if (r[s + 'Best'] == null) continue;
-                      const x = s === 'o' ? r.mk.ov : r.mk.un, k = `s|${e.id}|${r.pid}|${s}`; sKeep.add(k);
-                      const rec = { k, date: today, gid: String(e.id), start: e.date, pid: r.pid, n: r.n, pos: r.pos, tm: r.tm, opp: r.opp, side: s, line: r.line, mu: r4(r.mu), q: Number.isFinite(r.q) ? r4(r.q) : null, haF: r4(r.haF), lineF: Number.isFinite(r.lineF) ? r4(r.lineF) : null, evP: Math.round(r.evSec || 0), ppP: Math.round(r.ppSec || 0), p: r4(s === 'o' ? r.pO : r.pU), pRaw: r4(s === 'o' ? r.pModelO : 1 - r.pModelO), fair: r4(s === 'o' ? r.mk.fair : 1 - r.mk.fair), dk: x.dk, fd: x.fd, ox: x.ox, best: r[s + 'Best'], book: r[s + 'Book'], u: (T.unitsFor('sog', s === 'o' ? r.pO : r.pU, r[s + 'Best'], { shaky: r.lowN }) || {}).u || 0, imp: r4(T.amImplied(r[s + 'Best'])), edge: r4(r[s + 'Edge']), ev: Number.isFinite(r[s + 'Ev']) ? +r[s + 'Ev'].toFixed(2) : null, roi: r4(r[s + 'Roi']), saved: now.toISOString() };
-                      if (sByKey.has(k)) { if (sByKey.get(k).res == null) Object.assign(sByKey.get(k), rec); } else { sByKey.set(k, rec); sAdded++; }
-                    }
+                  const rows = T.gsTonight(gs.S, e, LF, PF, inj, MATE), SR = T.sogTonight(St, e, rows, PF), mu = {};
+                  for (const r of SR) mu[r.pid] = r.mu;
+                  const keep = new Set();
+                  for (const r of rows) {
+                    if (r.inj && /out|injured|ir\b/i.test(r.inj)) continue;
+                    const k = `${e.id}|${r.pid}`, b = BASE[r.pid] || { gp: 0, s: 0, g: 0 }; keep.add(k);
+                    const pg = Number.isFinite(r.pModel) ? r.pModel : r.p;
+                    const rec = { k, d: today, gid: String(e.id), start: e.date, pid: r.pid, n: r.n, pos: r.pos, tm: r.tm, opp: r.opp, mu: r3(mu[r.pid]), kk: r3(St.k), pg: r3(pg), bs: r3((b.s + 5 * (r.pos === 'D' ? 1.4 : 2.2)) / (b.gp + 5)), bg: r3(1 - Math.exp(-(b.g + 5 * (r.pos === 'D' ? .05 : .16)) / (b.gp + 5))), bgp: b.gp };
+                    const old = pByKey.get(k);
+                    if (!old) { pByKey.set(k, rec); pAdded++; } else if (old.s == null && !old.v) { Object.assign(old, rec); pUpd++; }
                   }
-                  if (sKeep.size) for (const [k, p] of sByKey) if (p.gid === String(e.id) && p.res == null && !sKeep.has(k)) { sByKey.delete(k); dropped++; }
-                  // trial: alternate shots lines with a positive edge (the main line is already saved above)
-                  for (const r of SR) for (const a of r.alts || []) {
-                    if (!(a.edge > 0) || r.lowN) continue;
-                    const k = `a|${e.id}|${r.pid}|${a.side}|${a.line}`, uu = T.unitsFor('sogAlt', a.p, a.best) || {}; xKeep.add(k);
-                    const rec = { k, m: 'sogAlt', date: today, gid: String(e.id), start: e.date, pid: r.pid, n: r.n, pos: r.pos, tm: r.tm, opp: r.opp, side: a.side, line: a.line, main: r.line, mu: r4(r.mu), muMkt: r4(r.muMkt), p: r4(a.p), pRaw: r4(a.pModel), pb: r4(a.pMkt), dk: a.dk, fd: a.fd, ox: a.ox, best: a.best, book: a.book, edge: r4(a.edge), ev: r4(a.ev), u: uu.u || 0, uT: uu.uT || uu.u || 0 };
-                    if (xByKey.has(k)) { if (xByKey.get(k).res == null) Object.assign(xByKey.get(k), rec); } else { xByKey.set(k, rec); xAdded++; }
-                  }
-                  for (const [k, p] of xByKey) if (p.m === 'sogAlt' && p.gid === String(e.id) && p.res == null && !xKeep.has(k)) { xByKey.delete(k); dropped++; }
-                } catch (err) { log(`Game ${e.id}: shots on goal model error: ${err.message}`); }
-                // trial: goalie saves (both sides of every priced starter) and the puck line (both sides)
-                try {
-                  const r4 = x => Number.isFinite(x) ? +x.toFixed(4) : null, keep = new Set();
-                  for (const r of T.svTonight(T.svState(), e, PF)) {
-                    if (r.line == null) continue;
-                    for (const s of ['o', 'u']) {
-                      if (r[s + 'Best'] == null) continue;
-                      const P_ = s === 'o' ? r.pO : r.pU, k = `v|${e.id}|${r.pid}|${s}`, uu = T.unitsFor('sv', P_, r[s + 'Best']) || {}, x = s === 'o' ? r.mk.ov : r.mk.un; keep.add(k);
-                      const rec = { k, m: 'sv', date: today, gid: String(e.id), start: e.date, pid: r.pid, n: r.n, gst: r.st || '', tm: r.tm, opp: r.opp, side: s, line: r.line, mu: r4(r.mu), shotsE: r4(r.shots), svE: r4(r.sv), p: r4(P_), pRaw: r4(s === 'o' ? r.pModelO : 1 - r.pModelO), pb: r4(s === 'o' ? r.mk.fair : 1 - r.mk.fair), dk: x.dk, fd: x.fd, ox: x.ox, best: r[s + 'Best'], book: r[s + 'Book'], edge: r4(r[s + 'Edge']), u: uu.u || 0, uT: uu.uT || uu.u || 0 };
-                      if (xByKey.has(k)) { if (xByKey.get(k).res == null) Object.assign(xByKey.get(k), rec); } else { xByKey.set(k, rec); xAdded++; }
-                    }
-                  }
-                  for (const r of T.plTonight(e, PF, gpX)) {
-                    const k = `p|${e.id}|${r.side}`, uu = T.unitsFor('pl', r.p, r.best) || {}; keep.add(k);
-                    const rec = { k, m: 'pl', date: today, gid: String(e.id), start: e.date, side: r.side, line: r.pt, tm: r.tm, opp: r.opp, ha: r.ha, aa: r.aa, h: r.h, a: r.a, pWin: r4(r.pWin), p: r4(r.p), pb: r4(r.pb), dk: r.dk, fd: r.fd, ox: r.ox, best: r.best, book: r.book, edge: r4(r.edge), ev: r4(r.ev), u: uu.u || 0, uT: uu.uT || uu.u || 0 };
-                    if (xByKey.has(k)) { if (xByKey.get(k).res == null) Object.assign(xByKey.get(k), rec); } else { xByKey.set(k, rec); xAdded++; }
-                  }
-                  // trial: blocked shots, assists, points (both sides of every priced line)
-                  const XPK = { blk: 'k', ast: 'i', pts: 'q' };
-                  for (const r of T.xpTonight(e, PF, allRows)) {
-                    for (const s of ['o', 'u']) {
-                      if (r[s + 'Best'] == null) continue;
-                      const P_ = s === 'o' ? r.pO : r.pU, k = `${XPK[r.m]}|${e.id}|${r.pid}|${s}|${r.line}`, uu = T.unitsFor(r.m, P_, r[s + 'Best']) || {}, x = s === 'o' ? r.mk.ov : r.mk.un; keep.add(k);
-                      const rec = { k, m: r.m, date: today, gid: String(e.id), start: e.date, pid: r.pid, n: r.n, pos: r.pos, tm: r.tm, opp: r.opp, side: s, line: r.line, mu: r4(r.mu), toi: Math.round(r.toi || 0), p: r4(P_), pRaw: r4(s === 'o' ? r.pModelO : 1 - r.pModelO), pb: Number.isFinite(r.mk.fair) ? r4(s === 'o' ? r.mk.fair : 1 - r.mk.fair) : null, dk: x.dk, fd: x.fd, ox: x.ox, best: r[s + 'Best'], book: r[s + 'Book'], edge: r4(r[s + 'Edge']), ev: r4(r[s + 'Ev']), u: uu.u || 0, uT: uu.uT || uu.u || 0 };
-                      if (xByKey.has(k)) { if (xByKey.get(k).res == null) Object.assign(xByKey.get(k), rec); } else { xByKey.set(k, rec); xAdded++; }
-                    }
-                  }
-                  for (const [k, p] of xByKey) if ((p.m === 'sv' || p.m === 'pl' || p.m === 'blk' || p.m === 'ast' || p.m === 'pts') && p.gid === String(e.id) && p.res == null && !keep.has(k)) { xByKey.delete(k); dropped++; }
-                } catch (err) { log(`Game ${e.id}: saves / puck line error: ${err.message}`); }
-                // first goal scorer: every player with a DraftKings first goal price
-                if (fgFitV) {
-                  try {
-                    const r4 = x => Number.isFinite(x) ? +x.toFixed(4) : null;
-                    const fKeep = new Set();
-                    for (const r of T.fgGame(gs.S, e, allRows, PF, fgATT, fgFitV).filter(x => x.fBest != null)) {
-                      const k = `f|${e.id}|${r.pid}`; fKeep.add(k); const rec = { k, date: today, gid: String(e.id), start: e.date, pid: r.pid, n: r.n, tm: r.tm, opp: r.opp, p: r4(r.fp), pt: r4(r.pTeam), dk: r.fdk, fd: r.ffd, ox: r.fox || null, best: r.fBest, book: r.fBook, u: (T.unitsFor('fg', r.fp, r.fBest, { shaky: r.lowN }) || {}).u || 0, imp: r4(r.fImp), fair: r4(r.fFair), edge: r4(r.fEdge), ev: Number.isFinite(r.fEv) ? +r.fEv.toFixed(2) : null, roi: r4(r.fRoi), x: r4(r.X), sh: r4(r.R), saved: now.toISOString() };
-                      if (fByKey.has(k)) { if (fByKey.get(k).res == null) Object.assign(fByKey.get(k), rec); } else { fByKey.set(k, rec); fAdded++; }
-                    }
-                    if (fKeep.size) for (const [k, p] of fByKey) if (p.gid === String(e.id) && p.res == null && !fKeep.has(k)) { fByKey.delete(k); dropped++; } // price gone or no longer matched to him
-                  } catch (err) { log(`Game ${e.id}: first goal model error: ${err.message}`); }
-                }
-                if (!rows.length) { log(`Game ${e.id}: no sportsbook prices matched yet`); continue; }
-                for (const r of rows) {
-                  const k = `${e.id}|${r.pid}`;
-                  const rec = { k, date: today, gid: String(e.id), start: e.date, pid: r.pid, n: r.n, pos: r.pos, tm: r.tm, opp: r.opp, gl: r.gl ? r.gl.n : '', glSt: r.gl ? r.gl.st || '' : '', role: r.role || '', gp: r.gp, crew: +(r.crew || 1).toFixed(3), mate: Number.isFinite(r.mate) ? +r.mate.toFixed(3) : null, p: +r.p.toFixed(4), pRaw: +r.pModel.toFixed(4), fair: +r.dkFair.toFixed(4), fairEven: Number.isFinite(r.dkFairEven) ? +r.dkFairEven.toFixed(4) : null, dk: r.dk, fd: r.fd != null ? r.fd : null, ox: r.ox || null, best: r.best, book: r.book, u: (T.unitsFor('goal', r.p, r.best, { shaky: r.lowN }) || {}).u || 0, imp: Number.isFinite(r.dkImp) ? +r.dkImp.toFixed(4) : null, edge: +r.edgeP.toFixed(4), ev: +r.ev.toFixed(2), roi: +r.roi.toFixed(4), res: null, saved: now.toISOString() };
-                  if (byKey.has(k)) { if (byKey.get(k).res == null) { Object.assign(byKey.get(k), rec); updated++; } } else { byKey.set(k, rec); added++; }
-                }
-                // a pending pick whose price disappeared (or no longer matches him, like a same-name mix-up) is removed instead of staying with a wrong price
-                { const keep = new Set(rows.map(r => `${e.id}|${r.pid}`)); for (const [k, p] of byKey) if (p.gid === String(e.id) && p.res == null && !keep.has(k)) { byKey.delete(k); dropped++; } }
+                  // a pending projection for a player no longer in the lineup is dropped
+                  if (keep.size) for (const [k, p] of pByKey) if (p.gid === String(e.id) && p.s == null && !p.v && !keep.has(k)) pByKey.delete(k);
+                } catch (err) { log(`Game ${e.id}: projection error: ${err.message}`); }
               }
             }
-            log(`Goal scorer picks saved: ${added} new, ${updated} refreshed. Game picks: ${gAdded} new. First goal prices: ${fAdded} new. Shots on goal: ${sAdded} new. Removed ${dropped} pending picks that lost their price.`);
+            log(`Game model win chances: ${gAdded} new games. Player projections: ${pAdded} new, ${pUpd} refreshed.`);
 
-            // 2) grade finished games
-            let graded = 0;
-            const open = [...byKey.values()].filter(p => p.res == null && new Date(p.start) < new Date(now - 4 * 3600e3));
-            const gids = [...new Set(open.map(p => p.gid))];
-            for (const gid of gids) {
-              let g = null; try { g = await T.getGame(gid); } catch (e) { log(`Game ${gid}: ${e.message}`); }
-              if (!g || !g.final) continue;
-              for (const p of open.filter(x => x.gid === gid)) {
-                const s = g.sk[p.pid];
-                if (!s || !(s.toi > 0)) { p.res = 'V'; p.goals = 0; } // didn't play: sportsbooks void the bet
-                else { p.goals = s.g; p.res = s.g > 0 ? 'W' : 'L'; }
-                { const px = p.best != null ? p.best : p.dk; p.profit = p.res === 'W' ? (px < 0 ? 100 : px) : p.res === 'L' ? -(px < 0 ? -px : 100) : 0; } // the better book's price
-                graded++;
-              }
-            }
-            // grade game picks
-            let gGraded = 0;
-            for (const p of [...gByKey.values()].filter(p => p.hw == null && new Date(p.start) < new Date(now - 4 * 3600e3))) {
-              let g = null; try { g = await T.getGame(p.gid); } catch (e) { log(`Game ${p.gid}: ${e.message}`); }
-              if (!g || !g.final) continue;
+            // 2) grade finished games from the official box score
+            let gGraded = 0, pGraded = 0; const GC = {};
+            const getG = async gid => { if (gid in GC) return GC[gid]; let g = null; try { g = await T.getGame(gid); } catch (e) { log(`Game ${gid}: ${e.message}`); } return (GC[gid] = g); };
+            const done = x => new Date(x.start) < new Date(now - 4 * 3600e3);
+            for (const p of [...gByKey.values()].filter(p => p.hw == null && done(p))) {
+              const g = await getG(p.gid); if (!g || !g.final) continue;
               p.hs = g.home.score; p.as = g.away.score; p.hw = g.home.score > g.away.score; p.ot = !!(g.ot || g.so);
-              const price = p.side === 'h' ? (p.bH != null ? p.bH : p.mlH) : (p.bA != null ? p.bA : p.mlA), won = p.side === 'h' ? p.hw : !p.hw; // the better book's price
-              p.profit = won ? (price < 0 ? 100 : price) : -(price < 0 ? -price : 100);
               gGraded++;
             }
-            // grade first goal scorer picks (a shootout isn't a goal; a player who didn't play is void)
-            let fGraded = 0; const fOpen = [...fByKey.values()].filter(p => p.res == null && new Date(p.start) < new Date(now - 4 * 3600e3));
-            for (const gid of [...new Set(fOpen.map(p => p.gid))]) {
-              let g = null; try { g = await T.getGame(gid); } catch (e) { log(`Game ${gid}: ${e.message}`); }
-              if (!g || !g.final) continue;
-              const fg = (g.shots || []).filter(x => x.t === 0 && x.per >= 1 && x.per <= 4).sort((a, b) => a.per - b.per || a.sec - b.sec)[0], first = fg ? fg.pl : null;
-              for (const p of fOpen.filter(x => x.gid === gid)) {
-                const s = g.sk[p.pid];
-                p.res = !s || !(s.toi > 0) ? 'V' : first === p.pid ? 'W' : 'L';
-                { const px = p.best != null ? p.best : p.dk; p.profit = p.res === 'W' ? (px < 0 ? 100 : px) : p.res === 'L' ? -(px < 0 ? -px : 100) : 0; } // the better book's price
-                fGraded++;
-              }
+            for (const p of [...pByKey.values()].filter(p => p.s == null && !p.v && done(p))) {
+              const g = await getG(p.gid); if (!g || !g.final) continue;
+              const s = g.sk[p.pid];
+              if (!s || !(s.toi > 0)) p.v = 1; // didn't play: not counted
+              else { p.s = s.sog || 0; p.g = s.g || 0; p.toi = Math.round(s.toi); }
+              pGraded++;
             }
-            // grade shots on goal picks from the official box score (a player who didn't play is void; landing exactly on the line is a push)
-            let sGraded = 0; const sOpen = [...sByKey.values()].filter(p => p.res == null && new Date(p.start) < new Date(now - 4 * 3600e3));
-            for (const gid of [...new Set(sOpen.map(p => p.gid))]) {
-              let g = null; try { g = await T.getGame(gid); } catch (e) { log(`Game ${gid}: ${e.message}`); }
-              if (!g || !g.final) continue;
-              for (const p of sOpen.filter(x => x.gid === gid)) {
-                const s = g.sk[p.pid];
-                if (s) { p.evA = Math.max(0, (s.toi || 0) - (s.pp || 0)); p.ppA = s.pp || 0; } // actual minutes, to check the projection later
-                if (!s || !(s.toi > 0)) { p.res = 'V'; p.shots = 0; } else { p.shots = s.sog || 0; p.res = p.shots === p.line ? 'PU' : (p.shots > p.line) === (p.side === 'o') ? 'W' : 'L'; }
-                { const px = p.best; p.profit = p.res === 'W' ? (px < 0 ? 100 : px) : p.res === 'L' ? -(px < 0 ? -px : 100) : 0; }
-                sGraded++;
-              }
-            }
-            // grade trial-market picks from the official box score
-            let xGraded = 0; const xOpen = [...xByKey.values()].filter(p => p.res == null && new Date(p.start) < new Date(now - 4 * 3600e3));
-            try { for (const gid of [...new Set(xOpen.map(p => p.gid))]) {
-              let g = null; try { g = await T.getGame(gid); } catch (e) { log(`Game ${gid}: ${e.message}`); }
-              if (!g || !g.final) continue;
-              for (const p of xOpen.filter(x => x.gid === gid)) {
-                if (p.m === 'sogAlt') { const s = g.sk[p.pid]; if (!s || !(s.toi > 0)) { p.res = 'V'; p.shots = 0; } else { p.shots = s.sog || 0; p.res = p.shots === p.line ? 'PU' : (p.shots > p.line) === (p.side === 'o') ? 'W' : 'L'; } }
-                else if (p.m === 'sv') { const q = (g.gk || {})[p.pid]; if (!q || !(q.toi > 0)) { p.res = 'V'; p.saves = 0; } else { p.saves = q.sv || 0; p.toiA = q.toi; p.res = p.saves === p.line ? 'PU' : (p.saves > p.line) === (p.side === 'o') ? 'W' : 'L'; } }
-                else if (p.m === 'blk' || p.m === 'ast' || p.m === 'pts') { const q = g.sk[p.pid]; if (!q || !(q.toi > 0)) { p.res = 'V'; p[p.m] = 0; } else { const v = p.m === 'blk' ? (q.bs || 0) : p.m === 'ast' ? (q.a || 0) : (q.g || 0) + (q.a || 0); p[p.m] = v; p.toiA = q.toi; p.res = v === p.line ? 'PU' : (v > p.line) === (p.side === 'o') ? 'W' : 'L'; } }
-                else if (p.m === 'pl') { const m = g.home.score - g.away.score, v = (p.side === 'h' ? m : -m) + p.line; p.score = `${g.away.score}-${g.home.score}`; p.res = v > 0 ? 'W' : v < 0 ? 'L' : 'PU'; }
-                xGraded++;
-              }
-            } } catch (err) { log(`Trial-market grading error: ${err.message}`); }
-            try { T.trialFit({ xm: [...xByKey.values()], games: [...gByKey.values()] }); } catch (err) { log(`Trial check error: ${err.message}`); }
-            log(`Graded ${graded} goal scorer picks, ${gGraded} game picks, ${fGraded} first goal prices, ${sGraded} shots on goal picks and ${xGraded} trial-market picks. Trial markets: ${T.TRIAL_MKTS.map(m => { const x = T.UNITS.trial[m] || { n: 0 }; return `${m} ${x.n} graded${x.ok ? ' (passed)' : ''}`; }).join(', ')}.`);
+            log(`Graded ${gGraded} games and ${pGraded} player projections.`);
             // today's model test scores, for the accuracy-over-time charts (one snapshot per day)
             const hist = (picks.hist || []).filter(h => h.date !== today), snap = { date: today };
             if (gmOK) { const M = T.GM.model; snap.gm = { n: M.nRows, test: M.nTest, acc: +M.sKeep.acc.toFixed(4), ll: +M.sKeep.ll.toFixed(4), base: +M.sBase.ll.toFixed(4), mktAcc: M.market ? +M.market.acc.toFixed(4) : null, mktLl: M.market ? +M.market.ll.toFixed(4) : null }; }
             if (gs && gs.bt) snap.gs = { n: gs.bt.n, games: T.A.filtered.length, brier: +gs.bt.brier.toFixed(5), brierBase: +gs.bt.brierBase.toFixed(5) };
             if (snap.gm || snap.gs) hist.push(snap);
-            let recs = picks.recs || []; const RM = { byKey, fByKey, sByKey, gByKey, xByKey, LF, watch0: picks.watch || [], watch: picks.watch || [], oddsOff: !!(PF && PF.oddsOff) };
-            try { recs = await updateRecs(T, RM, picks.recs, now); } catch (err) { log(`Recommendation log error: ${err.message}`); }
-            const sent = await notifyNew({ byKey, fByKey, sByKey, gByKey, xByKey }, now, recs);
-            await notifyStatus(now, { byKey, sByKey, gByKey, xByKey, sent, graded: graded + gGraded + fGraded + sGraded + xGraded });
-            const out = { updated: now.toISOString(), picks: [...byKey.values()].sort((a, b) => a.start < b.start ? -1 : a.start > b.start ? 1 : b.ev - a.ev), games: [...gByKey.values()].sort((a, b) => a.start < b.start ? -1 : 1), first: [...fByKey.values()].sort((a, b) => a.start < b.start ? -1 : a.start > b.start ? 1 : b.p - a.p), sog: [...sByKey.values()].sort((a, b) => a.start < b.start ? -1 : a.start > b.start ? 1 : b.ev - a.ev), hist: hist.sort((a, b) => a.date < b.date ? -1 : 1), recs, watch: RM.watch, books: (() => { try { return bookTally(picks.books, now); } catch (err) { log(`Book report error: ${err.message}`); return picks.books || null; } })(), xm: [...xByKey.values()].sort((a, b) => a.start < b.start ? -1 : a.start > b.start ? 1 : 0) };
+            const out = { ...picks, updated: now.toISOString(), games: [...gByKey.values()].sort((a, b) => a.start < b.start ? -1 : 1), hist: hist.sort((a, b) => a.date < b.date ? -1 : 1), proj: [...pByKey.values()].sort((a, b) => a.start < b.start ? -1 : a.start > b.start ? 1 : 0), watch: [] };
             fs.writeFileSync('picks.json', JSON.stringify(out));
             return out;
           }
-          // phone notifications through ntfy.sh: each recommended bet (0.5u+) once, before its game starts, and again only if its
-          // recommended size goes up. Needs the NTFY_TOPIC secret; without it nothing is sent and nothing is marked.
-          async function notifyNew(M, now, recs = []) {
-            const topic = (process.env.NTFY_TOPIC || '').trim(); if (!topic) return;
-            const BKN = { dk: 'DraftKings', fd: 'FanDuel', cz: 'Caesars', fn: 'Fanatics', sc: 'theScore' };
-            const am = v => v == null || !Number.isFinite(+v) ? '–' : (+v > 0 ? '+' : '') + Math.round(+v);
-            const tm = d => new Date(d).toLocaleTimeString('en-US', { timeZone: 'America/New_York', hour: 'numeric', minute: '2-digit' });
-            const ed = e => Number.isFinite(e) ? ` · edge ${e > 0 ? '+' : '−'}${Math.abs(e * 100).toFixed(1)} pts` : '';
-            const act = new Set(recs.filter(r => r.status === 'active').map(r => r.id));
-            const due = (p, id) => p.res == null && new Date(p.start) > now && (p.u || 0) >= .5 && act.has(id) && (!p.nt || p.u >= (p.ntU || 0) + .5);
-            const items = [];
-            for (const p of M.byKey.values()) if (due(p, `goal|${p.gid}|${p.pid}`)) items.push([p, `🥅 ${p.n} anytime goal · ${am(p.best != null ? p.best : p.dk)} ${BKN[p.book] || ''} · ${p.u}u${ed(p.edge)}`]);
-            for (const p of M.fByKey.values()) if (due(p, `fg|${p.gid}|${p.pid}`)) items.push([p, `🚨 ${p.n} FIRST goal · ${am(p.best != null ? p.best : p.dk)} ${BKN[p.book] || ''} · ${p.u}u${ed(p.edge)}`]);
-            for (const p of M.sByKey.values()) if (due(p, `sog|${p.gid}|${p.pid}|${p.side}|${p.line}`)) items.push([p, `🏒 ${p.n} ${p.side === 'o' ? 'OVER' : 'UNDER'} ${p.line} shots · ${am(p.best)} ${BKN[p.book] || ''} · ${p.u}u${ed(p.edge)}`]);
-            for (const p of (M.xByKey ? M.xByKey.values() : [])) if (due(p, `${p.m}|${p.gid}|${p.pid || '-'}|${p.side}|${p.line}`)) items.push([p, p.m === 'sv' ? `🧤 ${p.n} ${p.side === 'o' ? 'OVER' : 'UNDER'} ${p.line} saves · ${am(p.best)} ${BKN[p.book] || ''} · ${p.u}u${ed(p.edge)}` : p.m === 'pl' ? `🏒 ${p.side === 'h' ? p.ha : p.aa} ${p.line > 0 ? '+' : ''}${p.line} puck line · ${am(p.best)} ${BKN[p.book] || ''} · ${p.u}u${ed(p.edge)}` : `${({ blk: '🧱', ast: '🅰️', pts: '⭐' })[p.m] || '🪜'} ${p.n} ${p.side === 'o' ? 'OVER' : 'UNDER'} ${p.line} ${({ blk: 'blocked shots', ast: 'assists', pts: 'points' })[p.m] || 'shots (alt)'} · ${am(p.best)} ${BKN[p.book] || ''} · ${p.u}u${ed(p.edge)}`]);
-            for (const p of M.gByKey.values()) if (p.hw == null && due(p, `ml|${p.gid}|${p.side}`)) { const h = p.side === 'h'; items.push([p, `🧠 ${h ? p.ha : p.aa} moneyline vs ${h ? p.aa : p.ha} · ${am(h ? (p.bH != null ? p.bH : p.mlH) : (p.bA != null ? p.bA : p.mlA))} ${BKN[p.book] || ''} · ${p.u}u${ed(p.edge)}`]); }
-            // recommendations that ended before their game: ask whether you bet them (once each)
-            const gone = recs.filter(r => r.status === 'expired' && !r.ntE && new Date(r.start) > now);
-            const recLbl = r => r.m === 'ml' ? `${r.tmA} moneyline` : r.m === 'pl' ? `${r.tmA} ${r.line > 0 ? '+' : ''}${r.line} puck line` : r.m === 'sv' ? `${r.n} ${r.side === 'o' ? 'OVER' : 'UNDER'} ${r.line} saves` : r.m === 'sogAlt' ? `${r.n} ${r.side === 'o' ? 'OVER' : 'UNDER'} ${r.line} shots (alt)` : (r.m === 'blk' || r.m === 'ast' || r.m === 'pts') ? `${r.n} ${r.side === 'o' ? 'OVER' : 'UNDER'} ${r.line} ${({ blk: 'blocked shots', ast: 'assists', pts: 'points' })[r.m]}` : r.m === 'sog' ? `${r.n} ${r.side === 'o' ? 'OVER' : 'UNDER'} ${r.line} shots` : r.m === 'fg' ? `${r.n} FIRST goal` : `${r.n} anytime goal`;
-            if (!items.length && !gone.length) { log('Notifications: nothing new.'); return 0; }
-              if (!items.length) { log(`Notifications: ${gone.length} recommendation(s) ended, no new bets, so nothing sent (Nov 20, 2026: phone alerts only for new recommended bets; ended ones show on the Recommended Bets tab).`); return 0; }
-            items.sort((a, b) => a[0].start < b[0].start ? -1 : a[0].start > b[0].start ? 1 : b[0].u - a[0].u);
-            const lines = []; let lastT = '';
-            for (const [p, txt] of items.slice(0, 20)) { const t = tm(p.start); if (t !== lastT) { lines.push(`— ${t} ET —`); lastT = t; } lines.push(txt + (p.nt ? ' (size raised)' : '')); }
-            if (items.length > 20) lines.push(`+${items.length - 20} more on the dashboard`);
-            if (gone.length) { lines.push('— No longer recommended: did you bet these? Record it under Recommended Bets —'); for (const r of gone.slice(0, 10)) lines.push(`⚠️ ${recLbl(r)} · was ${am(r.first.price)} ${BKN[r.first.book] || ''} ${r.first.u}u · ${r.why}`); if (gone.length > 10) lines.push(`+${gone.length - 10} more`); }
-            const units = items.reduce((s, [p]) => s + p.u, 0);
-            try {
-              const r = await fetch('https://ntfy.sh/' + encodeURIComponent(topic), { method: 'POST', body: lines.join('\n'), headers: { Title: items.length ? `Ice Lab: ${items.length} new recommended bet${items.length === 1 ? '' : 's'} (${units}u)${gone.length ? ` + ${gone.length} ended` : ''}` : `Ice Lab: ${gone.length} recommendation${gone.length === 1 ? '' : 's'} ended - did you bet ${gone.length === 1 ? 'it' : 'them'}?`, Priority: items.length ? 'high' : '1', Tags: 'ice_hockey', Click: 'https://lutzcody182.github.io/NHL-Dashboard/#recs' } });
-              if (!r.ok) { log('::warning::Notification failed: HTTP ' + r.status); return 0; }
-              for (const [p] of items) { p.nt = now.toISOString(); p.ntU = p.u; }
-              for (const r of gone) r.ntE = now.toISOString();
-              log(`Notifications: sent ${items.length} new recommended bet${items.length === 1 ? '' : 's'} and ${gone.length} ended recommendation${gone.length === 1 ? '' : 's'} to your phone.`);
-              return items.length;
-            } catch (e) { log('::warning::Notification failed: ' + e.message); return 0; }
-          }
-          /* BOOK REPORT: running tallies per book, for shots on goal (main lines) and anytime goal, from every pick run's odds file.
-             For each prop it keeps the first price each book showed and the latest prices; once the game starts it scores each book:
-             best = how often it had the best price at the last pick run before puck drop, margin = its built-in margin (shots),
-             off = how far its FIRST price was from where the books ended up (lower = a sharper book that moves early). */
-          function bookTally(B0, now) {
-            let PF = null; try { PF = JSON.parse(fs.readFileSync('props.json', 'utf8')); } catch (e) { return B0 || null; }
-            const B = B0 && B0.v === 1 ? B0 : { v: 1, since: now.toISOString(), open: {}, t: { sog: {}, goal: {} } };
-            const BKS = ['dk', 'fd', 'cz', 'fn', 'sc', 'pn'], imp = a => a > 0 ? 100 / (a + 100) : -a / (-a + 100);
-            const nm = v => String(v || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z]/g, '');
-            const tl = (m, b) => B.t[m][b] || (B.t[m][b] = { n: 0, best: 0, bestN: 0, marg: 0, margN: 0, off: 0, offN: 0 });
-            for (const g of PF.games || []) {
-              const st = new Date(g.commence); if (!(st > now)) continue;
-              for (const r of g.sog || []) for (const b of BKS) { const v = r[b]; if (!(Array.isArray(v) && v.length === 3 && v[1] != null && v[2] != null)) continue;
-                const k = `s|${g.id}|${nm(r.n)}|${v[0]}`, o = B.open[k] || (B.open[k] = { s: g.commence, f: {}, l: {} }); const fair = imp(v[1]) / (imp(v[1]) + imp(v[2]));
-                if (o.f[b] == null) o.f[b] = +fair.toFixed(4); o.l[b] = [v[1], v[2]]; }
-              for (const r of g.players || []) for (const b of BKS) { const v = b === 'dk' ? r.price : r[b]; if (!Number.isFinite(v)) continue;
-                const k = `g|${g.id}|${nm(r.n)}`, o = B.open[k] || (B.open[k] = { s: g.commence, f: {}, l: {} }); if (o.f[b] == null) o.f[b] = +imp(v).toFixed(4); o.l[b] = v; }
-            }
-            // games that have started: score each book on that prop, then forget it
-            for (const [k, o] of Object.entries(B.open)) {
-              if (new Date(o.s) > now) continue; delete B.open[k];
-              const bs = Object.keys(o.l); if (bs.length < 3) continue;
-              if (k[0] === 's') {
-                const fair = b => imp(o.l[b][0]) / (imp(o.l[b][0]) + imp(o.l[b][1])), cons = bs.reduce((a, b) => a + fair(b), 0) / bs.length, bet = bs.filter(b => b !== 'pn');
-                for (const b of bs) { const t = tl('sog', b); t.n++; t.marg += imp(o.l[b][0]) + imp(o.l[b][1]) - 1; t.margN++; if (o.f[b] != null) { t.off += Math.abs(o.f[b] - cons); t.offN++; } }
-                if (bet.length >= 2) for (const i of [0, 1]) { const top = Math.max(...bet.map(b => o.l[b][i])); for (const b of bet) { const t = tl('sog', b); t.bestN++; if (o.l[b][i] === top) t.best++; } }
-              } else {
-                const ps = bs.map(b => imp(o.l[b])).sort((a, b) => a - b), med = ps.length % 2 ? ps[(ps.length - 1) / 2] : (ps[ps.length / 2 - 1] + ps[ps.length / 2]) / 2, bet = bs.filter(b => b !== 'pn');
-                for (const b of bs) { const t = tl('goal', b); t.n++; if (o.f[b] != null && med > 0) { t.off += Math.abs(o.f[b] - med) / med; t.offN++; } }
-                if (bet.length >= 2) { const top = Math.max(...bet.map(b => o.l[b])); for (const b of bet) { const t = tl('goal', b); t.bestN++; if (o.l[b] === top) t.best++; } }
-              }
-            }
-            B.updated = now.toISOString();
-            return B;
-          }
-          // a quiet "the run worked" notification after every pick run (ICE_STATUS=props) and goalie re-pick (ICE_STATUS=repick),
-          // even when there are no new bets, so a missing one means a run didn't happen. Failed runs send their own alert from the workflow.
-          async function notifyStatus(now, M) {
-            const topic = (process.env.NTFY_TOPIC || '').trim(), kind = (process.env.ICE_STATUS || '').trim(); if (!topic || !kind) return;
-            if (process.env.ICE_STATUS_PUSH !== 'on') { log('Run-status notification: off (phone alerts only for new recommended bets).'); return; }
-            try {
-              const tm = d => new Date(d).toLocaleTimeString('en-US', { timeZone: 'America/New_York', hour: 'numeric', minute: '2-digit' });
-              const up = p => p.res == null && new Date(p.start) > now, cnt = it => [...it].filter(up).length;
-              const games = new Set([...M.gByKey.values(), ...M.byKey.values(), ...M.sByKey.values()].filter(up).map(p => p.gid)).size;
-              let PF = null; try { PF = JSON.parse(fs.readFileSync('props.json', 'utf8')); } catch (e) {}
-              const oddsAge = PF && PF.updated ? Math.round((now - new Date(PF.updated)) / 60000) : null;
-              const lines = [
-                `${games} upcoming game${games === 1 ? '' : 's'} priced · ${cnt(M.byKey.values())} goal, ${cnt(M.sByKey.values())} shots, ${cnt(M.gByKey.values())} game and ${cnt(M.xByKey.values())} trial picks saved`,
-                M.sent ? `${M.sent} new recommended bet${M.sent === 1 ? '' : 's'} (sent in a separate alert)` : 'No new recommended bets this run',
-                `${M.graded} finished pick${M.graded === 1 ? '' : 's'} graded`,
-                PF ? `Odds from ${oddsAge != null && oddsAge <= 1 ? 'this run' : oddsAge != null ? (oddsAge < 90 ? `${oddsAge} min ago` : `${Math.round(oddsAge / 60)} hours ago`) : 'unknown time'}${Number.isFinite(+PF.remaining) ? ` · ${(+PF.remaining).toLocaleString('en-US')} API credits left` : ''}` : 'No odds file found'];
-              const r = await fetch('https://ntfy.sh/' + encodeURIComponent(topic), { method: 'POST', body: lines.join('\n'), headers: { Title: `${kind === 'repick' ? 'Goalie re-pick' : 'Pick run'} done - ${tm(now)} ET`, Priority: '1', Tags: kind === 'repick' ? 'repeat' : 'white_check_mark' } });
-              log(r.ok ? 'Run-status notification sent.' : '::warning::Run-status notification failed: HTTP ' + r.status);
-            } catch (e) { log('::warning::Run-status notification failed: ' + e.message); }
-          }
-          // permanent recommendation log (picks.json → recs): every bet the dashboard recommends (0.5u+) gets one record with a unique
-          // ID that is never deleted. If it stops being recommended before its game (price gone, line moved, edge dropped) it's marked
-          // "expired" with the reason; when the game starts it's "closed"; after the game it's graded from the box score. So a bet you
-          // placed on it can always be recorded and checked later, even after the model drops it.
-          async function updateRecs(T, M, recs0, now) {
-            const R = new Map((recs0 || []).map(r => [r.id, r])), cur = new Map(), iso = now.toISOString();
-            const pre = p => p.res == null && new Date(p.start) > now && (p.u || 0) >= .5;
-            const ab = id => { try { return (T.TM(id) || {}).abbr || ''; } catch (e) { return ''; } };
-            for (const p of M.byKey.values()) if (pre(p)) cur.set(`goal|${p.gid}|${p.pid}`, { m: 'goal', p, price: p.best != null ? p.best : p.dk });
-            for (const p of M.fByKey.values()) if (pre(p)) cur.set(`fg|${p.gid}|${p.pid}`, { m: 'fg', p, price: p.best != null ? p.best : p.dk });
-            for (const p of M.sByKey.values()) if (pre(p)) cur.set(`sog|${p.gid}|${p.pid}|${p.side}|${p.line}`, { m: 'sog', p, price: p.best });
-            for (const p of (M.xByKey ? M.xByKey.values() : [])) if (pre(p)) cur.set(`${p.m}|${p.gid}|${p.pid || '-'}|${p.side}|${p.line}`, { m: p.m, p, price: p.best });
-            for (const p of M.gByKey.values()) if (p.hw == null && pre(p)) { const h = p.side === 'h'; cur.set(`ml|${p.gid}|${p.side}`, { m: 'ml', p, price: h ? (p.bH != null ? p.bH : p.mlH) : (p.bA != null ? p.bA : p.mlA) }); }
-            // ODDS TURNED OFF (Nov 28, 2026, your call): the job no longer pulls sportsbook odds from The Odds API, so the saved prices
-            // are old. No sportsbook-priced bet is recommended (any still showing ends); the game model's moneyline uses ESPN's lines.
-            if (M.oddsOff) for (const k of [...cur.keys()]) if (!k.startsWith('ml|')) cur.delete(k);
-            const snap = x => ({ t: iso, price: x.price != null ? +x.price : null, book: x.p.book || 'dk', u: x.p.u, p: Number.isFinite(x.p.p) ? (x.m === 'ml' && x.p.side === 'a' ? +(1 - x.p.p).toFixed(4) : x.p.p) : null, edge: x.p.edge });
-            const pts = e => Number.isFinite(e) ? `${e > 0 ? '+' : '−'}${Math.abs(e * 100).toFixed(1)} pts` : '';
-            const am = v => v == null || !Number.isFinite(+v) ? '–' : (+v > 0 ? '+' : '') + Math.round(+v);
-            let created = 0, ended = 0, graded = 0;
-            /* GATES (Nov 2026): a bet the model likes is only RECOMMENDED when
-                 - puck drop is 3 hours away or less (earlier flags lost money: news comes out during the day),
-                 - both starting goalies are confirmed (not for shots on goal: the goalie isn't in that model),
-                 - the price hasn't moved 2+ pts (of chance) against it since the job first saw it,
-                 - the player hasn't dropped down RotoGrinders' projected lines / off PP1 / out of the lineup since then,
-                 - and, for shots, the edge isn't over 3.5 pts (big edges usually mean missed news).
-               Until then it sits on the watch list (picks.json "watch") with the reasons. */
-            const W = new Map((M.watch0 || []).filter(w => w && new Date(w.start) > now).map(w => [w.id, w]));
-            const imp = a => a == null || !Number.isFinite(+a) ? NaN : +a < 0 ? -a / (-a + 100) : 100 / (+a + 100);
-            const etT = d => new Date(d).toLocaleTimeString('en-US', { timeZone: 'America/New_York', hour: 'numeric', minute: '2-digit' });
-            const nm = v => String(v || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z ]/g, ' ').replace(/\s+/g, ' ').trim();
-            const tmName = id => { try { const t = T.TM(id) || {}; return t.name || t.displayName || ''; } catch (e) { return ''; } };
-            const slotOf = (tmId, name) => {
-              const LF = M.LF; if (!LF || !Array.isArray(LF.games)) return null;
-              const tn = nm(tmName(tmId)), last = tn.split(' ').pop(); if (!tn) return null;
-              let team = null; for (const g of LF.games) for (const t of g.teams || []) { const x = nm(t.team); if (x === tn || (last && x.split(' ').pop() === last)) team = t; }
-              if (!team) return null;
-              if (!(team.groups || []).length) return { posted: false };
-              const pn = nm(name), pl = pn.split(' ').pop(), pf = pn[0];
-              for (const gr of team.groups) { const ps = gr.players || []; for (let i = 0; i < ps.length; i++) { const q = nm(ps[i].n);
-                if (q === pn || (q.split(' ').pop() === pl && q[0] === pf)) { const d = /def/i.test(gr.label || ''), m = String(gr.label || '').match(/\d+/);
-                  return { posted: true, found: true, d, line: d ? Math.floor(i / 2) + 1 : (m ? +m[0] : 9), pp: ps[i].pp || '' }; } } }
-              return { posted: true, found: false };
-            };
-            const slotTxt = q => q.d ? `pair ${q.line}` : `line ${q.line}`;
-            const gates = (x, id) => {
-              const p = x.p, why = [], price = x.price != null ? +x.price : null, skater = ['goal', 'fg', 'sog', 'sogAlt', 'blk', 'ast', 'pts'].includes(x.m) && p.pid;
-              const slot = skater ? slotOf(p.tm, p.n) : null, h = p.side === 'h', gm = x.m === 'ml' || x.m === 'pl';
-              let w = W.get(id);
-              if (!w) { w = { id, m: x.m, gid: p.gid, pid: gm ? null : (p.pid || null), n: x.m === 'ml' ? `${h ? p.ha : p.aa} moneyline` : x.m === 'pl' ? `${h ? p.ha : p.aa} ${p.line > 0 ? '+' : ''}${p.line}` : p.n,
-                tmA: gm ? (h ? p.ha : p.aa) : ab(p.tm), oppA: gm ? (h ? p.aa : p.ha) : ab(p.opp), side: p.side || null, line: p.line != null ? p.line : null, start: p.start, t0: iso, px0: price, slot0: slot && slot.found ? slot : null };
-                W.set(id, w); }
-              else if (!w.slot0 && slot && slot.found) w.slot0 = slot;
-              const s = snap(x); Object.assign(w, { upd: iso, price, book: s.book, u: p.u, p: s.p, edge: p.edge, slot: slot && slot.found ? slot : null });
-              if (x.m === 'sog' && p.edge > .035) why.push({ k: 'cap', t: `edge ${pts(p.edge)} is over 3.5 pts: usually missed news (line change, scratch), check before betting` });
-              if (new Date(p.start) - now > 3 * 3600e3) why.push({ k: 'time', t: `opens 3 hours before puck drop (${etT(new Date(p.start) - 3 * 3600e3)} ET)` });
-              const g = M.gByKey.get(`g|${p.gid}`);
-              // the starting goalie isn't part of the shots model, so shots bets (main and alternate lines) don't wait for goalies
-              if (g && x.m !== 'sog' && x.m !== 'sogAlt' && x.m !== 'blk') { const c = [g.gHs, g.gAs].filter(v => /confirm/i.test(v || '')).length; if (c < 2) why.push({ k: 'goalie', t: c ? 'waiting for the other starting goalie to be confirmed' : 'waiting for both starting goalies to be confirmed' }); }
-              if (Number.isFinite(imp(w.px0)) && Number.isFinite(imp(price)) && imp(price) - imp(w.px0) >= .02) why.push({ k: 'moved', t: `price moved against it: ${am(w.px0)} → ${am(price)} since ${etT(w.t0)} ET` });
-              if (w.slot0 && slot && slot.posted) {
-                if (!slot.found) why.push({ k: 'lineup', t: 'no longer in the projected lineup' });
-                else { if (slot.line > w.slot0.line && slot.d === w.slot0.d) why.push({ k: 'lineup', t: `moved down from ${slotTxt(w.slot0)} to ${slotTxt(slot)}` });
-                  if (w.slot0.pp === 'PP1' && slot.pp !== 'PP1') why.push({ k: 'lineup', t: 'moved off the first power-play unit' }); }
-              }
-              w.why = why; return why;
-            };
-            /* ONE BET PER PLAYER PER GAME (Nov 17, 2026): several bets on one player stack the same risk (a scratch, a quiet night) and
-               can even work against each other (to score + under shots). Among the bets on a player that pass every gate, only the one
-               with the biggest edge is recommended; if he already has an active recommendation in this game, no second one is added. */
-            const WHY = new Map(); for (const [id, x] of cur) WHY.set(id, gates(x, id));
-            const mkTxt = x => ({ goal: 'to score', fg: 'first goal', sog: `${x.p.side === 'o' ? 'over' : 'under'} ${x.p.line} shots`, sogAlt: `${x.p.side === 'o' ? 'over' : 'under'} ${x.p.line} shots (alt)`, blk: `${x.p.side === 'o' ? 'over' : 'under'} ${x.p.line} blocked shots`, ast: `${x.p.side === 'o' ? 'over' : 'under'} ${x.p.line} assists`, pts: `${x.p.side === 'o' ? 'over' : 'under'} ${x.p.line} points` })[x.m] || x.m;
-            const PLY = new Map(); // gid|pid → candidate ids that passed every gate
-            for (const [id, x] of cur) if (x.p.pid && !['ml', 'pl', 'sv'].includes(x.m) && !WHY.get(id).length) { const k = `${x.p.gid}|${x.p.pid}`; (PLY.get(k) || PLY.set(k, []).get(k)).push(id); }
-            for (const [k, ids] of PLY) {
-              const act = [...R.values()].find(r => r.status === 'active' && r.pid && `${r.gid}|${r.pid}` === k); // he already has a live recommendation
-              const keep = act ? (ids.includes(act.id) ? act.id : null) : ids.reduce((a, b) => (cur.get(b).p.edge || 0) > (cur.get(a).p.edge || 0) ? b : a);
-              for (const id of ids) if (id !== keep) {
-                const t = act ? `one bet per player: already recommended ${act.n} ${act.m === 'goal' ? 'to score' : act.m === 'fg' ? 'first goal' : `${act.side === 'o' ? 'over' : 'under'} ${act.line}${act.m === 'sog' ? ' shots' : ''}`}` : `one bet per player: ${mkTxt(cur.get(keep))} has the bigger edge (${pts(cur.get(keep).p.edge)})`;
-                WHY.get(id).push({ k: 'player', t }); const w = W.get(id); if (w) w.why = WHY.get(id);
-              }
-            }
-            for (const [id, x] of cur) {
-              const p = x.p, r = R.get(id), s = snap(x);
-              const why = WHY.get(id);
-              if (why.length) {
-                const hard = why.filter(w => w.k === 'moved' || w.k === 'lineup' || w.k === 'cap');
-                if (r && r.status === 'active') {
-                  if (hard.length) { r.status = 'expired'; r.why = hard.map(w => w.t).join('; '); if (x.price != null) r.endPrice = +x.price; r.ended = iso; r.hist.push({ t: iso, s: 'expired', why: r.why }); ended++; }
-                  else r.last = s; // recommended before the gates existed: kept until its game
-                }
-                continue;
-              }
-              if (!r) {
-                const ml = x.m === 'ml', h = p.side === 'h', gm = ml || x.m === 'pl', lined = ['sog', 'sogAlt', 'sv', 'pl', 'blk', 'ast', 'pts'].includes(x.m);
-                R.set(id, { id, k: p.k || null, m: x.m, gid: p.gid, start: p.start, date: p.date, pid: gm ? null : p.pid, n: ml ? `${h ? p.ha : p.aa} moneyline` : x.m === 'pl' ? `${h ? p.ha : p.aa} ${p.line > 0 ? '+' : ''}${p.line}` : p.n,
-                  tm: gm ? (h ? p.h : p.a) : p.tm, opp: gm ? (h ? p.a : p.h) : p.opp, tmA: gm ? (h ? p.ha : p.aa) : ab(p.tm), oppA: gm ? (h ? p.aa : p.ha) : ab(p.opp), home: gm ? p.ha : null,
-                  side: lined || ml ? p.side : null, line: lined ? p.line : null, first: s, last: s, peak: s, status: 'active', hist: [{ t: iso, s: 'active' }] });
-                created++;
-              } else {
-                r.last = s; if ((s.u || 0) > (r.peak.u || 0)) r.peak = s;
-                if (r.status !== 'active') { r.status = 'active'; r.why = null; r.ended = null; r.hist.push({ t: iso, s: 'active', why: 'recommended again' }); }
-              }
-            }
-            const reason = r => {
-              const pk = r.m === 'goal' ? M.byKey.get(`${r.gid}|${r.pid}`) : r.m === 'fg' ? M.fByKey.get(`f|${r.gid}|${r.pid}`) : r.m === 'sog' ? M.sByKey.get(`s|${r.gid}|${r.pid}|${r.side}`) : r.m === 'ml' ? M.gByKey.get(`g|${r.gid}`) : (M.xByKey && r.k ? M.xByKey.get(r.k) : null);
-              if (!pk) return ['price no longer posted', null];
-              if (r.m === 'sog' && pk.line !== r.line) return [`line moved to ${pk.line}`, pk.best];
-              if (r.m === 'ml' && pk.side !== r.side) return ['model now favors the other team', null];
-              if ((r.m === 'sv' || r.m === 'pl' || r.m === 'blk' || r.m === 'ast' || r.m === 'pts') && pk.line !== r.line) return [`line moved to ${pk.line}`, pk.best];
-              const px = r.m === 'ml' ? (r.side === 'h' ? (pk.bH != null ? pk.bH : pk.mlH) : (pk.bA != null ? pk.bA : pk.mlA)) : pk.best != null ? pk.best : pk.dk;
-              return [`edge dropped to ${pts(pk.edge) || 'none'} at ${am(px)}`, px];
-            };
-            for (const r of R.values()) {
-              if (r.status !== 'active' || cur.has(r.id)) continue;
-              if (new Date(r.start) <= now) { r.status = 'closed'; r.why = 'game started'; }
-              else { const [why, px] = reason(r); r.status = 'expired'; r.why = why; if (px != null) r.endPrice = +px; }
-              r.ended = iso; r.hist.push({ t: iso, s: r.status, why: r.why }); ended++;
-            }
-            // grade from the official box score (a player who didn't play is void; landing exactly on a shots line is a push)
-            const G = {};
-            for (const r of R.values()) {
-              if (r.res != null || new Date(r.start) > new Date(now - 4 * 3600e3)) continue;
-              if (!(r.gid in G)) { let g = null; try { g = await T.getGame(r.gid); } catch (e) {} G[r.gid] = g && g.final ? g : null; }
-              const g = G[r.gid]; if (!g) continue;
-              if (r.m === 'ml') { const hw = g.home.score > g.away.score; r.res = (r.side === 'h') === hw ? 'W' : 'L'; r.score = `${g.away.score}-${g.home.score}`; }
-              else if (r.m === 'pl') { const m = g.home.score - g.away.score, v = (r.side === 'h' ? m : -m) + r.line; r.res = v > 0 ? 'W' : v < 0 ? 'L' : 'PU'; r.score = `${g.away.score}-${g.home.score}`; }
-              else if (r.m === 'sv') { const q = (g.gk || {})[r.pid]; if (!q || !(q.toi > 0)) r.res = 'V'; else { r.saves = q.sv || 0; r.res = r.saves === r.line ? 'PU' : (r.saves > r.line) === (r.side === 'o') ? 'W' : 'L'; } }
-              else {
-                const s = g.sk[r.pid];
-                if (!s || !(s.toi > 0)) r.res = 'V';
-                else if (r.m === 'blk' || r.m === 'ast' || r.m === 'pts') { const v = r.m === 'blk' ? (s.bs || 0) : r.m === 'ast' ? (s.a || 0) : (s.g || 0) + (s.a || 0); r[r.m] = v; r.res = v === r.line ? 'PU' : (v > r.line) === (r.side === 'o') ? 'W' : 'L'; }
-                else if (r.m === 'goal') { r.goals = s.g; r.res = s.g > 0 ? 'W' : 'L'; }
-                else if (r.m === 'fg') { const f = (g.shots || []).filter(x => x.t === 0 && x.per >= 1 && x.per <= 4).sort((a, b) => a.per - b.per || a.sec - b.sec)[0]; r.res = f && f.pl === r.pid ? 'W' : 'L'; }
-                else { r.shots = s.sog || 0; r.res = r.shots === r.line ? 'PU' : (r.shots > r.line) === (r.side === 'o') ? 'W' : 'L'; }
-              }
-              r.graded = iso; graded++;
-            }
-            const act = new Set([...R.values()].filter(r => r.status === 'active').map(r => r.id));
-            M.watch = [...W.values()].filter(w => new Date(w.start) > now).map(w => ({ ...w, now: w.upd === iso, rec: act.has(w.id) }));
-            const wNow = M.watch.filter(w => w.now && !w.rec), wc = k => wNow.filter(w => w.why.some(y => y.k === k)).length;
-            log(`Watch list: ${wNow.length} bets the model likes but not recommended yet (waiting on time ${wc('time')}, goalies ${wc('goalie')}, price moved ${wc('moved')}, lineup ${wc('lineup')}, shots edge over 3.5 ${wc('cap')}, one bet per player ${wc('player')}).`);
-            log(`Recommendation log: ${created} new, ${ended} ended (expired or game started), ${graded} graded, ${R.size} kept in all.`);
-            return [...R.values()].sort((a, b) => a.first.t < b.first.t ? -1 : a.first.t > b.first.t ? 1 : 0);
-          }
-          module.exports = { run, notifyNew, updateRecs };
+          module.exports = { run };
           if (require.main === module) run().then(() => process.exit(0)).catch(e => { console.log('::error::' + (e.stack || e.message)); process.exit(1); });
           EOF
           NODE_PATH="$RUNNER_TEMP/tk/node_modules" node "$RUNNER_TEMP/track.js"
@@ -1734,7 +927,7 @@ jobs:
           git config user.email "41898699+github-actions[bot]@users.noreply.github.com"
           git add picks.json
           if git diff --cached --quiet; then echo "No changes to commit."; exit 0; fi
-          git commit -m "Re-save picks after goalie news"
+          git commit -m "Re-save projections after goalie news"
           git pull --rebase --quiet || true
           git push
 
