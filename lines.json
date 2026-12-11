@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-10",
- "updated": "2026-12-11T00:04:59.071Z",
+ "updated": "2026-12-11T02:00:20.858Z",
  "games": [
   {
    "time": "7:00 PM ET",
@@ -2386,7 +2386,7 @@
         {
          "n": "Lawson Crouse",
          "pos": "W",
-         "pp": "PP2"
+         "pp": ""
         },
         {
          "n": "Barrett Hayton",
@@ -2404,9 +2404,9 @@
        "label": "Line 4",
        "players": [
         {
-         "n": "Liam O'Brien",
+         "n": "Kailer Yamamoto",
          "pos": "W",
-         "pp": ""
+         "pp": "PP2"
         },
         {
          "n": "Yegor Borikov",
@@ -2434,22 +2434,22 @@
          "pp": ""
         },
         {
+         "n": "John Marino",
+         "pos": "D",
+         "pp": ""
+        },
+        {
+         "n": "Nate Schmidt",
+         "pos": "D",
+         "pp": ""
+        },
+        {
          "n": "Zac Jones",
          "pos": "D",
          "pp": "PP2"
         },
         {
          "n": "Andrew Peeke",
-         "pos": "D",
-         "pp": ""
-        },
-        {
-         "n": "Nick DeSimone",
-         "pos": "D",
-         "pp": ""
-        },
-        {
-         "n": "Nate Schmidt",
          "pos": "D",
          "pp": ""
         }
