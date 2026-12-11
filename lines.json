@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-11",
- "updated": "2026-12-11T17:00:34.029Z",
+ "updated": "2026-12-11T17:30:17.972Z",
  "games": [
   {
    "time": "7:00 PM ET",
@@ -509,7 +509,7 @@
    "teams": [
     {
      "team": "New York Rangers",
-     "goalie": "Dylan Garand",
+     "goalie": "Joonas Korpisalo",
      "groups": [
       {
        "label": "Line 1",
@@ -562,7 +562,7 @@
         {
          "n": "Jaroslav Chmelar",
          "pos": "W",
-         "pp": "PP2"
+         "pp": ""
         }
        ]
       },
@@ -570,14 +570,14 @@
        "label": "Line 4",
        "players": [
         {
-         "n": "Matt Rempe",
-         "pos": "W",
-         "pp": ""
-        },
-        {
          "n": "Noah Laba",
          "pos": "C",
          "pp": ""
+        },
+        {
+         "n": "Taylor Raddysh",
+         "pos": "W",
+         "pp": "PP2"
         },
         {
          "n": "Anton Blidh",
@@ -716,16 +716,6 @@
          "pp": ""
         },
         {
-         "n": "Anton Johansson",
-         "pos": "D",
-         "pp": ""
-        },
-        {
-         "n": "Ben Chiarot",
-         "pos": "D",
-         "pp": ""
-        },
-        {
          "n": "Simon Edvinsson",
          "pos": "D",
          "pp": ""
@@ -734,6 +724,16 @@
          "n": "Justin Faulk",
          "pos": "D",
          "pp": "PP2"
+        },
+        {
+         "n": "Anton Johansson",
+         "pos": "D",
+         "pp": ""
+        },
+        {
+         "n": "Ben Chiarot",
+         "pos": "D",
+         "pp": ""
         }
        ]
       }
