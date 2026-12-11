@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-11",
- "updated": "2026-12-11T17:30:17.972Z",
+ "updated": "2026-12-11T19:34:57.878Z",
  "games": [
   {
    "time": "7:00 PM ET",
@@ -673,7 +673,7 @@
         {
          "n": "Michael Brandsegg-Nygard",
          "pos": "W",
-         "pp": ""
+         "pp": "PP2"
         },
         {
          "n": "Marco Kasper",
@@ -698,7 +698,7 @@
         {
          "n": "Kirby Dach",
          "pos": "C",
-         "pp": "PP2"
+         "pp": ""
         }
        ]
       },
@@ -869,7 +869,7 @@
     },
     {
      "team": "San Jose Sharks",
-     "goalie": "Yaroslav Askarov",
+     "goalie": "Alex Nedeljkovic",
      "groups": [
       {
        "label": "Line 1",
