@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-10",
- "updated": "2026-12-10T23:30:19.069Z",
+ "updated": "2026-12-11T00:04:59.071Z",
  "games": [
   {
    "time": "7:00 PM ET",
@@ -77,7 +77,7 @@
        "label": "Line 4",
        "players": [
         {
-         "n": "Marc Gatcomb",
+         "n": "Braeden Bowman",
          "pos": "W",
          "pp": ""
         },
@@ -530,6 +530,11 @@
        "label": "Line 2",
        "players": [
         {
+         "n": "Nick Robertson",
+         "pos": "W",
+         "pp": ""
+        },
+        {
          "n": "Ben Kindel",
          "pos": "C",
          "pp": "PP2"
@@ -538,11 +543,6 @@
          "n": "Evgeni Malkin",
          "pos": "W",
          "pp": "PP1"
-        },
-        {
-         "n": "Tommy Novak",
-         "pos": "W",
-         "pp": "PP2"
         }
        ]
       },
@@ -550,12 +550,12 @@
        "label": "Line 3",
        "players": [
         {
-         "n": "Hendrix Lapierre",
-         "pos": "C",
+         "n": "Ville Koivunen",
+         "pos": "W",
          "pp": "PP2"
         },
         {
-         "n": "Ville Koivunen",
+         "n": "Tommy Novak",
          "pos": "W",
          "pp": "PP2"
         }
@@ -960,7 +960,7 @@
          "pp": ""
         },
         {
-         "n": "Max Crozier",
+         "n": "J.J. Moser",
          "pos": "D",
          "pp": ""
         },
@@ -1189,6 +1189,11 @@
        "label": "Defensive Pairs",
        "players": [
         {
+         "n": "Logan Stanley",
+         "pos": "D",
+         "pp": ""
+        },
+        {
          "n": "Matthew Schaefer",
          "pos": "D",
          "pp": "PP1"
@@ -1199,22 +1204,17 @@
          "pp": ""
         },
         {
-         "n": "Matthew Kessel",
-         "pos": "D",
-         "pp": ""
-        },
-        {
          "n": "Tony DeAngelo",
          "pos": "D",
          "pp": "PP2"
         },
         {
-         "n": "Logan Stanley",
+         "n": "Ben Hutton",
          "pos": "D",
          "pp": ""
         },
         {
-         "n": "Ben Hutton",
+         "n": "Scott Mayfield",
          "pos": "D",
          "pp": ""
         }
@@ -1428,8 +1428,8 @@
          "pp": ""
         },
         {
-         "n": "Justin Danforth",
-         "pos": "C",
+         "n": "Tyson Kozak",
+         "pos": "W",
          "pp": ""
         }
        ]
@@ -1697,14 +1697,14 @@
          "pp": "PP1"
         },
         {
-         "n": "Denton Mateychuk",
-         "pos": "D",
-         "pp": ""
-        },
-        {
          "n": "Ivan Provorov",
          "pos": "D",
          "pp": "PP2"
+        },
+        {
+         "n": "Dante Fabbro",
+         "pos": "D",
+         "pp": ""
         },
         {
          "n": "Erik Gudbranson",
@@ -1712,7 +1712,7 @@
          "pp": ""
         },
         {
-         "n": "Dante Fabbro",
+         "n": "Denton Mateychuk",
          "pos": "D",
          "pp": ""
         }
