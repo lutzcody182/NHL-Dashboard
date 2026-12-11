@@ -3612,7 +3612,7 @@ async function renderModel() {
       <h3 class="cmp-sec">Most recent predictions</h3><div class="twrap"><table><thead><tr><th class="l">Date</th><th class="l">Game</th><th class="l">Ice Lab pick</th><th>Market</th><th class="l">Final</th><th>Result</th></tr></thead><tbody>${recent.map(p => { const pick = p.pH >= .5 ? p.h : p.a, pp = Math.max(p.pH, 1 - p.pH), ok = (p.pH >= .5) === p.hw; const mk = fin(p.mk) ? pct1(p.pH >= .5 ? p.mk : 1 - p.mk) + '%' : '–'; return `<tr class="click" data-game="${p.id}"><td class="l">${new Date(p.date).toLocaleDateString([], { month: 'short', day: 'numeric' })}</td><td class="l"><div class="tcell">${logoImg(p.a, 16)}${esc(TM(p.a).abbr)} @ ${logoImg(p.h, 16)}${esc(TM(p.h).abbr)}</div></td><td class="l">${esc(TM(pick).abbr)} ${pct1(pp)}%${p.hn < 5 || p.an < 5 ? ' <span class="muted">(early)</span>' : ''}</td><td>${mk}</td><td class="l">${p.as}–${p.hs}${p.ot ? ' OT' : ''}</td><td>${ok ? '<b style="color:var(--good)">✓</b>' : '<b style="color:var(--neg)">✗</b>'}</td></tr>`; }).join('')}</tbody></table></div></div>`;
   }
   const VIEWS = [['tonight', 'Tonight', 'Tonight\'s picks from the game model, plus a quick read on whether its picks have been worth trusting.'],
-    ['trust', 'Is it working?', 'How the saved picks have actually done: the Trust scorecard (does it beat the market?), the Overfitting check (does it hold up on new games?), profit, and accuracy over time.'],
+    ['trust', 'Is it working?', 'How close the projections come (shots, goals, game winners), plus the Trust scorecard and Overfitting check from the betting days and accuracy over time.'],
     ['gm', 'Game model v2', 'How the game model is built: what it learned, which factors count right now, and its test scores. Retrain it here.'],
     ['under', 'Behind the scenes', 'The building blocks underneath: the expected goals model every shot runs through, score effects, and the older ratings-only predictions.']];
   if (!VIEWS.some(v => v[0] === ML.view)) ML.view = 'tonight';
@@ -3620,7 +3620,7 @@ async function renderModel() {
   body.innerHTML = `<div class="bar"><h2 class="grow">Model lab</h2><div class="seg" id="mlNav">${VIEWS.map(([k, l]) => `<button data-v="${k}" class="${k === ML.view ? 'on' : ''}">${l}</button>`).join('')}</div></div>
     <p class="muted" id="mlDesc" style="margin:-4px 0 12px;font-size:13px">${vd[2]}</p>
     <div class="grid" data-mlv="tonight"><div id="mlSum"></div><div id="mdToday"><div class="card muted">Loading tonight's games…</div></div></div>
-    <div class="grid" data-mlv="trust"><div id="trustSec"></div><div id="ofSec"></div><div id="gmPickSec"></div><div id="accSec"></div></div>
+    <div class="grid" data-mlv="trust"><div id="gmPickSec"></div><div id="trustSec"></div><div id="ofSec"></div><div id="accSec"></div></div>
     <div class="grid" data-mlv="gm"><div id="gmSec"></div></div>
     <div class="grid" data-mlv="under">${xgSec}${seSec}${predSec}</div>`;
   const showView = () => { $$('#mdBody [data-mlv]').forEach(el => el.hidden = el.dataset.mlv !== ML.view); $$('#mlNav button').forEach(b => b.classList.toggle('on', b.dataset.v === ML.view)); const v = VIEWS.find(x => x[0] === ML.view); $('#mlDesc').textContent = v[2]; };
@@ -3640,7 +3640,7 @@ async function renderModel() {
       const rowsT = up.map(e => { const c = e.competitions[0], h = c.competitors.find(x => x.homeAway === 'home'), a = c.competitors.find(x => x.homeAway === 'away'); const pr = predictMatch(String(h.team.id), String(a.team.id)); if (!pr) return ''; const pick = pr.pH >= .5 ? h.team : a.team;
         let v2 = '<span class="muted">train in Model Lab</span>';
         if (GM.model) { const pg = probableGoalies(e), H = String(h.team.id), Aw = String(a.team.id); const o = c.odds && c.odds[0]; const ml = o && o.homeTeamOdds && o.awayTeamOdds && isFinite(o.homeTeamOdds.moneyLine) && isFinite(o.awayTeamOdds.moneyLine) ? { h: +o.homeTeamOdds.moneyLine, a: +o.awayTeamOdds.moneyLine } : null; const gp0 = gmEventPick(e, INJS[e.id], LFm), r = gp0 && gp0.r; if (r) { const p = r.p, t2 = p >= .5 ? h.team : a.team; v2 = `<b>${esc(t2.abbreviation)}</b> ${pct1(Math.max(p, 1 - p))}% <span class="muted">fair ${fairAmerican(Math.max(p, 1 - p))}</span>${r.parts[0] ? ` <span class="muted" style="font-size:12px">· ${esc(r.parts[0].l.toLowerCase())}</span>` : ''}`;
-          if (gp0.side) { const sides = { ...gp0.side, tm: gp0.side.s === 'h' ? h.team : a.team }; sides.price = `${fmtML(gp0.side.price)} ${BK[gp0.side.book] || ''}`; v2 += sides.edge >= .03 ? `<div style="font-size:12px"><b style="color:var(--good)">✓ Value: ${esc(sides.tm.abbreviation)} ${sides.price}</b> (+${(sides.edge * 100).toFixed(1)} pts)</div>` : sides.edge > 0 ? `<div style="font-size:12px;color:var(--good)">Lean ${esc(sides.tm.abbreviation)} ${sides.price} (+${(sides.edge * 100).toFixed(1)} pts)</div>` : '<div class="muted" style="font-size:12px">No value at posted prices</div>'; } } }
+          /* odds are off (Dec 11, 2026): no value / lean line here any more */ } }
         return `<tr class="click" data-game="${e.id}"><td class="l"><div class="tcell">${logoImg(String(a.team.id), 16)}${esc(a.team.abbreviation)} @ ${logoImg(String(h.team.id), 16)}${esc(h.team.abbreviation)}</div></td><td class="l"><b>${esc(pick.abbreviation)}</b> ${pct1(Math.max(pr.pH, 1 - pr.pH))}%</td><td class="l">${v2}</td><td>${f2(pr.la)} – ${f2(pr.lh)}</td><td>${esc((c.odds && c.odds[0] && c.odds[0].details) || '–')}</td></tr>`; }).filter(Boolean).join('');
       const el = $('#mdToday'); if (el && !rowsT) el.innerHTML = `<div class="card muted">No games left to play today. Tomorrow's picks show up here once the day's games are scheduled.</div>`; if (el && rowsT) el.innerHTML = `<div class="card"><div class="card-h"><h3>Tonight's picks</h3><p>Ratings-only pick and the game model v2 pick (with its biggest factor)</p></div><div class="twrap"><table><thead><tr><th class="l">Game</th><th class="l">Ratings pick</th><th class="l">Game model v2</th><th>Projected xG</th><th>Line</th></tr></thead><tbody>${rowsT}</tbody></table></div></div>`;
     } catch (e) { const el = $('#mdToday'); if (el) el.innerHTML = `<div class="card muted">Couldn't load tonight's games from ESPN. Try again in a moment.</div>`; }
@@ -5039,11 +5039,13 @@ function gmValueTable(pH, ml, aAbbr, hAbbr, label, fdml) {
   };
   const A_ = side(1 - pH, ml ? ml.a : null, fdml ? fdml.a : null, aAbbr, sx(fdml, 'a')), H_ = side(pH, ml ? ml.h : null, fdml ? fdml.h : null, hAbbr, sx(fdml, 'h'));
   A_.tip = bookTip(A_.dkP, A_.fdP, sx(fdml, 'a')); H_.tip = bookTip(H_.dkP, H_.fdP, sx(fdml, 'h'));
-  const best = [A_, H_].filter(x => x.verdict === 'bet' || x.verdict === 'lean').sort((a, b) => b.edge - a.edge)[0];
-  const vCell = x => x.verdict === 'bet' ? '<b style="color:var(--good)">✓ Value bet</b>' : x.verdict === 'lean' ? '<span style="color:var(--good)">Lean (small edge)</span>' : x.price != null ? '<span class="muted">Pass</span>' : '<span class="muted">No line yet</span>';
-  const row = x => `<tr><td class="l"><b>${esc(x.abbr)}</b></td><td>${pct1(x.p)}%</td><td><b>${x.fair}</b></td><td${x.tip ? ` data-tip="${esc(x.tip)}"` : ''}>${x.price != null ? `${fmtML(x.price)} <span class="muted" style="font-size:11px">${BK[x.book]}</span>${x.tip ? `<div class="muted" style="font-size:11px">best of ${(x.tip.match(/class='row'/g) || []).length} books</div>` : ''}` : '–'}</td><td>${fin(x.be) ? pct1(x.be) + '%' : '–'}</td><td style="color:${fin(x.edge) ? (x.edge > 0 ? 'var(--good)' : 'var(--neg)') : 'inherit'}">${fin(x.edge) ? `${x.edge > 0 ? '+' : ''}${(x.edge * 100).toFixed(1)} pts` : '–'}</td><td>${fin(x.ev) ? moneyCell(x.ev) : '–'}</td><td>${x.price != null ? unitsCell('ml', x.p, x.price) : '–'}</td><td class="l">${vCell(x)}</td></tr>`;
-  const summary = !ml && !fdml ? 'No betting line posted yet, so only the fair odds are shown.' : best ? `<b>${best.verdict === 'bet' ? 'Value' : 'Small lean'} on ${esc(best.abbr)}</b> at ${fmtML(best.price)} (${BOOKS[best.book]}): ${label} gives them ${pct1(best.p)}%, the price needs ${pct1(best.be)}% to break even (${best.edge > 0 ? '+' : ''}${(best.edge * 100).toFixed(1)} pts). Fair price is ${best.fair}, so anything better than that is a value bet by the model.` : `<b>No bet.</b> Neither price beats ${label}'s fair odds: the sportsbook's margin eats any difference.`;
-  return `<p style="margin:8px 0;font-size:13.5px">${summary}</p><div class="twrap"><table><thead><tr><th class="l">Team</th><th data-gloss="The model's chance this team wins (including overtime and shootout).">Win chance</th><th data-gloss="The American odds that exactly match the model's win chance, with no sportsbook margin. If you can get a better price than this, the model sees value.">Fair line</th><th data-gloss="The posted moneyline from ESPN's sportsbook.">Market</th><th data-gloss="The win chance this price needs just to break even, including the sportsbook margin.">Break-even</th><th data-gloss="Model win chance minus break-even chance. 3+ points = value bet; 0–3 = small lean; negative = pass.">Edge</th><th data-gloss="Expected profit per bet using your sizes ($100 on plus odds; bet to win $100 on minus odds), if the model's chance is right.">Exp. profit</th><th data-gloss="Recommended bet size: quarter Kelly once the game model has proven itself, eighth Kelly until then. 1 unit = 1% of a 100-unit bankroll.">Units</th><th class="l">Verdict</th></tr></thead><tbody>${row(A_)}${row(H_)}</tbody></table></div>`;
+  // odds are off (Dec 11, 2026): no value verdicts, edges or bet sizes, just the model next to the market's no-margin chance
+  const nvH = A_.price != null && H_.price != null ? amImplied(H_.price) / (amImplied(H_.price) + amImplied(A_.price)) : NaN;
+  A_.mkt = fin(nvH) ? 1 - nvH : NaN; H_.mkt = nvH;
+  const row = x => `<tr><td class="l"><b>${esc(x.abbr)}</b></td><td>${pct1(x.p)}%</td><td><b>${x.fair}</b></td><td>${x.price != null ? `${fmtML(x.price)} <span class="muted" style="font-size:11px">${BK[x.book]}</span>` : '–'}</td><td>${fin(x.mkt) ? pct1(x.mkt) + '%' : '–'}</td><td>${fin(x.mkt) ? `${x.p - x.mkt >= 0 ? '+' : '−'}${Math.abs((x.p - x.mkt) * 100).toFixed(1)} pts` : '–'}</td></tr>`;
+  const fav = H_.p >= .5 ? H_ : A_;
+  const summary = !fin(nvH) ? `${label} gives <b>${esc(fav.abbr)}</b> ${pct1(fav.p)}%. No betting line posted yet.` : `${label} gives <b>${esc(fav.abbr)}</b> ${pct1(fav.p)}%; the market (margin removed) says ${pct1(fav.mkt)}%.`;
+  return `<p style="margin:8px 0;font-size:13.5px">${summary}</p><div class="twrap"><table><thead><tr><th class="l">Team</th><th data-gloss="The model's chance this team wins (including overtime and shootout).">Win chance</th><th data-gloss="The American odds that exactly match the model's win chance, with no sportsbook margin.">Fair line</th><th data-gloss="The posted moneyline from ESPN's sportsbook.">Market</th><th data-gloss="The market's win chance with the sportsbook margin taken out.">Market chance</th><th data-gloss="Model win chance minus the market's. Not a bet signal: the model hasn't beaten the market this season.">Model vs. market</th></tr></thead><tbody>${row(A_)}${row(H_)}</tbody></table></div>`;
 }
 
 // hover for one "Why" reason: what goes into it (each team's numbers), the factor's value, what one unit is worth, and the adjustment
@@ -5111,7 +5113,7 @@ async function renderGameModelPreview(s, g) {
   box().innerHTML = `<div class="card"><div class="card-h"><h3>🧠 Game model v2</h3><p>Weighs every factor by how much it has actually mattered</p></div>
     <div style="display:flex;justify-content:space-between;font-weight:700"><span>${esc(g.away.abbr)}</span><span>${esc(g.home.abbr)}</span></div>
     ${meter('Game model v2', r.p)}${fin(r.pb) ? meter('v2 + market', r.pb) : ''}${fin(r.mk) ? meter(r.mkSrc === 'Pinnacle' ? 'Pinnacle (sharp)' : 'Betting market', r.mk) : ''}${r.mkSrc === 'Pinnacle' && fin(r.mkDk) ? meter('DraftKings', r.mkDk) : ''}
-    <h4 class="cmp-sec" style="margin-top:12px">Fair line & value</h4>${gmValueTable(r.p, ml, g.away.abbr, g.home.abbr, 'Game model v2', fdmlG)}
+    <h4 class="cmp-sec" style="margin-top:12px">Model vs. market</h4>${gmValueTable(r.p, ml, g.away.abbr, g.home.abbr, 'Game model v2', fdmlG)}
     ${fin(r.pb) ? `<p class="muted" style="font-size:12px;margin:6px 0 0">More cautious view: the v2 + market blend says ${esc(g.home.abbr)} ${pct1(r.pb)}% (fair ${fairAmerican(r.pb)}) and ${esc(g.away.abbr)} ${pct1(1 - r.pb)}% (fair ${fairAmerican(1 - r.pb)}). When both point the same way, the edge is more trustworthy.</p>` : ''}
     <div class="grid g2" style="margin-top:10px"><div><h4 class="cmp-sec" style="margin-top:0">Why</h4>${parts || '<p class="muted" style="margin:0">Mostly team strength and home ice.</p>'}</div>
     <div><h4 class="cmp-sec" style="margin-top:0">Goalies used</h4><p style="margin:0 0 4px;font-size:13px">${esc(g.away.abbr)}: ${gName(gA, g.away.id)}</p><p style="margin:0;font-size:13px">${esc(g.home.abbr)}: ${gName(gH, g.home.id)}</p>
@@ -7021,13 +7023,58 @@ function accuracyCard(PK, which = 'both') {
     <p class="muted" style="margin:-4px 0 6px;font-size:12px">Two ways to watch the models improve: the <b>test score</b> the job records every time it retrains (graded on recent games it didn't train on), and <b>live results</b> from the predictions it saved before each game. Expect bumpy weeks; the trend over a month or more is what matters.</p>
     ${out}</div>`;
 }
+/* ---- projection accuracy (Dec 11, 2026): odds are off, so the models are graded on how close their projections come,
+   not on profit. The GitHub job saves every player's expected shots and chance to score (picks.json → proj) plus the game
+   model's win chance before each game, then fills in what actually happened. The baseline is each player's own season
+   average (padded with 5 games at his position's typical rate), so "better than baseline" means the model adds something. ---- */
+function projCard(PK) {
+  const P = ((PK && PK.proj) || []).filter(p => p.s != null && !p.v);
+  const cut = new Date(Date.now() - 7 * 864e5).toLocaleDateString('en-CA', { timeZone: 'America/New_York' }).replace(/-/g, '');
+  const head = `<div class="card-h"><h3>🎯 Projection accuracy</h3><p>How close the models' pre-game projections come to what happens</p></div>`;
+  const games = ((PK && PK.games) || []).filter(g => g.hw != null && g.date >= '20261129' && fin(g.p) && fin(g.mlH) && fin(g.mlA));
+  const per = (L, f) => L.length ? L.reduce((s, x) => s + f(x), 0) / L.length : NaN;
+  const better = (m, b, low = true) => !fin(m) || !fin(b) ? '–' : Math.abs(m - b) <= .005 * Math.abs(b) ? '<span class="muted">About even</span>' : (low ? m < b : m > b) ? '<b style="color:var(--good)">Model</b>' : '<b style="color:var(--neg)">Baseline</b>';
+  // shots
+  const shotRow = (lab, L) => { if (!L.length) return `<tr><td class="l">${lab}</td><td colspan="5" class="muted">none graded yet</td></tr>`;
+    const mae = per(L, p => Math.abs(p.mu - p.s)), bae = per(L.filter(p => fin(p.bs)), p => Math.abs(p.bs - p.s)), bias = per(L, p => p.mu - p.s);
+    return `<tr><td class="l">${lab}</td><td>${L.length.toLocaleString()}</td><td><b>${mae.toFixed(2)}</b></td><td>${fin(bae) ? bae.toFixed(2) : '–'}</td><td>${bias >= 0 ? '+' : '−'}${Math.abs(bias).toFixed(2)}</td><td class="l">${better(mae, bae)}</td></tr>`; };
+  const S = P.filter(p => fin(p.mu)), S7 = S.filter(p => p.d >= cut);
+  // how often "2+ shots" and "3+ shots" happened, by the chance the model gave
+  const calib = (L, line) => { const B = [[0, .25], [.25, .5], [.5, .75], [.75, 1.01]]; return B.map(([lo, hi]) => { const R = L.filter(p => { const q = nbOver(p.mu, p.kk || 8, line); return q >= lo && q < hi; }); return R.length ? `<tr><td class="l">${Math.round(lo * 100)}–${Math.min(100, Math.round(hi * 100))}%</td><td>${R.length.toLocaleString()}</td><td>${pct1(per(R, p => nbOver(p.mu, p.kk || 8, line)))}%</td><td><b>${pct1(per(R, p => p.s > line ? 1 : 0))}%</b></td></tr>` : ''; }).join(''); };
+  // goals
+  const G = P.filter(p => fin(p.pg)), G7 = G.filter(p => p.d >= cut);
+  const goalRow = (lab, L) => { if (!L.length) return `<tr><td class="l">${lab}</td><td colspan="5" class="muted">none graded yet</td></tr>`;
+    const y = p => p.g > 0 ? 1 : 0, bm = per(L, p => (p.pg - y(p)) ** 2), bb = per(L.filter(p => fin(p.bg)), p => (p.bg - y(p)) ** 2);
+    return `<tr><td class="l">${lab}</td><td>${L.length.toLocaleString()}</td><td>${pct1(per(L, p => p.pg))}%</td><td>${pct1(per(L, y))}%</td><td><b>${(bm * 1000).toFixed(1)}</b> vs ${fin(bb) ? (bb * 1000).toFixed(1) : '–'}</td><td class="l">${better(bm, bb)}</td></tr>`; };
+  const gcal = L => [[0, .1], [.1, .2], [.2, .3], [.3, 1.01]].map(([lo, hi]) => { const R = L.filter(p => p.pg >= lo && p.pg < hi); return R.length ? `<tr><td class="l">${Math.round(lo * 100)}–${Math.min(100, Math.round(hi * 100))}%</td><td>${R.length.toLocaleString()}</td><td>${pct1(per(R, p => p.pg))}%</td><td><b>${pct1(per(R, p => p.g > 0 ? 1 : 0))}%</b></td></tr>` : ''; }).join('');
+  // game model vs. DraftKings since odds were turned off
+  const gRow = (lab, L) => { if (!L.length) return `<tr><td class="l">${lab}</td><td colspan="4" class="muted">none graded yet</td></tr>`;
+    const nv = g => { const h = amImplied(g.mlH), a = amImplied(g.mlA); return h / (h + a); }, y = g => g.hw ? 1 : 0, ll = (q, v) => -(v * Math.log(q) + (1 - v) * Math.log(1 - q));
+    const accM = per(L, g => (g.p >= .5) === !!g.hw ? 1 : 0), accK = per(L, g => (nv(g) >= .5) === !!g.hw ? 1 : 0), lm = per(L, g => ll(g.p, y(g))), lk = per(L, g => ll(nv(g), y(g)));
+    return `<tr><td class="l">${lab}</td><td>${L.length}</td><td>${pct1(accM)}% vs ${pct1(accK)}%</td><td><b>${(lm * 1000).toFixed(0)}</b> vs ${(lk * 1000).toFixed(0)}</td><td class="l">${better(lm, lk)}</td></tr>`; };
+  if (!P.length && !games.length) return `<div class="card">${head}<p class="muted" style="margin:0">Starts with the next GitHub job run: it saves every player's projection before the games, and this fills in after they finish.</p></div>`;
+  const th = (a) => `<thead><tr>${a.map((x, i) => `<th${i === 0 || i === a.length - 1 ? ' class="l"' : ''}>${x}</th>`).join('')}</tr></thead>`;
+  return `<div class="card">${head}
+    <p class="muted" style="margin:-4px 0 10px;font-size:12.5px">Each model is compared with a simple baseline. For players, that's their own season average so far; for games, it's DraftKings' line (margin removed). If the model can't beat the baseline, it isn't adding anything yet.</p>
+    <h4 class="cmp-sec" style="margin-top:0">Shots on goal: expected shots vs. actual</h4>
+    <div class="twrap"><table>${th(['', 'Player-games', 'Model miss', 'Baseline miss', 'Model bias', 'Closer'])}<tbody>${shotRow('Last 7 days', S7)}${shotRow('Since Dec 11', S)}</tbody></table></div>
+    <p class="muted" style="margin:4px 0 8px;font-size:11.5px">Miss = average shots off per player (lower is better). Bias = projected minus actual on average (+ means it projects too many).</p>
+    ${S.length ? `<div class="grid g2"><div><b style="font-size:12.5px">2+ shots</b><div class="twrap"><table>${th(['Model said', 'Players', 'Avg chance', 'Happened'])}<tbody>${calib(S, 1.5)}</tbody></table></div></div><div><b style="font-size:12.5px">3+ shots</b><div class="twrap"><table>${th(['Model said', 'Players', 'Avg chance', 'Happened'])}<tbody>${calib(S, 2.5)}</tbody></table></div></div></div>` : ''}
+    <h4 class="cmp-sec">Goal scorer: chance to score vs. who scored</h4>
+    <div class="twrap"><table>${th(['', 'Player-games', 'Avg chance', 'Scored', 'Score ×1,000 (model vs. baseline)', 'Closer'])}<tbody>${goalRow('Last 7 days', G7)}${goalRow('Since Dec 11', G)}</tbody></table></div>
+    <p class="muted" style="margin:4px 0 8px;font-size:11.5px">Score = Brier score, the average squared miss on each chance (lower is better).</p>
+    ${G.length ? `<div class="twrap"><table>${th(['Model said', 'Players', 'Avg chance', 'Scored'])}<tbody>${gcal(G)}</tbody></table></div>` : ''}
+    <h4 class="cmp-sec">Game model: win chance vs. DraftKings</h4>
+    <div class="twrap"><table>${th(['', 'Games', 'Picked the winner (model vs. DK)', 'Log loss ×1,000 (model vs. DK)', 'Closer'])}<tbody>${gRow('Last 7 days', games.filter(g => g.date >= cut))}${gRow('Since Nov 29', games)}</tbody></table></div>
+    <p class="muted" style="margin:6px 0 0;font-size:11.5px">A few hundred player-games or games still carry a lot of luck, so give it a few weeks before reading much into small differences.</p></div>`;
+}
 // Model Lab: tracker + accuracy, from picks.json
 async function renderModelExtras() {
   const a = $('#gmPickSec'), b = $('#accSec'), t = $('#trustSec'), o = $('#ofSec'); if (!a && !b && !t && !o) return;
   const PK = await getPicksFile();
   if (t) t.innerHTML = trustCard(PK, 'both');
   if (o) o.innerHTML = overfitCard(PK, 'both');
-  if (a) a.innerHTML = gamePickCard(PK);
+  if (a) a.innerHTML = projCard(PK); // was the game model profit tracker (odds are off)
   if (b) b.innerHTML = accuracyCard(PK, 'both');
 }
 
@@ -8500,16 +8547,12 @@ async function loadHealth(evs) {
   // 4) picks saved before games
   if (!PK) add('picks', 'Saved picks', 'bad', 'picks.json not found', 'Check the "props" job in GitHub Actions.');
   else {
-    const gT = (PK.games || []).filter(g => g.date === today).length, sT = (PK.picks || []).filter(p => p.date === today).length, fT = (PK.first || []).filter(p => p.date === today).length;
+    const gT = (PK.games || []).filter(g => g.date === today).length, sT = (PK.proj || []).filter(p => p.d === today).length;
     const due = games && etMin > 11 * 60 + 30 && lastRunAgo < 24 * 60, priced = evs.filter(e => gmEventML(e) || e.competitions[0].status.type.state !== 'pre').length;
-    add('picks', 'Picks saved today', !due ? 'ok' : !gT && priced ? 'bad' : !sT ? 'warn' : 'ok', `${gT} game model · ${sT} goal scorer · ${fT} first goal · saved ${ago(PK.updated)}`, due && !gT && priced ? 'No game model picks were saved even though games have lines. This is what broke the closing-line checks before; ask Claude to check the job log.' : due && !sT ? 'No goal scorer picks yet: usually DraftKings props aren\'t posted. The 5 PM run should add them.' : '');
-    // 5) closing prices on games that already started (last 36 hours)
-    const recent = (PK.games || []).filter(g => { const t = new Date(g.start).getTime(); return t < now && t > now - 36 * 3600e3; });
-    if (recent.length) { const c = recent.filter(g => g.mlCloseH != null).length;
-      add('close', 'Closing prices', c === 0 && recent.length >= 2 ? 'bad' : c < recent.length * .5 ? 'warn' : 'ok', `${c} of ${recent.length} recent game picks have a closing line`, c < recent.length * .5 ? 'The "close" job runs every 30 minutes in the evening and needs a run within 90 minutes before each puck drop. GitHub delays can miss some; missing all of them means the job is failing.' : ''); }
+    add('picks', 'Projections saved today', !due ? 'ok' : !gT && priced ? 'bad' : !sT ? 'warn' : 'ok', `${gT} game${gT === 1 ? '' : 's'} · ${sT} player projections · saved ${ago(PK.updated)}`, due && !gT && priced ? 'No game model win chances were saved even though games have lines. Ask Claude to check the job log.' : due && !sT ? 'No player projections yet. The next props run should add them; if not, ask Claude to check the job log.' : '');
     // 6) grading
-    const ungraded = (PK.games || []).filter(g => g.hw == null && new Date(g.start).getTime() < now - 8 * 3600e3), old = ungraded.filter(g => new Date(g.start).getTime() < now - 36 * 3600e3);
-    add('grade', 'Grading', old.length ? 'bad' : ungraded.length ? 'warn' : 'ok', ungraded.length ? `${ungraded.length} finished game pick${ungraded.length === 1 ? '' : 's'} not graded yet` : 'all finished picks graded', old.length ? 'Games from more than a day ago are still ungraded. Check the "props" job log.' : ungraded.length ? 'Grading happens on the next 11 AM run.' : '');
+    const ungraded = [...(PK.games || []).filter(g => g.hw == null), ...(PK.proj || []).filter(p => p.s == null && !p.v)].filter(g => new Date(g.start).getTime() < now - 8 * 3600e3), old = ungraded.filter(g => new Date(g.start).getTime() < now - 36 * 3600e3);
+    add('grade', 'Grading', old.length ? 'bad' : ungraded.length ? 'warn' : 'ok', ungraded.length ? `${ungraded.length} finished projection${ungraded.length === 1 ? '' : 's'} not graded yet` : 'all finished projections graded', old.length ? 'Games from more than a day ago are still ungraded. Check the "props" job log.' : ungraded.length ? 'Grading happens on the next 11 AM run.' : '');
     // 7) daily model snapshot
     const h = (PK.hist || []).slice().sort((a, b) => a.date < b.date ? -1 : 1).pop();
     add('train', 'Daily model retrain', h && h.date === today ? 'ok' : h && etMin < 11 * 60 + 30 ? 'ok' : 'warn', h ? `last snapshot ${parseYmd(h.date).toLocaleDateString([], { month: 'short', day: 'numeric' })}${h.gm ? ` · game model test ${pct1(h.gm.acc)}%` : ' · no game model'}` : 'none yet', h && h.date !== today && etMin >= 11 * 60 + 30 ? 'Today\'s retrain hasn\'t run yet (11 AM job).' : '');
