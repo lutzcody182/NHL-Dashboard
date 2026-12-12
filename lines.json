@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-12",
- "updated": "2026-12-12T13:00:21.541Z",
+ "updated": "2026-12-12T15:30:17.605Z",
  "games": [
   {
    "time": "1:00 PM ET",
@@ -477,19 +477,19 @@
          "pp": "PP1"
         },
         {
-         "n": "Connor Clifton",
-         "pos": "D",
-         "pp": ""
-        },
-        {
-         "n": "Nikita Zadorov",
-         "pos": "D",
-         "pp": ""
-        },
-        {
          "n": "Hampus Lindholm",
          "pos": "D",
          "pp": "PP2"
+        },
+        {
+         "n": "Will Borgen",
+         "pos": "D",
+         "pp": ""
+        },
+        {
+         "n": "Connor Clifton",
+         "pos": "D",
+         "pp": ""
         },
         {
          "n": "Mason Lohrei",
