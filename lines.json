@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-12",
- "updated": "2026-12-12T16:00:19.908Z",
+ "updated": "2026-12-12T16:30:19.257Z",
  "games": [
   {
    "time": "1:00 PM ET",
@@ -1144,7 +1144,7 @@
          "pp": "PP2"
         },
         {
-         "n": "Teuvo Teravainen",
+         "n": "Oliver Moore",
          "pos": "W",
          "pp": "PP2"
         },
@@ -1159,14 +1159,14 @@
        "label": "Line 3",
        "players": [
         {
-         "n": "Dillon Boucher",
+         "n": "Jordan Greenway",
          "pos": "W",
          "pp": ""
         },
         {
-         "n": "Jordan Greenway",
+         "n": "Teuvo Teravainen",
          "pos": "W",
-         "pp": ""
+         "pp": "PP2"
         },
         {
          "n": "Ryan Greene",
@@ -1191,7 +1191,7 @@
         {
          "n": "Andrew Mangiapane",
          "pos": "W",
-         "pp": "PP2"
+         "pp": ""
         }
        ]
       },
@@ -2105,12 +2105,12 @@
        "label": "Line 1",
        "players": [
         {
-         "n": "Jiri Kulich",
-         "pos": "C",
-         "pp": "PP2"
+         "n": "Zach Benson",
+         "pos": "W",
+         "pp": "PP1"
         },
         {
-         "n": "Zach Benson",
+         "n": "Josh Doan",
          "pos": "W",
          "pp": "PP1"
         },
@@ -2125,26 +2125,6 @@
        "label": "Line 2",
        "players": [
         {
-         "n": "Konsta Helenius",
-         "pos": "C",
-         "pp": "PP2"
-        },
-        {
-         "n": "Josh Doan",
-         "pos": "W",
-         "pp": "PP1"
-        },
-        {
-         "n": "Peyton Krebs",
-         "pos": "W",
-         "pp": ""
-        }
-       ]
-      },
-      {
-       "label": "Line 3",
-       "players": [
-        {
          "n": "Jason Zucker",
          "pos": "W",
          "pp": "PP2"
@@ -2153,6 +2133,26 @@
          "n": "Jack Quinn",
          "pos": "W",
          "pp": "PP1"
+        },
+        {
+         "n": "Jiri Kulich",
+         "pos": "C",
+         "pp": "PP2"
+        }
+       ]
+      },
+      {
+       "label": "Line 3",
+       "players": [
+        {
+         "n": "Konsta Helenius",
+         "pos": "C",
+         "pp": "PP2"
+        },
+        {
+         "n": "Peyton Krebs",
+         "pos": "W",
+         "pp": ""
         },
         {
          "n": "Josh Norris",
@@ -2195,14 +2195,14 @@
          "pp": "PP1"
         },
         {
-         "n": "Conor Timmins",
-         "pos": "D",
-         "pp": ""
-        },
-        {
          "n": "Owen Power",
          "pos": "D",
          "pp": "PP2"
+        },
+        {
+         "n": "Conor Timmins",
+         "pos": "D",
+         "pp": ""
         },
         {
          "n": "Louis Crevier",
