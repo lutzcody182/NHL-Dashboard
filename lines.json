@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-11",
- "updated": "2026-12-12T00:04:42.433Z",
+ "updated": "2026-12-12T02:04:52.388Z",
  "games": [
   {
    "time": "7:00 PM ET",
@@ -293,7 +293,7 @@
         {
          "n": "Rory Kerins",
          "pos": "W",
-         "pp": "PP2"
+         "pp": ""
         },
         {
          "n": "Yegor Sharangovich",
@@ -796,7 +796,7 @@
         {
          "n": "Joel Armia",
          "pos": "W",
-         "pp": "PP2"
+         "pp": ""
         },
         {
          "n": "Erik Haula",
@@ -834,9 +834,19 @@
          "pp": "PP2"
         },
         {
-         "n": "Mikey Anderson",
+         "n": "Joel Edmundson",
          "pos": "D",
          "pp": ""
+        },
+        {
+         "n": "Erik Gustafsson",
+         "pos": "D",
+         "pp": "PP1"
+        },
+        {
+         "n": "Brandt Clarke",
+         "pos": "D",
+         "pp": "PP2"
         },
         {
          "n": "Brian Dumoulin",
@@ -844,17 +854,7 @@
          "pp": ""
         },
         {
-         "n": "Brandt Clarke",
-         "pos": "D",
-         "pp": "PP1"
-        },
-        {
-         "n": "Cody Ceci",
-         "pos": "D",
-         "pp": ""
-        },
-        {
-         "n": "Joel Edmundson",
+         "n": "Mikey Anderson",
          "pos": "D",
          "pp": ""
         }
