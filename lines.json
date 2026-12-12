@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-12",
- "updated": "2026-12-12T19:00:27.826Z",
+ "updated": "2026-12-12T19:34:44.113Z",
  "games": [
   {
    "time": "1:00 PM ET",
@@ -753,7 +753,7 @@
    "teams": [
     {
      "team": "Pittsburgh Penguins",
-     "goalie": "Arturs Silovs",
+     "goalie": "Sergei Murashov",
      "groups": [
       {
        "label": "Line 1",
@@ -2238,7 +2238,7 @@
          "pp": "PP1"
         },
         {
-         "n": "Robert Thomas",
+         "n": "Mason McTavish",
          "pos": "C",
          "pp": "PP1"
         },
@@ -2258,14 +2258,14 @@
          "pp": "PP2"
         },
         {
-         "n": "Mason McTavish",
-         "pos": "C",
-         "pp": "PP1"
-        },
-        {
          "n": "Otto Stenberg",
          "pos": "W",
          "pp": ""
+        },
+        {
+         "n": "Connor McMichael",
+         "pos": "C",
+         "pp": "PP2"
         }
        ]
       },
@@ -2285,7 +2285,7 @@
         {
          "n": "Pavel Buchnevich",
          "pos": "C",
-         "pp": "PP2"
+         "pp": "PP1"
         }
        ]
       },
@@ -2964,7 +2964,7 @@
    "teams": [
     {
      "team": "Vancouver Canucks",
-     "goalie": "Leevi Merilainen",
+     "goalie": "Kevin Lankinen",
      "groups": [
       {
        "label": "Line 1",
@@ -2972,17 +2972,17 @@
         {
          "n": "Marco Rossi",
          "pos": "C",
+         "pp": "PP2"
+        },
+        {
+         "n": "Elias Pettersson",
+         "pos": "C",
          "pp": "PP1"
         },
         {
          "n": "Brock Boeser",
          "pos": "W",
          "pp": "PP1"
-        },
-        {
-         "n": "Arshdeep Bains",
-         "pos": "W",
-         "pp": ""
         }
        ]
       },
@@ -3042,7 +3042,7 @@
         {
          "n": "Paul Cotter",
          "pos": "W",
-         "pp": "PP2"
+         "pp": ""
         }
        ]
       },
