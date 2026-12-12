@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-12",
- "updated": "2026-12-12T17:00:23.337Z",
+ "updated": "2026-12-12T17:34:51.704Z",
  "games": [
   {
    "time": "1:00 PM ET",
@@ -228,7 +228,7 @@
          "pp": "PP1"
         },
         {
-         "n": "Jake Christiansen",
+         "n": "Denton Mateychuk",
          "pos": "D",
          "pp": ""
         },
@@ -243,7 +243,7 @@
          "pp": ""
         },
         {
-         "n": "Denton Mateychuk",
+         "n": "Jake Christiansen",
          "pos": "D",
          "pp": ""
         }
@@ -452,7 +452,7 @@
          "pp": ""
         },
         {
-         "n": "Alex Steeves",
+         "n": "Tanner Jeannot",
          "pos": "W",
          "pp": ""
         },
@@ -509,7 +509,7 @@
    "teams": [
     {
      "team": "Winnipeg Jets",
-     "goalie": "Stuart Skinner",
+     "goalie": "Nico Daws",
      "groups": [
       {
        "label": "Line 1",
@@ -1556,12 +1556,17 @@
        "label": "Line 4",
        "players": [
         {
+         "n": "Lars Eller",
+         "pos": "C",
+         "pp": ""
+        },
+        {
          "n": "Sandis Vilmanis",
          "pos": "C",
          "pp": ""
         },
         {
-         "n": "Bokondji Imama",
+         "n": "Garnet Hathaway",
          "pos": "W",
          "pp": ""
         }
