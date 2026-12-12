@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-12",
- "updated": "2026-12-12T17:34:51.704Z",
+ "updated": "2026-12-12T18:04:41.466Z",
  "games": [
   {
    "time": "1:00 PM ET",
@@ -37,8 +37,8 @@
        "label": "Line 2",
        "players": [
         {
-         "n": "Alexandre Texier",
-         "pos": "W",
+         "n": "Oliver Kapanen",
+         "pos": "C",
          "pp": "PP2"
         },
         {
@@ -57,12 +57,12 @@
        "label": "Line 3",
        "players": [
         {
-         "n": "Phillip Danault",
-         "pos": "C",
+         "n": "Josh Anderson",
+         "pos": "W",
          "pp": ""
         },
         {
-         "n": "Josh Anderson",
+         "n": "Owen Beck",
          "pos": "W",
          "pp": ""
         },
@@ -77,19 +77,19 @@
        "label": "Line 4",
        "players": [
         {
-         "n": "Oliver Kapanen",
+         "n": "Phillip Danault",
          "pos": "C",
+         "pp": ""
+        },
+        {
+         "n": "Zack Bolduc",
+         "pos": "W",
          "pp": "PP2"
         },
         {
-         "n": "Florian Xhekaj",
+         "n": "Alexandre Texier",
          "pos": "W",
-         "pp": ""
-        },
-        {
-         "n": "Owen Beck",
-         "pos": "W",
-         "pp": ""
+         "pp": "PP2"
         }
        ]
       },
@@ -97,24 +97,24 @@
        "label": "Defensive Pairs",
        "players": [
         {
-         "n": "Noah Dobson",
-         "pos": "D",
-         "pp": "PP2"
-        },
-        {
-         "n": "Lane Hutson",
-         "pos": "D",
-         "pp": "PP1"
-        },
-        {
          "n": "Mike Matheson",
          "pos": "D",
          "pp": ""
         },
         {
+         "n": "Noah Dobson",
+         "pos": "D",
+         "pp": "PP2"
+        },
+        {
          "n": "David Reinbacher",
          "pos": "D",
          "pp": ""
+        },
+        {
+         "n": "Lane Hutson",
+         "pos": "D",
+         "pp": "PP1"
         },
         {
          "n": "Arber Xhekaj",
