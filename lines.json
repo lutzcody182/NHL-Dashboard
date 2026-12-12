@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-12",
- "updated": "2026-12-12T19:34:44.113Z",
+ "updated": "2026-12-12T20:30:16.560Z",
  "games": [
   {
    "time": "1:00 PM ET",
@@ -676,9 +676,9 @@
          "pp": ""
         },
         {
-         "n": "Nico Sturm",
-         "pos": "W",
-         "pp": ""
+         "n": "Danila Yurov",
+         "pos": "C",
+         "pp": "PP2"
         },
         {
          "n": "Michael McCarron",
@@ -691,9 +691,9 @@
        "label": "Line 4",
        "players": [
         {
-         "n": "Danila Yurov",
-         "pos": "C",
-         "pp": "PP2"
+         "n": "Nico Sturm",
+         "pos": "W",
+         "pp": ""
         },
         {
          "n": "Dylan Gambrell",
@@ -721,7 +721,7 @@
          "pp": "PP1"
         },
         {
-         "n": "Olli Maatta",
+         "n": "Matt Kiersted",
          "pos": "D",
          "pp": ""
         },
@@ -731,12 +731,12 @@
          "pp": "PP2"
         },
         {
-         "n": "Zach Bogosian",
+         "n": "Olli Maatta",
          "pos": "D",
          "pp": ""
         },
         {
-         "n": "Matt Kiersted",
+         "n": "Zach Bogosian",
          "pos": "D",
          "pp": ""
         }
@@ -883,6 +883,11 @@
          "n": "Brayden Point",
          "pos": "C",
          "pp": "PP1"
+        },
+        {
+         "n": "Jake Guentzel",
+         "pos": "W",
+         "pp": "PP1"
         }
        ]
       },
@@ -893,11 +898,6 @@
          "n": "Zemgus Girgensons",
          "pos": "C",
          "pp": ""
-        },
-        {
-         "n": "Jake Guentzel",
-         "pos": "W",
-         "pp": "PP1"
         },
         {
          "n": "Ilya Mikheyev",
