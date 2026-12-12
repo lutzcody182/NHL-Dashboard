@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-12",
- "updated": "2026-12-12T18:04:41.466Z",
+ "updated": "2026-12-12T19:00:27.826Z",
  "games": [
   {
    "time": "1:00 PM ET",
@@ -636,14 +636,14 @@
          "pp": "PP1"
         },
         {
-         "n": "Kirill Kaprizov",
-         "pos": "W",
-         "pp": "PP1"
-        },
-        {
          "n": "Joel Eriksson Ek",
          "pos": "C",
          "pp": "PP1"
+        },
+        {
+         "n": "Blake Coleman",
+         "pos": "W",
+         "pp": "PP2"
         }
        ]
       },
@@ -661,9 +661,9 @@
          "pp": "PP2"
         },
         {
-         "n": "Blake Coleman",
+         "n": "Bobby Brink",
          "pos": "W",
-         "pp": "PP2"
+         "pp": "PP1"
         }
        ]
       },
@@ -676,9 +676,9 @@
          "pp": ""
         },
         {
-         "n": "Bobby Brink",
+         "n": "Nico Sturm",
          "pos": "W",
-         "pp": "PP2"
+         "pp": ""
         },
         {
          "n": "Michael McCarron",
@@ -691,17 +691,17 @@
        "label": "Line 4",
        "players": [
         {
-         "n": "Nico Sturm",
-         "pos": "W",
-         "pp": ""
-        },
-        {
          "n": "Danila Yurov",
          "pos": "C",
          "pp": "PP2"
         },
         {
          "n": "Dylan Gambrell",
+         "pos": "C",
+         "pp": ""
+        },
+        {
+         "n": "Tyler Pitlick",
          "pos": "C",
          "pp": ""
         }
@@ -728,7 +728,7 @@
         {
          "n": "Jared Spurgeon",
          "pos": "D",
-         "pp": ""
+         "pp": "PP2"
         },
         {
          "n": "Zach Bogosian",
