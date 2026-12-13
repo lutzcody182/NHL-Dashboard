@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-12",
- "updated": "2026-12-13T01:34:36.012Z",
+ "updated": "2026-12-13T02:04:59.733Z",
  "games": [
   {
    "time": "1:00 PM ET",
@@ -2678,24 +2678,24 @@
        "label": "Defensive Pairs",
        "players": [
         {
-         "n": "Brett Kulak",
-         "pos": "D",
-         "pp": ""
-        },
-        {
          "n": "Cale Makar",
          "pos": "D",
          "pp": "PP1"
         },
         {
-         "n": "Sam Malinski",
+         "n": "Devon Toews",
+         "pos": "D",
+         "pp": "PP2"
+        },
+        {
+         "n": "Brett Kulak",
          "pos": "D",
          "pp": ""
         },
         {
-         "n": "Devon Toews",
+         "n": "Sam Malinski",
          "pos": "D",
-         "pp": "PP2"
+         "pp": ""
         },
         {
          "n": "Brent Burns",
