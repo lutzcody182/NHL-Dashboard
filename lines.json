@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-13",
- "updated": "2026-12-13T16:00:22.783Z",
+ "updated": "2026-12-13T17:34:44.143Z",
  "games": [
   {
    "time": "1:00 PM ET",
@@ -22,9 +22,9 @@
          "pp": "PP1"
         },
         {
-         "n": "Casey Mittelstadt",
+         "n": "James Hagens",
          "pos": "W",
-         "pp": "PP1"
+         "pp": "PP2"
         },
         {
          "n": "Pavel Zacha",
@@ -67,9 +67,9 @@
          "pp": ""
         },
         {
-         "n": "James Hagens",
+         "n": "Casey Mittelstadt",
          "pos": "W",
-         "pp": "PP2"
+         "pp": "PP1"
         }
        ]
       },
@@ -97,7 +97,7 @@
        "label": "Defensive Pairs",
        "players": [
         {
-         "n": "Frederic Brunet",
+         "n": "Jonathan Aspirot",
          "pos": "D",
          "pp": ""
         },
@@ -107,7 +107,12 @@
          "pp": "PP1"
         },
         {
-         "n": "Hampus Lindholm",
+         "n": "Connor Clifton",
+         "pos": "D",
+         "pp": ""
+        },
+        {
+         "n": "Mason Lohrei",
          "pos": "D",
          "pp": "PP2"
         },
@@ -117,12 +122,7 @@
          "pp": ""
         },
         {
-         "n": "Connor Clifton",
-         "pos": "D",
-         "pp": ""
-        },
-        {
-         "n": "Mason Lohrei",
+         "n": "Frederic Brunet",
          "pos": "D",
          "pp": "PP2"
         }
