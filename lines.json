@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-12",
- "updated": "2026-12-12T23:04:53.998Z",
+ "updated": "2026-12-13T00:05:01.000Z",
  "games": [
   {
    "time": "1:00 PM ET",
@@ -1501,9 +1501,9 @@
          "pp": "PP1"
         },
         {
-         "n": "Carter Verhaeghe",
+         "n": "Brady Tkachuk",
          "pos": "W",
-         "pp": "PP2"
+         "pp": "PP1"
         },
         {
          "n": "Sam Reinhart",
@@ -1516,9 +1516,9 @@
        "label": "Line 2",
        "players": [
         {
-         "n": "Brady Tkachuk",
+         "n": "Carter Verhaeghe",
          "pos": "W",
-         "pp": "PP1"
+         "pp": "PP2"
         },
         {
          "n": "Sam Bennett",
@@ -1667,9 +1667,9 @@
          "pp": "PP2"
         },
         {
-         "n": "J.T. Compher",
-         "pos": "C",
-         "pp": "PP2"
+         "n": "Carter Mazur",
+         "pos": "W",
+         "pp": ""
         }
        ]
       },
@@ -1685,6 +1685,11 @@
          "n": "Kirby Dach",
          "pos": "C",
          "pp": ""
+        },
+        {
+         "n": "J.T. Compher",
+         "pos": "C",
+         "pp": "PP2"
         }
        ]
       },
@@ -1702,7 +1707,7 @@
          "pp": ""
         },
         {
-         "n": "Simon Edvinsson",
+         "n": "William Wallinder",
          "pos": "D",
          "pp": ""
         },
@@ -1712,7 +1717,7 @@
          "pp": "PP2"
         },
         {
-         "n": "William Wallinder",
+         "n": "Anton Johansson",
          "pos": "D",
          "pp": ""
         },
@@ -1983,7 +1988,7 @@
    "teams": [
     {
      "team": "Anaheim Ducks",
-     "goalie": "Lukas Dostal",
+     "goalie": "Ville Husso",
      "groups": [
       {
        "label": "Line 1",
