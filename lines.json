@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-13",
- "updated": "2026-12-13T18:04:54.056Z",
+ "updated": "2026-12-13T21:04:51.997Z",
  "games": [
   {
    "time": "1:00 PM ET",
@@ -97,9 +97,9 @@
        "label": "Defensive Pairs",
        "players": [
         {
-         "n": "Jonathan Aspirot",
+         "n": "Frederic Brunet",
          "pos": "D",
-         "pp": ""
+         "pp": "PP2"
         },
         {
          "n": "Charlie McAvoy",
@@ -122,9 +122,9 @@
          "pp": ""
         },
         {
-         "n": "Frederic Brunet",
+         "n": "Jonathan Aspirot",
          "pos": "D",
-         "pp": "PP2"
+         "pp": ""
         }
        ]
       }
@@ -371,7 +371,7 @@
          "pp": ""
         },
         {
-         "n": "Jake Christiansen",
+         "n": "Dante Fabbro",
          "pos": "D",
          "pp": ""
         }
