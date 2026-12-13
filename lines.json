@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-12",
- "updated": "2026-12-13T00:05:01.000Z",
+ "updated": "2026-12-13T01:34:36.012Z",
  "games": [
   {
    "time": "1:00 PM ET",
@@ -1312,7 +1312,7 @@
          "pp": ""
         },
         {
-         "n": "Raphael Lavoie",
+         "n": "Marc Gatcomb",
          "pos": "W",
          "pp": ""
         },
@@ -3116,6 +3116,11 @@
        "label": "Line 2",
        "players": [
         {
+         "n": "Alex Turcotte",
+         "pos": "W",
+         "pp": ""
+        },
+        {
          "n": "Mats Zuccarello",
          "pos": "W",
          "pp": "PP2"
@@ -3124,11 +3129,6 @@
          "n": "Kevin Fiala",
          "pos": "W",
          "pp": "PP1"
-        },
-        {
-         "n": "Scott Laughton",
-         "pos": "C",
-         "pp": ""
         }
        ]
       },
@@ -3138,12 +3138,12 @@
         {
          "n": "Trevor Moore",
          "pos": "W",
-         "pp": "PP2"
+         "pp": ""
         },
         {
          "n": "Joel Armia",
          "pos": "W",
-         "pp": "PP2"
+         "pp": ""
         },
         {
          "n": "Erik Haula",
@@ -3156,18 +3156,18 @@
        "label": "Line 4",
        "players": [
         {
-         "n": "Alex Turcotte",
+         "n": "Corey Perry",
          "pos": "W",
+         "pp": "PP2"
+        },
+        {
+         "n": "Scott Laughton",
+         "pos": "C",
          "pp": ""
         },
         {
          "n": "Andre Lee",
          "pos": "W",
-         "pp": ""
-        },
-        {
-         "n": "Samuel Helenius",
-         "pos": "C",
          "pp": ""
         }
        ]
