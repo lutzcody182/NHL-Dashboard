@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-13",
- "updated": "2026-12-13T14:05:11.340Z",
+ "updated": "2026-12-13T16:00:22.783Z",
  "games": [
   {
    "time": "1:00 PM ET",
@@ -859,12 +859,17 @@
          "pp": ""
         },
         {
-         "n": "J.J. Moser",
+         "n": "Victor Hedman",
          "pos": "D",
          "pp": ""
         },
         {
-         "n": "Victor Hedman",
+         "n": "Max Crozier",
+         "pos": "D",
+         "pp": ""
+        },
+        {
+         "n": "J.J. Moser",
          "pos": "D",
          "pp": ""
         }
