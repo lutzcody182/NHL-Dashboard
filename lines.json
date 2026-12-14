@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-14",
- "updated": "2026-12-14T19:30:17.867Z",
+ "updated": "2026-12-14T20:05:18.969Z",
  "games": [
   {
    "time": "2:00 PM ET",
@@ -985,12 +985,12 @@
          "pp": ""
         },
         {
-         "n": "Brent Burns",
+         "n": "Mike Reilly",
          "pos": "D",
          "pp": ""
         },
         {
-         "n": "Noah Juulsen",
+         "n": "Brent Burns",
          "pos": "D",
          "pp": ""
         }
@@ -1141,7 +1141,7 @@
         {
          "n": "Will Smith",
          "pos": "W",
-         "pp": "PP2"
+         "pp": "PP1"
         },
         {
          "n": "Macklin Celebrini",
@@ -1179,9 +1179,9 @@
          "pp": "PP2"
         },
         {
-         "n": "Tyler Toffoli",
+         "n": "Cam Lund",
          "pos": "W",
-         "pp": "PP1"
+         "pp": ""
         },
         {
          "n": "Michael Misa",
@@ -1204,9 +1204,9 @@
          "pp": ""
         },
         {
-         "n": "Cam Lund",
+         "n": "Adam Gaudette",
          "pos": "W",
-         "pp": ""
+         "pp": "PP2"
         }
        ]
       },
