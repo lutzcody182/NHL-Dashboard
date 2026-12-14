@@ -4871,6 +4871,8 @@ function gmTrain(games) {
   return { W, Wfull, Wb, keep, abl: ablR, restV, restCmp, luV, luCmp, slimV, slimCmp, bt, carry: GM_CARRY, lam, cv, ridge: true, sBase, sAll, sKeep, market, blend, nRows: rows.length, nTrain: train.length, nTest: test.length, testFrom: test[0].date, testTo: test[test.length - 1].date, nGames: games.length, seasons: [...seasons].sort(), S, GS, PR: PR ? { O: PR.O, D: PR.D, sh: PR.sh, mu: PR.mu } : null, tune: { best, dflt, grid, sadj }, t: Date.now() };
 }
 // predict an upcoming game, with a factor-by-factor breakdown
+// the game-day factors v3 adds to the betting line (see gmPredict)
+const GM_V3_KEEP = ['phteam', 'luv', 'form', 'ab2b', 'hb2b', 'rest', 'goalie', 'lineup', 'phline'];
 function gmPredict(hId, aId, dateIso, gH, gA, ml, inj, LF) {
   const M = GM.model; if (!M) return null;
   const f = gmFeatures(M.S, hId, aId, dateIso, gH, gA), W = M.W;
@@ -4906,8 +4908,18 @@ function gmPredict(hId, aId, dateIso, gH, gA, ml, inj, LF) {
   const pb = M.Wb && fin(mk) ? sigm(M.Wb[0] + M.Wb[1] * logit(p) + M.Wb[2] * logit(clamp(mk, .02, .98))) : NaN;
   // live check: mix in the betting line by how the model's saved picks have actually done against it (gmBlendFit)
   const pModel = p;
-  if (fin(mk) && GMB.w < .999) { p = clamp(sigm(GMB.w * logit(clamp(pModel, .01, .99)) + (1 - GMB.w) * logit(clamp(mk, .02, .98))), .01, .99); if (Math.abs(p - pModel) >= .0005) parts.push({ k: 'live', l: 'Leaning on the betting line (live track record)', d: p - pModel }); }
-  return { p, pModel, p0, pb, mk, mkSrc, mkDk: devig(ml), parts, inj: { h: iH0, a: iA0, viaLineup: lineupOn }, match: M.GS ? { h: mH, a: mA } : null, lineup: M.PR ? { h: dH, a: dA, on: lineupOn } : null, phTeam: pht[0] || pht[1] ? { d5: pht[0] * .5, st: pht[1] * 2, on: M.W.length >= GM_FEATS.length && M.keep.includes('phteams') } : null, ph: PHF.idx && (phf[0] || phf[1]) ? { team: phf[0], vsUsual: phf[1] * .25, on: M.W.length >= GM_FEATS.length && M.keep.includes('posthockey') } : null, ref: { names: refs, crew, goals: rg, beta: M.S.refBeta }, x: f.x, ctx: { hId, aId, dateIso, gH, gA, ml, dH, dA, phf, pht, mH, mA }, n: Math.min((M.S.T[hId] || {}).n || 0, (M.S.T[aId] || {}).n || 0) };
+  // Game model v3 (Dec 14, 2026): when a betting line is posted, start from it (margin removed) and add only the game-day
+  // factors. In 423 graded games (Oct 15 – Dec 13) the model's own team ratings and home ice were its biggest disagreement
+  // with the line and were on the wrong side of it (about 2× the noise), while the lineup, talent, form, rest and goalie
+  // factors helped. Line + those factors scored 0.642 log loss vs. 0.647 for the line alone and 0.650 for the model alone.
+  // With no line posted yet, the full v2 model is used.
+  let v3 = false; const partsAll = [...parts]; // every factor, still saved by the job for later checks
+  if (fin(mk)) {
+    const keep = parts.filter(x => GM_V3_KEEP.includes(x.k));
+    p = clamp(sigm(logit(clamp(mk, .02, .98)) + 4 * keep.reduce((s, x) => s + x.d, 0)), .01, .99); // 4 × win-chance points ≈ log-odds near 50/50
+    parts.splice(0, parts.length, ...keep); v3 = true;
+  }
+  return { p, pModel, v3, partsAll, p0, pb, mk, mkSrc, mkDk: devig(ml), parts, inj: { h: iH0, a: iA0, viaLineup: lineupOn }, match: M.GS ? { h: mH, a: mA } : null, lineup: M.PR ? { h: dH, a: dA, on: lineupOn } : null, phTeam: pht[0] || pht[1] ? { d5: pht[0] * .5, st: pht[1] * 2, on: M.W.length >= GM_FEATS.length && M.keep.includes('phteams') } : null, ph: PHF.idx && (phf[0] || phf[1]) ? { team: phf[0], vsUsual: phf[1] * .25, on: M.W.length >= GM_FEATS.length && M.keep.includes('posthockey') } : null, ref: { names: refs, crew, goals: rg, beta: M.S.refBeta }, x: f.x, ctx: { hId, aId, dateIso, gH, gA, ml, dH, dA, phf, pht, mH, mA }, n: Math.min((M.S.T[hId] || {}).n || 0, (M.S.T[aId] || {}).n || 0) };
 }
 /* Backtest (Oct 2026): on its first 93 graded live picks the game model predicted worse than the betting line in both the
    older and newer half, even though it beat the closing line on held-out past games. So each game's chance mixes in the
@@ -5110,12 +5122,13 @@ async function renderGameModelPreview(s, g) {
   const whyGrp = (t, abbr, side, list) => list.length ? `<div class="whyg"><div class="whyh">${logoImg(t, 16)}<b>Helping ${esc(abbr)}</b></div><ul class="gmwhy">${list.map(x => `<li data-tip="${esc(gmWhyTip(x, r, g))}"><span>${esc(x.l)}</span><span class="whyv"><i style="width:${Math.round(Math.abs(x.d) / maxD * 46) + 4}px;background:var(--${side})"></i><b>${Math.abs(x.d * 100).toFixed(1)}%</b></span></li>`).join('')}</ul></div>` : '';
   const parts = top6.length ? whyGrp(g.away.id, g.away.abbr, 'away', top6.filter(x => x.d < 0)) + whyGrp(g.home.id, g.home.abbr, 'home', top6.filter(x => x.d >= 0)) + `<p class="muted" style="font-size:11.5px;margin:6px 0 0">Each number is how much that reason adds to the team's chance to win. 5.0% means it would take an even 50/50 game to about 55/45.</p>` : '';
   const gName = (id, t) => { const G = t === g.home.id ? GH : GA; return pg[t] ? `${esc(pg[t].n)} ${gBadge(pg[t].st)}` : G.src === 'rg' ? `${esc(G.n)} <span class="muted">(projected by RotoGrinders; not announced yet${G.id ? '' : ', no games yet so treated as an average goalie'})</span>` : id ? `${esc((M.S.Gn || {})[id] || 'Usual starter')} <span class="muted">(not announced yet: assumes his usual starter)</span>` : '<span class="muted">unknown</span>'; };
-  box().innerHTML = `<div class="card"><div class="card-h"><h3>🧠 Game model v2</h3><p>Weighs every factor by how much it has actually mattered</p></div>
+  const vName = r.v3 ? 'Game model v3' : 'Game model v2';
+  box().innerHTML = `<div class="card"><div class="card-h"><h3>🧠 ${vName}</h3><p>${r.v3 ? 'Starts from the betting line, then adds tonight\'s game-day factors' : 'No betting line yet, so this is the full model on its own'}</p></div>
     <div style="display:flex;justify-content:space-between;font-weight:700"><span>${esc(g.away.abbr)}</span><span>${esc(g.home.abbr)}</span></div>
-    ${meter('Game model v2', r.p)}${fin(r.pb) ? meter('v2 + market', r.pb) : ''}${fin(r.mk) ? meter(r.mkSrc === 'Pinnacle' ? 'Pinnacle (sharp)' : 'Betting market', r.mk) : ''}${r.mkSrc === 'Pinnacle' && fin(r.mkDk) ? meter('DraftKings', r.mkDk) : ''}
-    <h4 class="cmp-sec" style="margin-top:12px">Model vs. market</h4>${gmValueTable(r.p, ml, g.away.abbr, g.home.abbr, 'Game model v2', fdmlG)}
-    ${fin(r.pb) ? `<p class="muted" style="font-size:12px;margin:6px 0 0">More cautious view: the v2 + market blend says ${esc(g.home.abbr)} ${pct1(r.pb)}% (fair ${fairAmerican(r.pb)}) and ${esc(g.away.abbr)} ${pct1(1 - r.pb)}% (fair ${fairAmerican(1 - r.pb)}). When both point the same way, the edge is more trustworthy.</p>` : ''}
-    <div class="grid g2" style="margin-top:10px"><div><h4 class="cmp-sec" style="margin-top:0">Why</h4>${parts || '<p class="muted" style="margin:0">Mostly team strength and home ice.</p>'}</div>
+    ${meter(vName, r.p)}${r.v3 ? meter('Model alone (v2)', r.pModel) : ''}${fin(r.mk) ? meter(r.mkSrc === 'Pinnacle' ? 'Pinnacle (sharp)' : 'Betting market', r.mk) : ''}${r.mkSrc === 'Pinnacle' && fin(r.mkDk) ? meter('DraftKings', r.mkDk) : ''}
+    <h4 class="cmp-sec" style="margin-top:12px">Model vs. market</h4>${gmValueTable(r.p, ml, g.away.abbr, g.home.abbr, vName, fdmlG)}
+    ${r.v3 ? `<p class="muted" style="font-size:12px;margin:6px 0 0">v3 leaves out the model's own team ratings and home ice, because the betting line already prices those better. Any gap from the market comes only from the game-day factors under Why.</p>` : ''}
+    <div class="grid g2" style="margin-top:10px"><div><h4 class="cmp-sec" style="margin-top:0">Why</h4>${r.v3 ? '<p class="muted" style="margin:0 0 6px;font-size:12px">What tonight adds to the betting line:</p>' : ''}${parts || (r.v3 ? '<p class="muted" style="margin:0">No game-day factors tonight, so it matches the betting line.</p>' : '<p class="muted" style="margin:0">Mostly team strength and home ice.</p>')}</div>
     <div><h4 class="cmp-sec" style="margin-top:0">Goalies used</h4><p style="margin:0 0 4px;font-size:13px">${esc(g.away.abbr)}: ${gName(gA, g.away.id)}</p><p style="margin:0;font-size:13px">${esc(g.home.abbr)}: ${gName(gH, g.home.id)}</p>
       ${r.match ? `<h4 class="cmp-sec">Shooters vs. goalie</h4><p style="margin:0 0 4px;font-size:13px" data-tip="${esc('How well each lineup\'s shot mix (where they shoot from, shot types, rebounds and rush chances) fits the other goalie\'s weak spots, compared with an average lineup against him. Used only if it improved the model in testing.')}">${esc(g.home.abbr)} shooters vs. ${esc(gName(gA, g.away.id).replace(/<[^>]+>/g, '').split('(')[0].trim())}: <b style="color:${r.match.h > .01 ? 'var(--good)' : r.match.h < -.01 ? 'var(--neg)' : 'inherit'}">${r.match.h >= 0 ? '+' : '−'}${pct1(Math.abs(r.match.h))}%</b></p><p style="margin:0 0 4px;font-size:13px">${esc(g.away.abbr)} shooters vs. ${esc(gName(gH, g.home.id).replace(/<[^>]+>/g, '').split('(')[0].trim())}: <b style="color:${r.match.a > .01 ? 'var(--good)' : r.match.a < -.01 ? 'var(--neg)' : 'inherit'}">${r.match.a >= 0 ? '+' : '−'}${pct1(Math.abs(r.match.a))}%</b></p>${M.keep.includes('gmatch') ? '' : '<p class="muted" style="margin:0;font-size:12px">Small weight in the win chance so far: the evidence for it is still weak.</p>'}` : ''}
       ${(() => { const fh = gmStyleFit(M.S, g.home.id, g.away.id), fa = gmStyleFit(M.S, g.away.id, g.home.id); if (!fh && !fa) return ''; const t = (v, ab) => `<b style="color:${v > .005 ? 'var(--good)' : v < -.005 ? 'var(--neg)' : 'inherit'}">${v >= 0 ? '+' : '−'}${pct1(Math.abs(v))}%</b>`; return `<h4 class="cmp-sec">Rush vs. cycle styles</h4><p style="margin:0 0 4px;font-size:13px" data-tip="${esc('How each offense\'s mix of rush chances and set-up (cycle) chances fits what the other defense gives up, beyond the teams\' overall ratings.')}">${esc(g.home.abbr)} offense vs. ${esc(g.away.abbr)} defense: ${t(fh)} · ${esc(g.away.abbr)} offense vs. ${esc(g.home.abbr)} defense: ${t(fa)}</p>${M.keep.includes('style') ? '' : '<p class="muted" style="margin:0;font-size:12px">Small weight in the win chance so far: the evidence for it is still weak.</p>'}`; })()}
@@ -7031,7 +7044,8 @@ function projCard(PK) {
   const P = ((PK && PK.proj) || []).filter(p => p.s != null && !p.v);
   const cut = new Date(Date.now() - 7 * 864e5).toLocaleDateString('en-CA', { timeZone: 'America/New_York' }).replace(/-/g, '');
   const head = `<div class="card-h"><h3>🎯 Projection accuracy</h3><p>How close the models' pre-game projections come to what happens</p></div>`;
-  const games = ((PK && PK.games) || []).filter(g => g.hw != null && g.date >= '20261129' && fin(g.p) && fin(g.mlH) && fin(g.mlA));
+  // grade the win chance the site showed (pl): v3 from Dec 14, before that v2 leaned toward the line
+  const games = ((PK && PK.games) || []).filter(g => g.hw != null && g.date >= '20261129' && fin(g.mlH) && fin(g.mlA)).map(g => ({ ...g, p: fin(g.pl) ? g.pl : g.p })).filter(g => fin(g.p));
   const per = (L, f) => L.length ? L.reduce((s, x) => s + f(x), 0) / L.length : NaN;
   const better = (m, b, low = true) => !fin(m) || !fin(b) ? '–' : Math.abs(m - b) <= .005 * Math.abs(b) ? '<span class="muted">About even</span>' : (low ? m < b : m > b) ? '<b style="color:var(--good)">Model</b>' : '<b style="color:var(--neg)">Baseline</b>';
   // shots
@@ -7064,7 +7078,7 @@ function projCard(PK) {
     <div class="twrap"><table>${th(['', 'Player-games', 'Avg chance', 'Scored', 'Score ×1,000 (model vs. baseline)', 'Closer'])}<tbody>${goalRow('Last 7 days', G7)}${goalRow('Since Dec 11', G)}</tbody></table></div>
     <p class="muted" style="margin:4px 0 8px;font-size:11.5px">Score = Brier score, the average squared miss on each chance (lower is better).</p>
     ${G.length ? `<div class="twrap"><table>${th(['Model said', 'Players', 'Avg chance', 'Scored'])}<tbody>${gcal(G)}</tbody></table></div>` : ''}
-    <h4 class="cmp-sec">Game model: win chance vs. DraftKings</h4>
+    <h4 class="cmp-sec">Game model: win chance vs. DraftKings</h4><p class="muted" style="margin:-2px 0 6px;font-size:11.5px">The win chance shown on the site: v3 (betting line + game-day factors) from Dec 14; before that, v2 leaned toward the line.</p>
     <div class="twrap"><table>${th(['', 'Games', 'Picked the winner (model vs. DK)', 'Log loss ×1,000 (model vs. DK)', 'Closer'])}<tbody>${gRow('Last 7 days', games.filter(g => g.date >= cut))}${gRow('Since Nov 29', games)}</tbody></table></div>
     <p class="muted" style="margin:6px 0 0;font-size:11.5px">A few hundred player-games or games still carry a lot of luck, so give it a few weeks before reading much into small differences.</p></div>`;
 }
