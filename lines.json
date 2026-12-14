@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-14",
- "updated": "2026-12-14T19:00:27.337Z",
+ "updated": "2026-12-14T19:30:17.867Z",
  "games": [
   {
    "time": "2:00 PM ET",
@@ -1007,15 +1007,15 @@
    "teams": [
     {
      "team": "Vancouver Canucks",
-     "goalie": "Leevi Merilainen",
+     "goalie": "Kevin Lankinen",
      "groups": [
       {
        "label": "Line 1",
        "players": [
         {
-         "n": "Marco Rossi",
+         "n": "Paul Cotter",
          "pos": "W",
-         "pp": "PP1"
+         "pp": "PP2"
         },
         {
          "n": "Elias Pettersson",
@@ -1043,9 +1043,9 @@
          "pp": "PP2"
         },
         {
-         "n": "Paul Cotter",
+         "n": "Marco Rossi",
          "pos": "W",
-         "pp": "PP2"
+         "pp": "PP1"
         }
        ]
       },
@@ -1073,7 +1073,7 @@
        "label": "Line 4",
        "players": [
         {
-         "n": "Jacob Quillan",
+         "n": "Brendan Gallagher",
          "pos": "W",
          "pp": ""
         },
@@ -1093,24 +1093,24 @@
        "label": "Defensive Pairs",
        "players": [
         {
-         "n": "Filip Hronek",
-         "pos": "D",
-         "pp": "PP1"
-        },
-        {
-         "n": "Jamie Oleksiak",
-         "pos": "D",
-         "pp": ""
-        },
-        {
          "n": "Elias Nils Pettersson",
          "pos": "D",
          "pp": ""
         },
         {
+         "n": "Filip Hronek",
+         "pos": "D",
+         "pp": "PP1"
+        },
+        {
          "n": "Tom Willander",
          "pos": "D",
          "pp": "PP2"
+        },
+        {
+         "n": "Jamie Oleksiak",
+         "pos": "D",
+         "pp": ""
         },
         {
          "n": "Luke Schenn",
