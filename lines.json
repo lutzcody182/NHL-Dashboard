@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-13",
- "updated": "2026-12-14T00:04:55.595Z",
+ "updated": "2026-12-14T01:00:26.329Z",
  "games": [
   {
    "time": "1:00 PM ET",
@@ -890,7 +890,7 @@
          "pp": "PP1"
         },
         {
-         "n": "Mason McTavish",
+         "n": "Robert Thomas",
          "pos": "C",
          "pp": "PP1"
         },
@@ -910,9 +910,9 @@
          "pp": "PP2"
         },
         {
-         "n": "Otto Stenberg",
-         "pos": "W",
-         "pp": ""
+         "n": "Mason McTavish",
+         "pos": "C",
+         "pp": "PP1"
         },
         {
          "n": "Connor McMichael",
@@ -937,7 +937,7 @@
         {
          "n": "Pavel Buchnevich",
          "pos": "C",
-         "pp": "PP1"
+         "pp": "PP2"
         }
        ]
       },
