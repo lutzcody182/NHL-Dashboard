@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-14",
- "updated": "2026-12-14T18:03:56.078Z",
+ "updated": "2026-12-14T19:00:27.337Z",
  "games": [
   {
    "time": "2:00 PM ET",
@@ -1159,14 +1159,14 @@
          "pp": "PP1"
         },
         {
+         "n": "Mason Marchment",
+         "pos": "W",
+         "pp": "PP2"
+        },
+        {
          "n": "Collin Graf",
          "pos": "W",
          "pp": ""
-        },
-        {
-         "n": "Tyler Toffoli",
-         "pos": "W",
-         "pp": "PP1"
         }
        ]
       },
@@ -1174,14 +1174,14 @@
        "label": "Line 3",
        "players": [
         {
-         "n": "Mason Marchment",
+         "n": "Kiefer Sherwood",
          "pos": "W",
          "pp": "PP2"
         },
         {
-         "n": "Kiefer Sherwood",
+         "n": "Tyler Toffoli",
          "pos": "W",
-         "pp": "PP2"
+         "pp": "PP1"
         },
         {
          "n": "Michael Misa",
