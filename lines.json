@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-14",
- "updated": "2026-12-14T13:05:16.014Z",
+ "updated": "2026-12-14T16:05:03.869Z",
  "games": [
   {
    "time": "2:00 PM ET",
@@ -286,19 +286,19 @@
        "label": "Line 2",
        "players": [
         {
+         "n": "Sandis Vilmanis",
+         "pos": "C",
+         "pp": ""
+        },
+        {
          "n": "Carter Verhaeghe",
          "pos": "W",
-         "pp": "PP2"
+         "pp": "PP1"
         },
         {
          "n": "Sam Bennett",
          "pos": "C",
          "pp": "PP2"
-        },
-        {
-         "n": "Matthew Tkachuk",
-         "pos": "W",
-         "pp": "PP1"
         }
        ]
       },
@@ -331,12 +331,12 @@
          "pp": ""
         },
         {
-         "n": "Sandis Vilmanis",
-         "pos": "C",
+         "n": "Garnet Hathaway",
+         "pos": "W",
          "pp": ""
         },
         {
-         "n": "Garnet Hathaway",
+         "n": "Bokondji Imama",
          "pos": "W",
          "pp": ""
         }
@@ -368,7 +368,7 @@
         {
          "n": "Uvis Balinskis",
          "pos": "D",
-         "pp": ""
+         "pp": "PP2"
         },
         {
          "n": "Dmitry Kulikov",
@@ -630,7 +630,7 @@
     },
     {
      "team": "Montreal Canadiens",
-     "goalie": "Jacob Fowler",
+     "goalie": "Jakub Dobes",
      "groups": [
       {
        "label": "Line 1",
@@ -716,19 +716,9 @@
        "label": "Defensive Pairs",
        "players": [
         {
-         "n": "Mike Matheson",
-         "pos": "D",
-         "pp": ""
-        },
-        {
          "n": "Noah Dobson",
          "pos": "D",
          "pp": "PP2"
-        },
-        {
-         "n": "David Reinbacher",
-         "pos": "D",
-         "pp": ""
         },
         {
          "n": "Lane Hutson",
@@ -736,12 +726,22 @@
          "pp": "PP1"
         },
         {
-         "n": "Arber Xhekaj",
+         "n": "Mike Matheson",
          "pos": "D",
          "pp": ""
         },
         {
          "n": "Alexandre Carrier",
+         "pos": "D",
+         "pp": ""
+        },
+        {
+         "n": "Arber Xhekaj",
+         "pos": "D",
+         "pp": ""
+        },
+        {
+         "n": "Adam Engstrom",
          "pos": "D",
          "pp": ""
         }
