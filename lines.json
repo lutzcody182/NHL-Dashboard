@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-15",
- "updated": "2026-12-15T16:34:41.988Z",
+ "updated": "2026-12-15T17:34:40.757Z",
  "games": [
   {
    "time": "7:00 PM ET",
@@ -1105,7 +1105,7 @@
         {
          "n": "Sean Durzi",
          "pos": "D",
-         "pp": "PP2"
+         "pp": ""
         },
         {
          "n": "Matthew Robertson",
@@ -1115,7 +1115,7 @@
         {
          "n": "Scott Morrow",
          "pos": "D",
-         "pp": ""
+         "pp": "PP2"
         }
        ]
       }
@@ -1622,7 +1622,7 @@
          "pp": "PP1"
         },
         {
-         "n": "Robert Thomas",
+         "n": "Pavel Buchnevich",
          "pos": "C",
          "pp": "PP1"
         },
@@ -1637,14 +1637,14 @@
        "label": "Line 2",
        "players": [
         {
-         "n": "Dylan Holloway",
-         "pos": "W",
-         "pp": "PP2"
-        },
-        {
          "n": "Mason McTavish",
          "pos": "C",
          "pp": "PP1"
+        },
+        {
+         "n": "Jonatan Berggren",
+         "pos": "W",
+         "pp": "PP2"
         },
         {
          "n": "Connor McMichael",
@@ -1657,19 +1657,19 @@
        "label": "Line 3",
        "players": [
         {
+         "n": "Dylan Holloway",
+         "pos": "W",
+         "pp": "PP2"
+        },
+        {
+         "n": "Otto Stenberg",
+         "pos": "W",
+         "pp": ""
+        },
+        {
          "n": "Aleksanteri Kaskimaki",
          "pos": "W",
          "pp": ""
-        },
-        {
-         "n": "Jonatan Berggren",
-         "pos": "W",
-         "pp": ""
-        },
-        {
-         "n": "Pavel Buchnevich",
-         "pos": "C",
-         "pp": "PP2"
         }
        ]
       },
@@ -2094,7 +2094,7 @@
          "pp": ""
         },
         {
-         "n": "Dakota Mermis",
+         "n": "Oliver Ekman-Larsson",
          "pos": "D",
          "pp": ""
         }
