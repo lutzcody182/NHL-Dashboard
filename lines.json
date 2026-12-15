@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-15",
- "updated": "2026-12-15T13:05:05.316Z",
+ "updated": "2026-12-15T16:00:29.220Z",
  "games": [
   {
    "time": "7:00 PM ET",
@@ -625,7 +625,7 @@
     },
     {
      "team": "Columbus Blue Jackets",
-     "goalie": "Cam Talbot",
+     "goalie": "Jet Greaves",
      "groups": [
       {
        "label": "Line 1",
@@ -880,14 +880,14 @@
        "label": "Line 1",
        "players": [
         {
-         "n": "Morgan Geekie",
+         "n": "Marat Khusnutdinov",
          "pos": "W",
-         "pp": "PP1"
+         "pp": ""
         },
         {
-         "n": "James Hagens",
+         "n": "Casey Mittelstadt",
          "pos": "W",
-         "pp": "PP2"
+         "pp": "PP1"
         },
         {
          "n": "Pavel Zacha",
@@ -900,6 +900,11 @@
        "label": "Line 2",
        "players": [
         {
+         "n": "Morgan Geekie",
+         "pos": "W",
+         "pp": "PP1"
+        },
+        {
          "n": "JJ Peterka",
          "pos": "W",
          "pp": "PP1"
@@ -908,11 +913,6 @@
          "n": "Matthew Poitras",
          "pos": "W",
          "pp": "PP2"
-        },
-        {
-         "n": "Fraser Minten",
-         "pos": "C",
-         "pp": "PP2"
         }
        ]
       },
@@ -920,19 +920,19 @@
        "label": "Line 3",
        "players": [
         {
-         "n": "Ivan Ivan",
+         "n": "Tanner Jeannot",
+         "pos": "W",
+         "pp": ""
+        },
+        {
+         "n": "James Hagens",
+         "pos": "W",
+         "pp": "PP2"
+        },
+        {
+         "n": "Fraser Minten",
          "pos": "C",
-         "pp": ""
-        },
-        {
-         "n": "Marat Khusnutdinov",
-         "pos": "W",
-         "pp": ""
-        },
-        {
-         "n": "Casey Mittelstadt",
-         "pos": "W",
-         "pp": "PP1"
+         "pp": "PP2"
         }
        ]
       },
@@ -945,7 +945,7 @@
          "pp": ""
         },
         {
-         "n": "Tanner Jeannot",
+         "n": "Alex Steeves",
          "pos": "W",
          "pp": ""
         },
@@ -960,9 +960,9 @@
        "label": "Defensive Pairs",
        "players": [
         {
-         "n": "Frederic Brunet",
+         "n": "Jonathan Aspirot",
          "pos": "D",
-         "pp": "PP2"
+         "pp": ""
         },
         {
          "n": "Charlie McAvoy",
@@ -970,7 +970,7 @@
          "pp": "PP1"
         },
         {
-         "n": "Connor Clifton",
+         "n": "Will Borgen",
          "pos": "D",
          "pp": ""
         },
@@ -980,14 +980,14 @@
          "pp": "PP2"
         },
         {
-         "n": "Will Borgen",
+         "n": "Connor Clifton",
          "pos": "D",
          "pp": ""
         },
         {
-         "n": "Jonathan Aspirot",
+         "n": "Frederic Brunet",
          "pos": "D",
-         "pp": ""
+         "pp": "PP2"
         }
        ]
       }
@@ -1136,7 +1136,7 @@
         {
          "n": "Timo Meier",
          "pos": "W",
-         "pp": "PP2"
+         "pp": "PP1"
         },
         {
          "n": "Jack Hughes",
@@ -1181,7 +1181,7 @@
         {
          "n": "Jesper Bratt",
          "pos": "W",
-         "pp": "PP1"
+         "pp": "PP2"
         }
        ]
       },
@@ -1372,7 +1372,7 @@
     },
     {
      "team": "Detroit Red Wings",
-     "goalie": "Daniil Tarasov",
+     "goalie": "Michal Postava",
      "groups": [
       {
        "label": "Line 1",
