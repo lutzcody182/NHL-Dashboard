@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-15",
- "updated": "2026-12-15T20:30:18.970Z",
+ "updated": "2026-12-15T21:35:02.551Z",
  "games": [
   {
    "time": "7:00 PM ET",
@@ -356,7 +356,7 @@
          "pp": "PP2"
         },
         {
-         "n": "Andreas Englund",
+         "n": "Joel Hanley",
          "pos": "D",
          "pp": ""
         },
@@ -1013,9 +1013,9 @@
          "pp": "PP1"
         },
         {
-         "n": "Tye Kartye",
+         "n": "Vladimir Tarasenko",
          "pos": "W",
-         "pp": ""
+         "pp": "PP1"
         },
         {
          "n": "Mika Zibanejad",
@@ -1033,9 +1033,9 @@
          "pp": "PP2"
         },
         {
-         "n": "Vladimir Tarasenko",
+         "n": "Tye Kartye",
          "pos": "W",
-         "pp": "PP1"
+         "pp": ""
         },
         {
          "n": "J.T. Miller",
@@ -2255,7 +2255,7 @@
         {
          "n": "Simon Holmstrom",
          "pos": "W",
-         "pp": "PP2"
+         "pp": "PP1"
         }
        ]
       },
@@ -2275,7 +2275,7 @@
         {
          "n": "Victor Eklund",
          "pos": "W",
-         "pp": "PP1"
+         "pp": "PP2"
         }
        ]
       },
