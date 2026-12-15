@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-15",
- "updated": "2026-12-15T17:34:40.757Z",
+ "updated": "2026-12-15T18:34:58.791Z",
  "games": [
   {
    "time": "7:00 PM ET",
@@ -575,7 +575,7 @@
          "pp": ""
         },
         {
-         "n": "Nicolas Deslauriers",
+         "n": "Eric Robinson",
          "pos": "W",
          "pp": ""
         },
@@ -1564,6 +1564,11 @@
          "n": "Vladislav Namestnikov",
          "pos": "C",
          "pp": "PP2"
+        },
+        {
+         "n": "Brayden Yager",
+         "pos": "C",
+         "pp": ""
         },
         {
          "n": "Cole Koepke",
