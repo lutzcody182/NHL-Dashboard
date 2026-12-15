@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-15",
- "updated": "2026-12-15T16:00:29.220Z",
+ "updated": "2026-12-15T16:34:41.988Z",
  "games": [
   {
    "time": "7:00 PM ET",
@@ -321,18 +321,18 @@
        "label": "Line 4",
        "players": [
         {
-         "n": "Adam Klapka",
+         "n": "Aydar Suniev",
          "pos": "W",
          "pp": "PP2"
         },
         {
-         "n": "Jonathan Castagna",
-         "pos": "C",
+         "n": "Adam Klapka",
+         "pos": "W",
          "pp": ""
         },
         {
-         "n": "Rory Kerins",
-         "pos": "W",
+         "n": "Jonathan Castagna",
+         "pos": "C",
          "pp": ""
         }
        ]
