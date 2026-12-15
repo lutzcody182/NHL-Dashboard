@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-14",
- "updated": "2026-12-15T00:00:21.616Z",
+ "updated": "2026-12-15T02:00:20.146Z",
  "games": [
   {
    "time": "2:00 PM ET",
@@ -905,12 +905,12 @@
        "label": "Line 2",
        "players": [
         {
-         "n": "Martin Necas",
+         "n": "Gabriel Landeskog",
          "pos": "W",
          "pp": "PP1"
         },
         {
-         "n": "Gabriel Landeskog",
+         "n": "Nicolas Roy",
          "pos": "W",
          "pp": "PP1"
         },
@@ -930,14 +930,14 @@
          "pp": "PP2"
         },
         {
+         "n": "Martin Necas",
+         "pos": "W",
+         "pp": "PP1"
+        },
+        {
          "n": "Fedor Svechkov",
          "pos": "C",
          "pp": ""
-        },
-        {
-         "n": "Nicolas Roy",
-         "pos": "W",
-         "pp": "PP1"
         }
        ]
       },
@@ -965,24 +965,24 @@
        "label": "Defensive Pairs",
        "players": [
         {
-         "n": "Cale Makar",
-         "pos": "D",
-         "pp": "PP1"
-        },
-        {
-         "n": "Devon Toews",
-         "pos": "D",
-         "pp": "PP2"
-        },
-        {
          "n": "Brett Kulak",
          "pos": "D",
          "pp": ""
         },
         {
+         "n": "Cale Makar",
+         "pos": "D",
+         "pp": "PP1"
+        },
+        {
          "n": "Sam Malinski",
          "pos": "D",
          "pp": ""
+        },
+        {
+         "n": "Devon Toews",
+         "pos": "D",
+         "pp": "PP2"
         },
         {
          "n": "Mike Reilly",
