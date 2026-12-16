@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-16",
- "updated": "2026-12-16T16:00:24.919Z",
+ "updated": "2026-12-16T18:05:11.139Z",
  "games": [
   {
    "time": "7:30 PM ET",
@@ -240,7 +240,7 @@
         {
          "n": "Cam York",
          "pos": "D",
-         "pp": ""
+         "pp": "PP2"
         },
         {
          "n": "Nick Seeler",
@@ -381,7 +381,7 @@
     },
     {
      "team": "Colorado Avalanche",
-     "goalie": "Scott Wedgewood",
+     "goalie": "Ilya Nabokov",
      "groups": [
       {
        "label": "Line 1",
