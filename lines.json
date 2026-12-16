@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-16",
- "updated": "2026-12-16T18:05:11.139Z",
+ "updated": "2026-12-16T19:04:38.387Z",
  "games": [
   {
    "time": "7:30 PM ET",
@@ -447,17 +447,17 @@
        "label": "Line 4",
        "players": [
         {
-         "n": "Logan O'Connor",
-         "pos": "W",
-         "pp": ""
-        },
-        {
          "n": "Parker Kelly",
          "pos": "C",
          "pp": ""
         },
         {
          "n": "Zachary L'Heureux",
+         "pos": "W",
+         "pp": ""
+        },
+        {
+         "n": "Adam Beckman",
          "pos": "W",
          "pp": ""
         }
@@ -912,7 +912,7 @@
         {
          "n": "Trevor Connelly",
          "pos": "W",
-         "pp": "PP2"
+         "pp": "PP1"
         },
         {
          "n": "Mitch Marner",
@@ -925,12 +925,12 @@
        "label": "Line 3",
        "players": [
         {
-         "n": "Victor Olofsson",
+         "n": "Braeden Bowman",
          "pos": "W",
-         "pp": "PP1"
+         "pp": "PP2"
         },
         {
-         "n": "Braeden Bowman",
+         "n": "Raphael Lavoie",
          "pos": "W",
          "pp": ""
         },
@@ -945,12 +945,12 @@
        "label": "Line 4",
        "players": [
         {
-         "n": "Marc Gatcomb",
+         "n": "Alexander Holtz",
          "pos": "W",
          "pp": ""
         },
         {
-         "n": "Raphael Lavoie",
+         "n": "Marc Gatcomb",
          "pos": "W",
          "pp": ""
         },
