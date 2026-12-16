@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-16",
- "updated": "2026-12-16T19:34:36.129Z",
+ "updated": "2026-12-16T22:00:26.766Z",
  "games": [
   {
    "time": "7:30 PM ET",
@@ -455,11 +455,6 @@
          "n": "Zachary L'Heureux",
          "pos": "W",
          "pp": ""
-        },
-        {
-         "n": "Adam Beckman",
-         "pos": "W",
-         "pp": ""
         }
        ]
       },
@@ -879,7 +874,7 @@
     },
     {
      "team": "Vegas Golden Knights",
-     "goalie": "Carter Hart",
+     "goalie": "Adin Hill",
      "groups": [
       {
        "label": "Line 1",
