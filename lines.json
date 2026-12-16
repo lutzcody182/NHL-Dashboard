@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-15",
- "updated": "2026-12-16T00:00:19.343Z",
+ "updated": "2026-12-16T00:30:16.403Z",
  "games": [
   {
    "time": "7:00 PM ET",
@@ -52,6 +52,11 @@
        "label": "Line 3",
        "players": [
         {
+         "n": "Sam O'Reilly",
+         "pos": "C",
+         "pp": "PP1"
+        },
+        {
          "n": "Anthony Cirelli",
          "pos": "C",
          "pp": "PP2"
@@ -60,11 +65,6 @@
          "n": "Yanni Gourde",
          "pos": "C",
          "pp": "PP2"
-        },
-        {
-         "n": "Jeffrey Viel",
-         "pos": "W",
-         "pp": ""
         }
        ]
       },
@@ -72,17 +72,17 @@
        "label": "Line 4",
        "players": [
         {
-         "n": "Sam O'Reilly",
-         "pos": "C",
-         "pp": "PP1"
-        },
-        {
          "n": "Lucas Mercuri",
          "pos": "C",
          "pp": "PP2"
         },
         {
          "n": "Scott Sabourin",
+         "pos": "W",
+         "pp": ""
+        },
+        {
+         "n": "Jeffrey Viel",
          "pos": "W",
          "pp": ""
         }
@@ -651,7 +651,12 @@
        "label": "Line 2",
        "players": [
         {
-         "n": "Cole Sillinger",
+         "n": "Valeri Nichushkin",
+         "pos": "W",
+         "pp": "PP2"
+        },
+        {
+         "n": "Dmitri Voronkov",
          "pos": "W",
          "pp": ""
         },
@@ -659,22 +664,12 @@
          "n": "Adam Fantilli",
          "pos": "C",
          "pp": "PP2"
-        },
-        {
-         "n": "Conor Garland",
-         "pos": "W",
-         "pp": "PP2"
         }
        ]
       },
       {
        "label": "Line 3",
        "players": [
-        {
-         "n": "Valeri Nichushkin",
-         "pos": "W",
-         "pp": "PP2"
-        },
         {
          "n": "Charlie Coyle",
          "pos": "C",
@@ -684,17 +679,17 @@
          "n": "Sean Monahan",
          "pos": "W",
          "pp": "PP2"
+        },
+        {
+         "n": "Cole Sillinger",
+         "pos": "W",
+         "pp": ""
         }
        ]
       },
       {
        "label": "Line 4",
        "players": [
-        {
-         "n": "Mikael Pyyhtia",
-         "pos": "W",
-         "pp": ""
-        },
         {
          "n": "Isac Lundestrom",
          "pos": "C",
@@ -704,6 +699,11 @@
          "n": "Jack Williams",
          "pos": "W",
          "pp": ""
+        },
+        {
+         "n": "Conor Garland",
+         "pos": "W",
+         "pp": "PP2"
         }
        ]
       },
@@ -736,7 +736,7 @@
          "pp": ""
         },
         {
-         "n": "Dante Fabbro",
+         "n": "Jake Christiansen",
          "pos": "D",
          "pp": ""
         }
@@ -1446,6 +1446,11 @@
          "n": "Marco Kasper",
          "pos": "W",
          "pp": "PP2"
+        },
+        {
+         "n": "Carter Mazur",
+         "pos": "W",
+         "pp": ""
         }
        ]
       },
