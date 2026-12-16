@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-15",
- "updated": "2026-12-15T21:35:02.551Z",
+ "updated": "2026-12-16T00:00:19.343Z",
  "games": [
   {
    "time": "7:00 PM ET",
@@ -52,6 +52,11 @@
        "label": "Line 3",
        "players": [
         {
+         "n": "Anthony Cirelli",
+         "pos": "C",
+         "pp": "PP2"
+        },
+        {
          "n": "Yanni Gourde",
          "pos": "C",
          "pp": "PP2"
@@ -60,11 +65,6 @@
          "n": "Jeffrey Viel",
          "pos": "W",
          "pp": ""
-        },
-        {
-         "n": "Jakob Pelletier",
-         "pos": "W",
-         "pp": "PP2"
         }
        ]
       },
@@ -764,7 +764,7 @@
          "pp": "PP1"
         },
         {
-         "n": "Brady Tkachuk",
+         "n": "Carter Verhaeghe",
          "pos": "W",
          "pp": "PP1"
         },
@@ -784,7 +784,7 @@
          "pp": ""
         },
         {
-         "n": "Carter Verhaeghe",
+         "n": "Brady Tkachuk",
          "pos": "W",
          "pp": "PP1"
         },
@@ -1390,7 +1390,7 @@
         {
          "n": "Michael Brandsegg-Nygard",
          "pos": "W",
-         "pp": "PP2"
+         "pp": ""
         }
        ]
       },
@@ -1425,7 +1425,7 @@
         {
          "n": "Kirby Dach",
          "pos": "C",
-         "pp": ""
+         "pp": "PP2"
         },
         {
          "n": "J.T. Compher",
