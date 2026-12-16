@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-16",
- "updated": "2026-12-16T14:00:21.817Z",
+ "updated": "2026-12-16T16:00:24.919Z",
  "games": [
   {
    "time": "7:30 PM ET",
@@ -170,7 +170,7 @@
         {
          "n": "Christian Dvorak",
          "pos": "C",
-         "pp": ""
+         "pp": "PP2"
         }
        ]
       },
@@ -238,12 +238,12 @@
          "pp": ""
         },
         {
-         "n": "Oliver Bonk",
+         "n": "Cam York",
          "pos": "D",
-         "pp": "PP2"
+         "pp": ""
         },
         {
-         "n": "Cam York",
+         "n": "Nick Seeler",
          "pos": "D",
          "pp": ""
         }
