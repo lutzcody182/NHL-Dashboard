@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-16",
- "updated": "2026-12-17T00:30:18.400Z",
+ "updated": "2026-12-17T02:04:46.680Z",
  "games": [
   {
    "time": "7:30 PM ET",
@@ -306,14 +306,14 @@
        "label": "Line 3",
        "players": [
         {
-         "n": "Matias Maccelli",
+         "n": "Quinn Finley",
          "pos": "W",
-         "pp": "PP1"
+         "pp": "PP2"
         },
         {
          "n": "Ondrej Palat",
          "pos": "W",
-         "pp": ""
+         "pp": "PP2"
         },
         {
          "n": "Jean-Gabriel Pageau",
@@ -331,14 +331,14 @@
          "pp": ""
         },
         {
-         "n": "Quinn Finley",
-         "pos": "W",
-         "pp": "PP2"
-        },
-        {
          "n": "Mitchell Chaffee",
          "pos": "W",
          "pp": ""
+        },
+        {
+         "n": "Matias Maccelli",
+         "pos": "W",
+         "pp": "PP1"
         }
        ]
       },
@@ -361,9 +361,9 @@
          "pp": ""
         },
         {
-         "n": "Tony DeAngelo",
+         "n": "Matthew Kessel",
          "pos": "D",
-         "pp": "PP2"
+         "pp": ""
         },
         {
          "n": "Ben Hutton",
@@ -600,9 +600,9 @@
          "pp": "PP1"
         },
         {
-         "n": "Tom Willander",
+         "n": "Cameron Crotty",
          "pos": "D",
-         "pp": "PP2"
+         "pp": ""
         },
         {
          "n": "Jamie Oleksiak",
@@ -617,7 +617,7 @@
         {
          "n": "Kirill Kudryavtsev",
          "pos": "D",
-         "pp": ""
+         "pp": "PP2"
         }
        ]
       }
