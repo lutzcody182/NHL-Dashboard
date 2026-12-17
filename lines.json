@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-17",
- "updated": "2026-12-17T17:00:32.595Z",
+ "updated": "2026-12-17T17:34:38.781Z",
  "games": [
   {
    "time": "7:00 PM ET",
@@ -882,7 +882,7 @@
         {
          "n": "Casey Mittelstadt",
          "pos": "W",
-         "pp": "PP2"
+         "pp": "PP1"
         },
         {
          "n": "Pavel Zacha",
@@ -895,19 +895,19 @@
        "label": "Line 2",
        "players": [
         {
-         "n": "Morgan Geekie",
-         "pos": "W",
-         "pp": "PP1"
-        },
-        {
          "n": "JJ Peterka",
          "pos": "W",
-         "pp": "PP1"
+         "pp": "PP2"
         },
         {
          "n": "Marat Khusnutdinov",
          "pos": "W",
          "pp": ""
+        },
+        {
+         "n": "Fraser Minten",
+         "pos": "C",
+         "pp": "PP2"
         }
        ]
       },
@@ -915,18 +915,18 @@
        "label": "Line 3",
        "players": [
         {
+         "n": "Morgan Geekie",
+         "pos": "W",
+         "pp": "PP1"
+        },
+        {
          "n": "Matthew Poitras",
          "pos": "C",
-         "pp": ""
+         "pp": "PP2"
         },
         {
          "n": "James Hagens",
          "pos": "W",
-         "pp": "PP2"
-        },
-        {
-         "n": "Fraser Minten",
-         "pos": "C",
          "pp": "PP2"
         }
        ]
@@ -972,7 +972,7 @@
         {
          "n": "Mason Lohrei",
          "pos": "D",
-         "pp": "PP2"
+         "pp": ""
         },
         {
          "n": "Connor Clifton",
@@ -1050,7 +1050,7 @@
         {
          "n": "Joel Armia",
          "pos": "W",
-         "pp": ""
+         "pp": "PP2"
         },
         {
          "n": "Erik Haula",
@@ -1063,9 +1063,9 @@
        "label": "Line 4",
        "players": [
         {
-         "n": "Corey Perry",
+         "n": "Alex Turcotte",
          "pos": "W",
-         "pp": "PP2"
+         "pp": ""
         },
         {
          "n": "Scott Laughton",
