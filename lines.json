@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-17",
- "updated": "2026-12-17T20:00:17.409Z",
+ "updated": "2026-12-17T23:04:54.408Z",
  "games": [
   {
    "time": "7:00 PM ET",
@@ -656,25 +656,10 @@
        "label": "Line 2",
        "players": [
         {
-         "n": "Zemgus Girgensons",
-         "pos": "C",
-         "pp": ""
-        },
-        {
          "n": "Gage Goncalves",
          "pos": "W",
          "pp": "PP2"
         },
-        {
-         "n": "Ilya Mikheyev",
-         "pos": "W",
-         "pp": ""
-        }
-       ]
-      },
-      {
-       "label": "Line 3",
-       "players": [
         {
          "n": "Sam O'Reilly",
          "pos": "C",
@@ -684,11 +669,26 @@
          "n": "Anthony Cirelli",
          "pos": "W",
          "pp": "PP2"
+        }
+       ]
+      },
+      {
+       "label": "Line 3",
+       "players": [
+        {
+         "n": "Zemgus Girgensons",
+         "pos": "C",
+         "pp": ""
         },
         {
          "n": "Yanni Gourde",
          "pos": "W",
          "pp": "PP2"
+        },
+        {
+         "n": "Ilya Mikheyev",
+         "pos": "W",
+         "pp": ""
         }
        ]
       },
@@ -731,14 +731,14 @@
          "pp": ""
         },
         {
-         "n": "Max Crozier",
+         "n": "J.J. Moser",
          "pos": "D",
          "pp": ""
         },
         {
-         "n": "J.J. Moser",
+         "n": "Victor Hedman",
          "pos": "D",
-         "pp": ""
+         "pp": "PP2"
         }
        ]
       }
@@ -882,7 +882,7 @@
         {
          "n": "Casey Mittelstadt",
          "pos": "W",
-         "pp": "PP1"
+         "pp": "PP2"
         },
         {
          "n": "Pavel Zacha",
@@ -897,7 +897,7 @@
         {
          "n": "JJ Peterka",
          "pos": "W",
-         "pp": "PP2"
+         "pp": "PP1"
         },
         {
          "n": "Marat Khusnutdinov",
@@ -1050,12 +1050,12 @@
         {
          "n": "Joel Armia",
          "pos": "W",
-         "pp": "PP2"
+         "pp": ""
         },
         {
          "n": "Erik Haula",
          "pos": "C",
-         "pp": "PP2"
+         "pp": ""
         }
        ]
       },
@@ -1065,7 +1065,7 @@
         {
          "n": "Alex Turcotte",
          "pos": "W",
-         "pp": ""
+         "pp": "PP2"
         },
         {
          "n": "Scott Laughton",
@@ -1085,7 +1085,7 @@
         {
          "n": "Drew Doughty",
          "pos": "D",
-         "pp": ""
+         "pp": "PP2"
         },
         {
          "n": "Joel Edmundson",
