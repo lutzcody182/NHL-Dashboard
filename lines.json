@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-16",
- "updated": "2026-12-16T22:00:26.766Z",
+ "updated": "2026-12-17T00:30:18.400Z",
  "games": [
   {
    "time": "7:30 PM ET",
@@ -77,11 +77,6 @@
        "label": "Line 4",
        "players": [
         {
-         "n": "Matt Rempe",
-         "pos": "W",
-         "pp": ""
-        },
-        {
          "n": "Noah Laba",
          "pos": "C",
          "pp": ""
@@ -90,6 +85,11 @@
          "n": "Taylor Raddysh",
          "pos": "W",
          "pp": "PP2"
+        },
+        {
+         "n": "Anton Blidh",
+         "pos": "W",
+         "pp": ""
         }
        ]
       },
@@ -143,13 +143,13 @@
          "pp": "PP1"
         },
         {
-         "n": "Travis Konecny",
-         "pos": "W",
-         "pp": "PP1"
-        },
-        {
          "n": "Noah Cates",
          "pos": "C",
+         "pp": "PP2"
+        },
+        {
+         "n": "Michael Bunting",
+         "pos": "W",
          "pp": "PP2"
         }
        ]
@@ -198,14 +198,14 @@
        "label": "Line 4",
        "players": [
         {
-         "n": "Noel Acciari",
+         "n": "Porter Martone",
          "pos": "W",
          "pp": ""
         },
         {
-         "n": "Michael Bunting",
+         "n": "Travis Konecny",
          "pos": "W",
-         "pp": "PP2"
+         "pp": "PP1"
         },
         {
          "n": "Sean Couturier",
