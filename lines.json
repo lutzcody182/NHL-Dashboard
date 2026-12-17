@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-17",
- "updated": "2026-12-17T19:35:12.727Z",
+ "updated": "2026-12-17T20:00:17.409Z",
  "games": [
   {
    "time": "7:00 PM ET",
@@ -407,12 +407,12 @@
        "label": "Line 2",
        "players": [
         {
-         "n": "Valeri Nichushkin",
+         "n": "Dmitri Voronkov",
          "pos": "W",
-         "pp": "PP2"
+         "pp": ""
         },
         {
-         "n": "Dmitri Voronkov",
+         "n": "Cole Sillinger",
          "pos": "W",
          "pp": ""
         },
@@ -427,6 +427,11 @@
        "label": "Line 3",
        "players": [
         {
+         "n": "Valeri Nichushkin",
+         "pos": "W",
+         "pp": "PP2"
+        },
+        {
          "n": "Charlie Coyle",
          "pos": "C",
          "pp": "PP1"
@@ -435,11 +440,6 @@
          "n": "Sean Monahan",
          "pos": "W",
          "pp": "PP2"
-        },
-        {
-         "n": "Cole Sillinger",
-         "pos": "W",
-         "pp": ""
         }
        ]
       },
