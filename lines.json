@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-17",
- "updated": "2026-12-17T23:04:54.408Z",
+ "updated": "2026-12-17T23:35:05.768Z",
  "games": [
   {
    "time": "7:00 PM ET",
@@ -696,8 +696,8 @@
        "label": "Line 4",
        "players": [
         {
-         "n": "Lucas Mercuri",
-         "pos": "C",
+         "n": "Scott Sabourin",
+         "pos": "W",
          "pp": ""
         },
         {
@@ -764,9 +764,9 @@
          "pp": "PP1"
         },
         {
-         "n": "Dylan Holloway",
+         "n": "Robert Thomas",
          "pos": "C",
-         "pp": "PP2"
+         "pp": "PP1"
         },
         {
          "n": "Jimmy Snuggerud",
@@ -786,7 +786,7 @@
         {
          "n": "Jonatan Berggren",
          "pos": "W",
-         "pp": "PP2"
+         "pp": ""
         },
         {
          "n": "Connor McMichael",
@@ -799,9 +799,9 @@
        "label": "Line 3",
        "players": [
         {
-         "n": "Otto Stenberg",
-         "pos": "W",
-         "pp": ""
+         "n": "Dylan Holloway",
+         "pos": "C",
+         "pp": "PP2"
         },
         {
          "n": "Aleksanteri Kaskimaki",
@@ -811,7 +811,7 @@
         {
          "n": "Pavel Buchnevich",
          "pos": "C",
-         "pp": "PP1"
+         "pp": "PP2"
         }
        ]
       },
@@ -1055,7 +1055,7 @@
         {
          "n": "Erik Haula",
          "pos": "C",
-         "pp": ""
+         "pp": "PP2"
         }
        ]
       },
@@ -1065,7 +1065,7 @@
         {
          "n": "Alex Turcotte",
          "pos": "W",
-         "pp": "PP2"
+         "pp": ""
         },
         {
          "n": "Scott Laughton",
