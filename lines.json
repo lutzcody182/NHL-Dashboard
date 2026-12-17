@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-17",
- "updated": "2026-12-17T13:00:19.686Z",
+ "updated": "2026-12-17T16:30:15.680Z",
  "games": [
   {
    "time": "7:00 PM ET",
@@ -198,17 +198,17 @@
        "label": "Line 4",
        "players": [
         {
-         "n": "Ethen Frank",
-         "pos": "W",
-         "pp": ""
-        },
-        {
          "n": "Boone Jenner",
          "pos": "C",
          "pp": ""
         },
         {
          "n": "Justin Sourdif",
+         "pos": "W",
+         "pp": ""
+        },
+        {
+         "n": "Jordan Kyrou",
          "pos": "W",
          "pp": "PP2"
         }
@@ -447,6 +447,11 @@
        "label": "Line 4",
        "players": [
         {
+         "n": "Mikael Pyyhtia",
+         "pos": "W",
+         "pp": ""
+        },
+        {
          "n": "Isac Lundestrom",
          "pos": "W",
          "pp": ""
@@ -455,11 +460,6 @@
          "n": "Jack Williams",
          "pos": "C",
          "pp": ""
-        },
-        {
-         "n": "Conor Garland",
-         "pos": "W",
-         "pp": "PP2"
         }
        ]
       },
@@ -469,7 +469,7 @@
         {
          "n": "Damon Severson",
          "pos": "D",
-         "pp": ""
+         "pp": "PP2"
         },
         {
          "n": "Zach Werenski",
@@ -487,12 +487,12 @@
          "pp": "PP2"
         },
         {
-         "n": "Erik Gudbranson",
+         "n": "Jake Christiansen",
          "pos": "D",
          "pp": ""
         },
         {
-         "n": "Jake Christiansen",
+         "n": "Dante Fabbro",
          "pos": "D",
          "pp": ""
         }
@@ -630,16 +630,11 @@
     },
     {
      "team": "Tampa Bay Lightning",
-     "goalie": "Andrei Vasilevskiy",
+     "goalie": "Dennis Hildeby",
      "groups": [
       {
        "label": "Line 1",
        "players": [
-        {
-         "n": "Gage Goncalves",
-         "pos": "W",
-         "pp": "PP1"
-        },
         {
          "n": "Brayden Point",
          "pos": "C",
@@ -647,6 +642,11 @@
         },
         {
          "n": "Jake Guentzel",
+         "pos": "W",
+         "pp": "PP1"
+        },
+        {
+         "n": "Nikita Kucherov",
          "pos": "W",
          "pp": "PP1"
         }
@@ -659,6 +659,11 @@
          "n": "Zemgus Girgensons",
          "pos": "C",
          "pp": ""
+        },
+        {
+         "n": "Gage Goncalves",
+         "pos": "W",
+         "pp": "PP2"
         },
         {
          "n": "Ilya Mikheyev",
@@ -693,11 +698,6 @@
         {
          "n": "Lucas Mercuri",
          "pos": "C",
-         "pp": "PP2"
-        },
-        {
-         "n": "Scott Sabourin",
-         "pos": "W",
          "pp": ""
         },
         {
@@ -729,11 +729,6 @@
          "n": "Erik Cernak",
          "pos": "D",
          "pp": ""
-        },
-        {
-         "n": "Victor Hedman",
-         "pos": "D",
-         "pp": "PP2"
         },
         {
          "n": "Max Crozier",
@@ -880,14 +875,14 @@
        "label": "Line 1",
        "players": [
         {
-         "n": "Marat Khusnutdinov",
+         "n": "David Pastrnak",
          "pos": "W",
-         "pp": ""
+         "pp": "PP1"
         },
         {
          "n": "Casey Mittelstadt",
          "pos": "W",
-         "pp": "PP1"
+         "pp": "PP2"
         },
         {
          "n": "Pavel Zacha",
@@ -910,9 +905,9 @@
          "pp": "PP1"
         },
         {
-         "n": "Matthew Poitras",
-         "pos": "C",
-         "pp": "PP2"
+         "n": "Marat Khusnutdinov",
+         "pos": "W",
+         "pp": ""
         }
        ]
       },
@@ -920,8 +915,8 @@
        "label": "Line 3",
        "players": [
         {
-         "n": "Tanner Jeannot",
-         "pos": "W",
+         "n": "Matthew Poitras",
+         "pos": "C",
          "pp": ""
         },
         {
@@ -945,7 +940,7 @@
          "pp": ""
         },
         {
-         "n": "Alex Steeves",
+         "n": "Tanner Jeannot",
          "pos": "W",
          "pp": ""
         },
@@ -1123,7 +1118,7 @@
     },
     {
      "team": "Pittsburgh Penguins",
-     "goalie": "Arturs Silovs",
+     "goalie": "Sergei Murashov",
      "groups": [
       {
        "label": "Line 1",
@@ -1184,13 +1179,13 @@
        "label": "Line 4",
        "players": [
         {
-         "n": "Connor Dewar",
-         "pos": "W",
+         "n": "Atley Calvert",
+         "pos": "C",
          "pp": ""
         },
         {
-         "n": "Blake Lizotte",
-         "pos": "C",
+         "n": "Connor Dewar",
+         "pos": "W",
          "pp": ""
         },
         {
