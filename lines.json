@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-17",
- "updated": "2026-12-17T18:30:40.335Z",
+ "updated": "2026-12-17T19:35:12.727Z",
  "games": [
   {
    "time": "7:00 PM ET",
@@ -1556,11 +1556,6 @@
        "label": "Line 4",
        "players": [
         {
-         "n": "David Perron",
-         "pos": "W",
-         "pp": "PP2"
-        },
-        {
          "n": "Joel Kiviranta",
          "pos": "W",
          "pp": ""
@@ -1568,6 +1563,11 @@
         {
          "n": "Oskar Back",
          "pos": "C",
+         "pp": ""
+        },
+        {
+         "n": "Colin Blackwell",
+         "pos": "W",
          "pp": ""
         }
        ]
@@ -1578,7 +1578,7 @@
         {
          "n": "Esa Lindell",
          "pos": "D",
-         "pp": ""
+         "pp": "PP2"
         },
         {
          "n": "Miro Heiskanen",
@@ -1734,7 +1734,7 @@
    "teams": [
     {
      "team": "Carolina Hurricanes",
-     "goalie": "Pyotr Kochetkov",
+     "goalie": "Brandon Bussi",
      "groups": [
       {
        "label": "Line 1",
@@ -1921,14 +1921,14 @@
        "label": "Line 4",
        "players": [
         {
-         "n": "Liam O'Brien",
+         "n": "Kailer Yamamoto",
          "pos": "W",
-         "pp": ""
+         "pp": "PP2"
         },
         {
          "n": "Yegor Borikov",
          "pos": "W",
-         "pp": "PP2"
+         "pp": ""
         },
         {
          "n": "Kevin Stenlund",
@@ -1941,7 +1941,7 @@
        "label": "Defensive Pairs",
        "players": [
         {
-         "n": "Dmitri Simashev",
+         "n": "Mikhail Sergachev",
          "pos": "D",
          "pp": "PP1"
         },
@@ -1961,7 +1961,7 @@
          "pp": ""
         },
         {
-         "n": "Zac Jones",
+         "n": "Dmitri Simashev",
          "pos": "D",
          "pp": "PP2"
         },
