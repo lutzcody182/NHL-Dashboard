@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-18",
- "updated": "2026-12-18T19:30:27.847Z",
+ "updated": "2026-12-18T20:05:15.691Z",
  "games": [
   {
    "time": "1:00 PM ET",
@@ -1297,6 +1297,11 @@
        "label": "Line 3",
        "players": [
         {
+         "n": "Nico Myatovic",
+         "pos": "W",
+         "pp": ""
+        },
+        {
          "n": "Ryan Poehling",
          "pos": "C",
          "pp": "PP2"
@@ -1305,22 +1310,12 @@
          "n": "Judd Caulfield",
          "pos": "W",
          "pp": "PP2"
-        },
-        {
-         "n": "A.J. Greer",
-         "pos": "W",
-         "pp": ""
         }
        ]
       },
       {
        "label": "Line 4",
        "players": [
-        {
-         "n": "Nico Myatovic",
-         "pos": "W",
-         "pp": ""
-        },
         {
          "n": "Sam Colangelo",
          "pos": "W",
@@ -1329,6 +1324,11 @@
         {
          "n": "Nikita Nesterenko",
          "pos": "C",
+         "pp": ""
+        },
+        {
+         "n": "A.J. Greer",
+         "pos": "W",
          "pp": ""
         }
        ]
