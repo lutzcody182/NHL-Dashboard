@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-17",
- "updated": "2026-12-18T00:30:23.565Z",
+ "updated": "2026-12-18T02:05:03.894Z",
  "games": [
   {
    "time": "7:00 PM ET",
@@ -1951,6 +1951,16 @@
          "pp": "PP1"
         },
         {
+         "n": "Andrew Peeke",
+         "pos": "D",
+         "pp": ""
+        },
+        {
+         "n": "Dmitri Simashev",
+         "pos": "D",
+         "pp": "PP2"
+        },
+        {
          "n": "MacKenzie Weegar",
          "pos": "D",
          "pp": ""
@@ -1962,16 +1972,6 @@
         },
         {
          "n": "Nate Schmidt",
-         "pos": "D",
-         "pp": ""
-        },
-        {
-         "n": "Dmitri Simashev",
-         "pos": "D",
-         "pp": "PP2"
-        },
-        {
-         "n": "Andrew Peeke",
          "pos": "D",
          "pp": ""
         }
