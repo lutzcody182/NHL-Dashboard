@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-18",
- "updated": "2026-12-18T21:04:48.452Z",
+ "updated": "2026-12-18T21:30:18.383Z",
  "games": [
   {
    "time": "1:00 PM ET",
@@ -271,7 +271,7 @@
          "pp": "PP2"
         },
         {
-         "n": "Kaapo Kakko",
+         "n": "Jared McCann",
          "pos": "W",
          "pp": "PP1"
         },
@@ -298,7 +298,7 @@
         {
          "n": "Freddy Gaudreau",
          "pos": "W",
-         "pp": "PP1"
+         "pp": ""
         }
        ]
       },
@@ -306,14 +306,14 @@
        "label": "Line 3",
        "players": [
         {
+         "n": "Kaapo Kakko",
+         "pos": "W",
+         "pp": "PP1"
+        },
+        {
          "n": "Matthew Wood",
          "pos": "C",
          "pp": "PP2"
-        },
-        {
-         "n": "Jagger Firkus",
-         "pos": "W",
-         "pp": "PP1"
         },
         {
          "n": "Ryan Winterton",
@@ -326,14 +326,14 @@
        "label": "Line 4",
        "players": [
         {
-         "n": "Oscar Fisker Molgaard",
-         "pos": "C",
-         "pp": ""
-        },
-        {
          "n": "Jacob Melanson",
          "pos": "W",
          "pp": ""
+        },
+        {
+         "n": "Jagger Firkus",
+         "pos": "W",
+         "pp": "PP1"
         },
         {
          "n": "Ben Meyers",
