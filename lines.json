@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-18",
- "updated": "2026-12-18T17:30:22.332Z",
+ "updated": "2026-12-18T18:05:08.202Z",
  "games": [
   {
    "time": "1:00 PM ET",
@@ -907,7 +907,7 @@
         {
          "n": "Tye Kartye",
          "pos": "W",
-         "pp": ""
+         "pp": "PP2"
         },
         {
          "n": "J.T. Miller",
@@ -940,17 +940,17 @@
        "label": "Line 4",
        "players": [
         {
+         "n": "Matt Rempe",
+         "pos": "W",
+         "pp": ""
+        },
+        {
          "n": "Noah Laba",
          "pos": "C",
          "pp": ""
         },
         {
          "n": "Taylor Raddysh",
-         "pos": "W",
-         "pp": "PP2"
-        },
-        {
-         "n": "Anton Blidh",
          "pos": "W",
          "pp": ""
         }
@@ -977,7 +977,7 @@
         {
          "n": "Sean Durzi",
          "pos": "D",
-         "pp": ""
+         "pp": "PP2"
         },
         {
          "n": "Matthew Robertson",
@@ -987,7 +987,7 @@
         {
          "n": "Scott Morrow",
          "pos": "D",
-         "pp": "PP2"
+         "pp": ""
         }
        ]
       }
@@ -1174,14 +1174,14 @@
          "pp": "PP2"
         },
         {
+         "n": "Peyton Krebs",
+         "pos": "W",
+         "pp": ""
+        },
+        {
          "n": "Josh Norris",
          "pos": "C",
          "pp": "PP2"
-        },
-        {
-         "n": "Justin Danforth",
-         "pos": "C",
-         "pp": ""
         }
        ]
       },
