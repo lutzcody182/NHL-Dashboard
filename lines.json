@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-18",
- "updated": "2026-12-18T13:00:24.594Z",
+ "updated": "2026-12-18T15:30:31.025Z",
  "games": [
   {
    "time": "1:00 PM ET",
@@ -44,7 +44,7 @@
         {
          "n": "Oliver Moore",
          "pos": "W",
-         "pp": "PP2"
+         "pp": ""
         },
         {
          "n": "Frank Nazar",
@@ -57,14 +57,14 @@
        "label": "Line 3",
        "players": [
         {
-         "n": "Dillon Boucher",
+         "n": "Jordan Greenway",
          "pos": "W",
          "pp": ""
         },
         {
-         "n": "Jordan Greenway",
+         "n": "Teuvo Teravainen",
          "pos": "W",
-         "pp": ""
+         "pp": "PP2"
         },
         {
          "n": "Ryan Greene",
@@ -104,7 +104,7 @@
         {
          "n": "Sam Rinzel",
          "pos": "D",
-         "pp": "PP2"
+         "pp": "PP1"
         },
         {
          "n": "Ian Cole",
@@ -112,17 +112,17 @@
          "pp": ""
         },
         {
-         "n": "Bowen Byram",
-         "pos": "D",
-         "pp": "PP1"
-        },
-        {
-         "n": "Artyom Levshunov",
+         "n": "Wyatt Kaiser",
          "pos": "D",
          "pp": ""
         },
         {
-         "n": "Wyatt Kaiser",
+         "n": "Artyom Levshunov",
+         "pos": "D",
+         "pp": "PP2"
+        },
+        {
+         "n": "Ethan Del Mastro",
          "pos": "D",
          "pp": ""
         }
