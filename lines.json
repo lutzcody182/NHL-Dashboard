@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-18",
- "updated": "2026-12-18T18:35:27.025Z",
+ "updated": "2026-12-18T19:30:27.847Z",
  "games": [
   {
    "time": "1:00 PM ET",
@@ -1297,11 +1297,6 @@
        "label": "Line 3",
        "players": [
         {
-         "n": "Jeff Malott",
-         "pos": "W",
-         "pp": ""
-        },
-        {
          "n": "Ryan Poehling",
          "pos": "C",
          "pp": "PP2"
@@ -1310,12 +1305,22 @@
          "n": "Judd Caulfield",
          "pos": "W",
          "pp": "PP2"
+        },
+        {
+         "n": "A.J. Greer",
+         "pos": "W",
+         "pp": ""
         }
        ]
       },
       {
        "label": "Line 4",
        "players": [
+        {
+         "n": "Nico Myatovic",
+         "pos": "W",
+         "pp": ""
+        },
         {
          "n": "Sam Colangelo",
          "pos": "W",
@@ -1324,11 +1329,6 @@
         {
          "n": "Nikita Nesterenko",
          "pos": "C",
-         "pp": ""
-        },
-        {
-         "n": "A.J. Greer",
-         "pos": "W",
          "pp": ""
         }
        ]
@@ -1797,7 +1797,7 @@
         {
          "n": "Ondrej Palat",
          "pos": "W",
-         "pp": "PP2"
+         "pp": ""
         },
         {
          "n": "Jean-Gabriel Pageau",
@@ -1847,7 +1847,7 @@
         {
          "n": "Matthew Kessel",
          "pos": "D",
-         "pp": ""
+         "pp": "PP2"
         },
         {
          "n": "Ben Hutton",
