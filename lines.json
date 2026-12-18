@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-18",
- "updated": "2026-12-18T20:05:15.691Z",
+ "updated": "2026-12-18T21:04:48.452Z",
  "games": [
   {
    "time": "1:00 PM ET",
@@ -1672,14 +1672,14 @@
          "pp": "PP2"
         },
         {
-         "n": "Parker Kelly",
-         "pos": "W",
-         "pp": ""
-        },
-        {
          "n": "Fedor Svechkov",
          "pos": "C",
          "pp": ""
+        },
+        {
+         "n": "Nicolas Roy",
+         "pos": "C",
+         "pp": "PP1"
         }
        ]
       },
@@ -1687,14 +1687,14 @@
        "label": "Line 4",
        "players": [
         {
-         "n": "Zachary L'Heureux",
+         "n": "Parker Kelly",
          "pos": "W",
          "pp": ""
         },
         {
-         "n": "Nicolas Roy",
-         "pos": "C",
-         "pp": "PP1"
+         "n": "Zachary L'Heureux",
+         "pos": "W",
+         "pp": ""
         }
        ]
       },
@@ -1722,12 +1722,12 @@
          "pp": "PP2"
         },
         {
-         "n": "Brent Burns",
+         "n": "Mike Reilly",
          "pos": "D",
          "pp": ""
         },
         {
-         "n": "Noah Juulsen",
+         "n": "Brent Burns",
          "pos": "D",
          "pp": ""
         }
