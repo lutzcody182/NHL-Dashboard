@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-17",
- "updated": "2026-12-17T23:35:05.768Z",
+ "updated": "2026-12-18T00:04:58.817Z",
  "games": [
   {
    "time": "7:00 PM ET",
@@ -138,11 +138,6 @@
        "label": "Line 1",
        "players": [
         {
-         "n": "Alex Tuch",
-         "pos": "W",
-         "pp": "PP1"
-        },
-        {
          "n": "Aliaksei Protas",
          "pos": "W",
          "pp": ""
@@ -151,6 +146,11 @@
          "n": "Pierre-Luc Dubois",
          "pos": "C",
          "pp": "PP1"
+        },
+        {
+         "n": "Jordan Kyrou",
+         "pos": "W",
+         "pp": "PP2"
         }
        ]
       },
@@ -163,9 +163,9 @@
          "pp": "PP1"
         },
         {
-         "n": "Tom Wilson",
+         "n": "Alex Tuch",
          "pos": "W",
-         "pp": "PP2"
+         "pp": "PP1"
         },
         {
          "n": "Ryan Leonard",
@@ -208,7 +208,7 @@
          "pp": ""
         },
         {
-         "n": "Jordan Kyrou",
+         "n": "Tom Wilson",
          "pos": "W",
          "pp": "PP2"
         }
@@ -387,9 +387,49 @@
        "label": "Line 1",
        "players": [
         {
+         "n": "Charlie Coyle",
+         "pos": "C",
+         "pp": "PP1"
+        },
+        {
          "n": "Matthew Knies",
          "pos": "W",
          "pp": "PP1"
+        },
+        {
+         "n": "Adam Fantilli",
+         "pos": "C",
+         "pp": "PP2"
+        }
+       ]
+      },
+      {
+       "label": "Line 2",
+       "players": [
+        {
+         "n": "Valeri Nichushkin",
+         "pos": "W",
+         "pp": "PP2"
+        },
+        {
+         "n": "Sean Monahan",
+         "pos": "W",
+         "pp": "PP2"
+        },
+        {
+         "n": "Dmitri Voronkov",
+         "pos": "W",
+         "pp": ""
+        }
+       ]
+      },
+      {
+       "label": "Line 3",
+       "players": [
+        {
+         "n": "Cole Sillinger",
+         "pos": "W",
+         "pp": ""
         },
         {
          "n": "Kent Johnson",
@@ -400,46 +440,6 @@
          "n": "Luca Del Bel Belluz",
          "pos": "C",
          "pp": "PP1"
-        }
-       ]
-      },
-      {
-       "label": "Line 2",
-       "players": [
-        {
-         "n": "Dmitri Voronkov",
-         "pos": "W",
-         "pp": ""
-        },
-        {
-         "n": "Cole Sillinger",
-         "pos": "W",
-         "pp": ""
-        },
-        {
-         "n": "Adam Fantilli",
-         "pos": "C",
-         "pp": "PP2"
-        }
-       ]
-      },
-      {
-       "label": "Line 3",
-       "players": [
-        {
-         "n": "Valeri Nichushkin",
-         "pos": "W",
-         "pp": "PP2"
-        },
-        {
-         "n": "Charlie Coyle",
-         "pos": "C",
-         "pp": "PP1"
-        },
-        {
-         "n": "Sean Monahan",
-         "pos": "W",
-         "pp": "PP2"
         }
        ]
       },
@@ -636,13 +636,13 @@
        "label": "Line 1",
        "players": [
         {
-         "n": "Brayden Point",
-         "pos": "C",
-         "pp": "PP1"
+         "n": "Gage Goncalves",
+         "pos": "W",
+         "pp": "PP2"
         },
         {
-         "n": "Jake Guentzel",
-         "pos": "W",
+         "n": "Brayden Point",
+         "pos": "C",
          "pp": "PP1"
         },
         {
@@ -656,11 +656,6 @@
        "label": "Line 2",
        "players": [
         {
-         "n": "Gage Goncalves",
-         "pos": "W",
-         "pp": "PP2"
-        },
-        {
          "n": "Sam O'Reilly",
          "pos": "C",
          "pp": "PP1"
@@ -669,6 +664,11 @@
          "n": "Anthony Cirelli",
          "pos": "W",
          "pp": "PP2"
+        },
+        {
+         "n": "Jake Guentzel",
+         "pos": "W",
+         "pp": "PP1"
         }
        ]
       },
@@ -681,11 +681,6 @@
          "pp": ""
         },
         {
-         "n": "Yanni Gourde",
-         "pos": "W",
-         "pp": "PP2"
-        },
-        {
          "n": "Ilya Mikheyev",
          "pos": "W",
          "pp": ""
@@ -695,6 +690,11 @@
       {
        "label": "Line 4",
        "players": [
+        {
+         "n": "Yanni Gourde",
+         "pos": "W",
+         "pp": "PP2"
+        },
         {
          "n": "Scott Sabourin",
          "pos": "W",
@@ -727,6 +727,11 @@
         },
         {
          "n": "Erik Cernak",
+         "pos": "D",
+         "pp": ""
+        },
+        {
+         "n": "Max Crozier",
          "pos": "D",
          "pp": ""
         },
