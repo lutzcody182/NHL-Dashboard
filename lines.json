@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-17",
- "updated": "2026-12-18T00:04:58.817Z",
+ "updated": "2026-12-18T00:30:23.565Z",
  "games": [
   {
    "time": "7:00 PM ET",
@@ -1252,12 +1252,12 @@
        "label": "Line 1",
        "players": [
         {
-         "n": "Easton Cowan",
+         "n": "Kirill Marchenko",
          "pos": "W",
-         "pp": "PP2"
+         "pp": "PP1"
         },
         {
-         "n": "Jack Roslovic",
+         "n": "Easton Cowan",
          "pos": "W",
          "pp": "PP2"
         },
@@ -1272,12 +1272,12 @@
        "label": "Line 2",
        "players": [
         {
-         "n": "Nick Paul",
+         "n": "Gavin McKenna",
          "pos": "W",
-         "pp": "PP2"
+         "pp": "PP1"
         },
         {
-         "n": "William Nylander",
+         "n": "Jack Roslovic",
          "pos": "W",
          "pp": "PP2"
         },
@@ -1297,14 +1297,14 @@
          "pp": ""
         },
         {
-         "n": "Gavin McKenna",
+         "n": "Nick Paul",
          "pos": "W",
-         "pp": "PP1"
+         "pp": "PP2"
         },
         {
-         "n": "Kirill Marchenko",
+         "n": "William Nylander",
          "pos": "W",
-         "pp": "PP1"
+         "pp": "PP2"
         }
        ]
       },
