@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-18",
- "updated": "2026-12-18T17:00:27.655Z",
+ "updated": "2026-12-18T17:30:22.332Z",
  "games": [
   {
    "time": "1:00 PM ET",
@@ -874,7 +874,7 @@
     },
     {
      "team": "New York Rangers",
-     "goalie": "Dylan Garand",
+     "goalie": "Joonas Korpisalo",
      "groups": [
       {
        "label": "Line 1",
@@ -1002,7 +1002,7 @@
    "teams": [
     {
      "team": "Montreal Canadiens",
-     "goalie": "Jacob Fowler",
+     "goalie": "Jakub Dobes",
      "groups": [
       {
        "label": "Line 1",
@@ -1113,7 +1113,7 @@
          "pp": ""
         },
         {
-         "n": "Adam Engstrom",
+         "n": "David Reinbacher",
          "pos": "D",
          "pp": ""
         }
@@ -1123,7 +1123,7 @@
     },
     {
      "team": "Buffalo Sabres",
-     "goalie": "Ukko-Pekka Luukkonen",
+     "goalie": "Colten Ellis",
      "groups": [
       {
        "label": "Line 1",
@@ -1621,7 +1621,7 @@
     },
     {
      "team": "Colorado Avalanche",
-     "goalie": "Mackenzie Blackwood",
+     "goalie": "Scott Wedgewood",
      "groups": [
       {
        "label": "Line 1",
