@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-18",
- "updated": "2026-12-19T00:00:23.136Z",
+ "updated": "2026-12-19T00:35:06.538Z",
  "games": [
   {
    "time": "1:00 PM ET",
@@ -1083,9 +1083,19 @@
        "label": "Defensive Pairs",
        "players": [
         {
+         "n": "Mike Matheson",
+         "pos": "D",
+         "pp": ""
+        },
+        {
          "n": "Noah Dobson",
          "pos": "D",
          "pp": "PP2"
+        },
+        {
+         "n": "David Reinbacher",
+         "pos": "D",
+         "pp": ""
         },
         {
          "n": "Lane Hutson",
@@ -1093,22 +1103,12 @@
          "pp": "PP1"
         },
         {
-         "n": "Mike Matheson",
-         "pos": "D",
-         "pp": ""
-        },
-        {
-         "n": "Alexandre Carrier",
-         "pos": "D",
-         "pp": ""
-        },
-        {
          "n": "Arber Xhekaj",
          "pos": "D",
          "pp": ""
         },
         {
-         "n": "David Reinbacher",
+         "n": "Alexandre Carrier",
          "pos": "D",
          "pp": ""
         }
@@ -1229,7 +1229,7 @@
          "pp": ""
         },
         {
-         "n": "Louis Crevier",
+         "n": "Zach Metsa",
          "pos": "D",
          "pp": ""
         }
