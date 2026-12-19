@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-19",
- "updated": "2026-12-19T20:30:22.160Z",
+ "updated": "2026-12-19T23:00:21.274Z",
  "games": [
   {
    "time": "12:00 PM ET",
@@ -510,13 +510,13 @@
          "pp": "PP1"
         },
         {
-         "n": "Nick Schmaltz",
+         "n": "Yegor Borikov",
          "pos": "W",
-         "pp": "PP1"
+         "pp": ""
         },
         {
-         "n": "Vincent Trocheck",
-         "pos": "C",
+         "n": "Nick Schmaltz",
+         "pos": "W",
          "pp": "PP1"
         }
        ]
@@ -530,14 +530,14 @@
          "pp": "PP1"
         },
         {
-         "n": "Barrett Hayton",
-         "pos": "C",
-         "pp": "PP2"
-        },
-        {
          "n": "Anders Lee",
          "pos": "W",
          "pp": "PP2"
+        },
+        {
+         "n": "Vincent Trocheck",
+         "pos": "C",
+         "pp": "PP1"
         }
        ]
       },
@@ -545,14 +545,14 @@
        "label": "Line 3",
        "players": [
         {
-         "n": "Kailer Yamamoto",
-         "pos": "W",
-         "pp": "PP2"
-        },
-        {
          "n": "Lawson Crouse",
          "pos": "W",
          "pp": ""
+        },
+        {
+         "n": "Barrett Hayton",
+         "pos": "C",
+         "pp": "PP2"
         },
         {
          "n": "Jack McBain",
@@ -565,12 +565,12 @@
        "label": "Line 4",
        "players": [
         {
-         "n": "Liam O'Brien",
+         "n": "Kailer Yamamoto",
          "pos": "W",
-         "pp": ""
+         "pp": "PP2"
         },
         {
-         "n": "Yegor Borikov",
+         "n": "Liam O'Brien",
          "pos": "W",
          "pp": ""
         },
