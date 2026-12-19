@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-19",
- "updated": "2026-12-19T17:00:22.707Z",
+ "updated": "2026-12-19T18:00:25.848Z",
  "games": [
   {
    "time": "12:00 PM ET",
@@ -64,12 +64,12 @@
         {
          "n": "JJ Peterka",
          "pos": "W",
-         "pp": "PP2"
+         "pp": "PP1"
         },
         {
          "n": "Casey Mittelstadt",
          "pos": "W",
-         "pp": "PP1"
+         "pp": "PP2"
         }
        ]
       },
@@ -140,7 +140,7 @@
         {
          "n": "Timo Meier",
          "pos": "W",
-         "pp": "PP1"
+         "pp": "PP2"
         },
         {
          "n": "Jack Hughes",
@@ -185,7 +185,7 @@
         {
          "n": "Jesper Bratt",
          "pos": "W",
-         "pp": "PP2"
+         "pp": "PP1"
         }
        ]
       },
@@ -255,7 +255,7 @@
    "teams": [
     {
      "team": "Calgary Flames",
-     "goalie": "Dustin Wolf",
+     "goalie": "Devin Cooley",
      "groups": [
       {
        "label": "Line 1",
@@ -362,11 +362,6 @@
         },
         {
          "n": "Yan Kuznetsov",
-         "pos": "D",
-         "pp": ""
-        },
-        {
-         "n": "Joel Hanley",
          "pos": "D",
          "pp": ""
         }
@@ -753,7 +748,7 @@
    "teams": [
     {
      "team": "Tampa Bay Lightning",
-     "goalie": "Andrei Vasilevskiy",
+     "goalie": "Dennis Hildeby",
      "groups": [
       {
        "label": "Line 1",
@@ -814,11 +809,6 @@
        "label": "Line 4",
        "players": [
         {
-         "n": "Yanni Gourde",
-         "pos": "C",
-         "pp": ""
-        },
-        {
          "n": "Scott Sabourin",
          "pos": "W",
          "pp": ""
@@ -827,6 +817,11 @@
          "n": "Jeffrey Viel",
          "pos": "W",
          "pp": "PP2"
+        },
+        {
+         "n": "Jakob Pelletier",
+         "pos": "W",
+         "pp": ""
         }
        ]
       },
@@ -1292,7 +1287,7 @@
        "label": "Line 3",
        "players": [
         {
-         "n": "Tyler Seguin",
+         "n": "David Perron",
          "pos": "W",
          "pp": "PP2"
         },
@@ -1840,7 +1835,7 @@
          "pp": "PP2"
         },
         {
-         "n": "David Reinbacher",
+         "n": "Adam Engstrom",
          "pos": "D",
          "pp": ""
         },
