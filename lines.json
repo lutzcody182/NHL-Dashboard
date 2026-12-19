@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-19",
- "updated": "2026-12-19T13:05:09.691Z",
+ "updated": "2026-12-19T13:30:20.730Z",
  "games": [
   {
    "time": "12:00 PM ET",
@@ -18,17 +18,17 @@
        "players": [
         {
          "n": "David Pastrnak",
-         "pos": "",
+         "pos": "W",
          "pp": "PP1"
         },
         {
          "n": "Marat Khusnutdinov",
-         "pos": "",
+         "pos": "W",
          "pp": ""
         },
         {
          "n": "Fraser Minten",
-         "pos": "",
+         "pos": "C",
          "pp": "PP2"
         }
        ]
@@ -38,17 +38,17 @@
        "players": [
         {
          "n": "Morgan Geekie",
-         "pos": "",
+         "pos": "W",
          "pp": "PP1"
         },
         {
          "n": "James Hagens",
-         "pos": "",
+         "pos": "W",
          "pp": "PP2"
         },
         {
          "n": "Pavel Zacha",
-         "pos": "",
+         "pos": "C",
          "pp": "PP1"
         }
        ]
@@ -58,17 +58,17 @@
        "players": [
         {
          "n": "Ivan Ivan",
-         "pos": "",
+         "pos": "C",
          "pp": ""
         },
         {
          "n": "JJ Peterka",
-         "pos": "",
+         "pos": "W",
          "pp": "PP2"
         },
         {
          "n": "Casey Mittelstadt",
-         "pos": "",
+         "pos": "W",
          "pp": "PP1"
         }
        ]
@@ -78,17 +78,17 @@
        "players": [
         {
          "n": "Mark Kastelic",
-         "pos": "",
+         "pos": "W",
          "pp": ""
         },
         {
          "n": "Tanner Jeannot",
-         "pos": "",
+         "pos": "W",
          "pp": ""
         },
         {
          "n": "Matthew Poitras",
-         "pos": "",
+         "pos": "C",
          "pp": ""
         }
        ]
@@ -98,32 +98,32 @@
        "players": [
         {
          "n": "Jonathan Aspirot",
-         "pos": "",
+         "pos": "D",
          "pp": ""
         },
         {
          "n": "Charlie McAvoy",
-         "pos": "",
+         "pos": "D",
          "pp": "PP1"
         },
         {
          "n": "Connor Clifton",
-         "pos": "",
+         "pos": "D",
          "pp": ""
         },
         {
          "n": "Frederic Brunet",
-         "pos": "",
+         "pos": "D",
          "pp": "PP2"
         },
         {
          "n": "Mason Lohrei",
-         "pos": "",
+         "pos": "D",
          "pp": "PP2"
         },
         {
          "n": "Jordan Harris",
-         "pos": "",
+         "pos": "D",
          "pp": ""
         }
        ]
@@ -139,17 +139,17 @@
        "players": [
         {
          "n": "Connor Brown",
-         "pos": "",
+         "pos": "W",
          "pp": "PP1"
         },
         {
          "n": "Timo Meier",
-         "pos": "",
+         "pos": "W",
          "pp": "PP1"
         },
         {
          "n": "Jack Hughes",
-         "pos": "",
+         "pos": "C",
          "pp": "PP1"
         }
        ]
@@ -159,17 +159,17 @@
        "players": [
         {
          "n": "Luke Evangelista",
-         "pos": "",
+         "pos": "W",
          "pp": "PP2"
         },
         {
          "n": "Nico Hischier",
-         "pos": "",
+         "pos": "C",
          "pp": "PP1"
         },
         {
          "n": "Arseny Gritsyuk",
-         "pos": "",
+         "pos": "W",
          "pp": "PP2"
         }
        ]
@@ -179,17 +179,17 @@
        "players": [
         {
          "n": "Anthony Mantha",
-         "pos": "",
+         "pos": "W",
          "pp": "PP2"
         },
         {
          "n": "Evan Rodrigues",
-         "pos": "",
+         "pos": "C",
          "pp": ""
         },
         {
          "n": "Jesper Bratt",
-         "pos": "",
+         "pos": "W",
          "pp": "PP2"
         }
        ]
@@ -199,17 +199,17 @@
        "players": [
         {
          "n": "Amadeus Lombardi",
-         "pos": "",
+         "pos": "C",
          "pp": ""
         },
         {
          "n": "Jesper Boqvist",
-         "pos": "",
+         "pos": "W",
          "pp": ""
         },
         {
          "n": "Lenni Hameenaho",
-         "pos": "",
+         "pos": "W",
          "pp": ""
         }
        ]
@@ -219,12 +219,12 @@
        "players": [
         {
          "n": "Luke Hughes",
-         "pos": "",
+         "pos": "D",
          "pp": "PP1"
         },
         {
          "n": "Jonas Siegenthaler",
-         "pos": "",
+         "pos": "D",
          "pp": ""
         },
         {
@@ -234,17 +234,17 @@
         },
         {
          "n": "Dougie Hamilton",
-         "pos": "",
+         "pos": "D",
          "pp": "PP2"
         },
         {
          "n": "Declan Chisholm",
-         "pos": "",
+         "pos": "D",
          "pp": ""
         },
         {
          "n": "Brenden Dillon",
-         "pos": "",
+         "pos": "D",
          "pp": ""
         }
        ]
@@ -267,17 +267,17 @@
        "players": [
         {
          "n": "Morgan Frost",
-         "pos": "",
+         "pos": "C",
          "pp": "PP1"
         },
         {
          "n": "Matt Coronato",
-         "pos": "",
+         "pos": "W",
          "pp": "PP1"
         },
         {
          "n": "Joel Farabee",
-         "pos": "",
+         "pos": "W",
          "pp": "PP1"
         }
        ]
@@ -287,17 +287,17 @@
        "players": [
         {
          "n": "Matvei Gridin",
-         "pos": "",
+         "pos": "W",
          "pp": "PP1"
         },
         {
          "n": "Martin Pospisil",
-         "pos": "",
+         "pos": "C",
          "pp": ""
         },
         {
          "n": "Jonathan Huberdeau",
-         "pos": "",
+         "pos": "W",
          "pp": "PP2"
         }
        ]
@@ -307,17 +307,17 @@
        "players": [
         {
          "n": "Mikael Backlund",
-         "pos": "",
+         "pos": "C",
          "pp": ""
         },
         {
          "n": "Yegor Sharangovich",
-         "pos": "",
+         "pos": "W",
          "pp": "PP2"
         },
         {
          "n": "Ryan Strome",
-         "pos": "",
+         "pos": "W",
          "pp": "PP2"
         }
        ]
@@ -327,17 +327,17 @@
        "players": [
         {
          "n": "Aydar Suniev",
-         "pos": "",
+         "pos": "W",
          "pp": "PP2"
         },
         {
          "n": "Adam Klapka",
-         "pos": "",
+         "pos": "W",
          "pp": ""
         },
         {
          "n": "Jonathan Castagna",
-         "pos": "",
+         "pos": "C",
          "pp": ""
         }
        ]
@@ -347,32 +347,32 @@
        "players": [
         {
          "n": "Zach Whitecloud",
-         "pos": "",
+         "pos": "D",
          "pp": ""
         },
         {
          "n": "Jacob Middleton",
-         "pos": "",
+         "pos": "D",
          "pp": ""
         },
         {
          "n": "Simon Nemec",
-         "pos": "",
+         "pos": "D",
          "pp": "PP1"
         },
         {
          "n": "Andreas Englund",
-         "pos": "",
+         "pos": "D",
          "pp": ""
         },
         {
          "n": "Yan Kuznetsov",
-         "pos": "",
+         "pos": "D",
          "pp": ""
         },
         {
          "n": "Joel Hanley",
-         "pos": "",
+         "pos": "D",
          "pp": ""
         }
        ]
@@ -388,17 +388,17 @@
        "players": [
         {
          "n": "Aleksander Barkov",
-         "pos": "",
+         "pos": "C",
          "pp": "PP1"
         },
         {
          "n": "Carter Verhaeghe",
-         "pos": "",
+         "pos": "W",
          "pp": "PP1"
         },
         {
          "n": "Sam Reinhart",
-         "pos": "",
+         "pos": "W",
          "pp": "PP1"
         }
        ]
@@ -408,17 +408,17 @@
        "players": [
         {
          "n": "Sandis Vilmanis",
-         "pos": "",
+         "pos": "W",
          "pp": ""
         },
         {
          "n": "Brady Tkachuk",
-         "pos": "",
+         "pos": "W",
          "pp": "PP1"
         },
         {
          "n": "Sam Bennett",
-         "pos": "",
+         "pos": "C",
          "pp": "PP2"
         }
        ]
@@ -428,17 +428,17 @@
        "players": [
         {
          "n": "Anton Lundell",
-         "pos": "",
+         "pos": "C",
          "pp": "PP2"
         },
         {
          "n": "Eetu Luostarinen",
-         "pos": "",
+         "pos": "W",
          "pp": ""
         },
         {
          "n": "Brad Marchand",
-         "pos": "",
+         "pos": "W",
          "pp": "PP2"
         }
        ]
@@ -448,17 +448,17 @@
        "players": [
         {
          "n": "Lars Eller",
-         "pos": "",
+         "pos": "C",
          "pp": ""
         },
         {
          "n": "Garnet Hathaway",
-         "pos": "",
+         "pos": "W",
          "pp": ""
         },
         {
          "n": "Bokondji Imama",
-         "pos": "",
+         "pos": "W",
          "pp": ""
         }
        ]
@@ -468,32 +468,32 @@
        "players": [
         {
          "n": "Aaron Ekblad",
-         "pos": "",
+         "pos": "D",
          "pp": "PP2"
         },
         {
          "n": "Gustav Forsling",
-         "pos": "",
+         "pos": "D",
          "pp": ""
         },
         {
          "n": "Seth Jones",
-         "pos": "",
+         "pos": "D",
          "pp": "PP1"
         },
         {
          "n": "Niko Mikkola",
-         "pos": "",
+         "pos": "D",
          "pp": ""
         },
         {
          "n": "Uvis Balinskis",
-         "pos": "",
+         "pos": "D",
          "pp": "PP2"
         },
         {
          "n": "Dmitry Kulikov",
-         "pos": "",
+         "pos": "D",
          "pp": ""
         }
        ]
@@ -516,17 +516,17 @@
        "players": [
         {
          "n": "Clayton Keller",
-         "pos": "",
+         "pos": "W",
          "pp": "PP1"
         },
         {
          "n": "Nick Schmaltz",
-         "pos": "",
+         "pos": "W",
          "pp": "PP1"
         },
         {
          "n": "Vincent Trocheck",
-         "pos": "",
+         "pos": "C",
          "pp": "PP2"
         }
        ]
@@ -536,17 +536,17 @@
        "players": [
         {
          "n": "Dylan Guenther",
-         "pos": "",
+         "pos": "W",
          "pp": "PP1"
         },
         {
          "n": "Anders Lee",
-         "pos": "",
+         "pos": "W",
          "pp": "PP2"
         },
         {
          "n": "Logan Cooley",
-         "pos": "",
+         "pos": "C",
          "pp": "PP1"
         }
        ]
@@ -556,17 +556,17 @@
        "players": [
         {
          "n": "Lawson Crouse",
-         "pos": "",
+         "pos": "W",
          "pp": ""
         },
         {
          "n": "Barrett Hayton",
-         "pos": "",
+         "pos": "C",
          "pp": "PP2"
         },
         {
          "n": "Jack McBain",
-         "pos": "",
+         "pos": "W",
          "pp": ""
         }
        ]
@@ -576,17 +576,17 @@
        "players": [
         {
          "n": "Kailer Yamamoto",
-         "pos": "",
+         "pos": "W",
          "pp": "PP2"
         },
         {
          "n": "Yegor Borikov",
-         "pos": "",
+         "pos": "W",
          "pp": ""
         },
         {
          "n": "Kevin Stenlund",
-         "pos": "",
+         "pos": "C",
          "pp": ""
         }
        ]
@@ -596,32 +596,32 @@
        "players": [
         {
          "n": "Mikhail Sergachev",
-         "pos": "",
+         "pos": "D",
          "pp": "PP1"
         },
         {
          "n": "Andrew Peeke",
-         "pos": "",
+         "pos": "D",
          "pp": ""
         },
         {
          "n": "Dmitri Simashev",
-         "pos": "",
+         "pos": "D",
          "pp": "PP2"
         },
         {
          "n": "MacKenzie Weegar",
-         "pos": "",
+         "pos": "D",
          "pp": ""
         },
         {
          "n": "John Marino",
-         "pos": "",
+         "pos": "D",
          "pp": ""
         },
         {
          "n": "Nate Schmidt",
-         "pos": "",
+         "pos": "D",
          "pp": ""
         }
        ]
@@ -637,17 +637,17 @@
        "players": [
         {
          "n": "Connor McDavid",
-         "pos": "",
+         "pos": "C",
          "pp": "PP1"
         },
         {
          "n": "Vasily Podkolzin",
-         "pos": "",
+         "pos": "W",
          "pp": "PP2"
         },
         {
          "n": "Leon Draisaitl",
-         "pos": "",
+         "pos": "W",
          "pp": "PP1"
         }
        ]
@@ -657,17 +657,17 @@
        "players": [
         {
          "n": "Colton Dach",
-         "pos": "",
+         "pos": "W",
          "pp": "PP2"
         },
         {
          "n": "Ryan Nugent-Hopkins",
-         "pos": "",
+         "pos": "C",
          "pp": "PP1"
         },
         {
          "n": "Kasperi Kapanen",
-         "pos": "",
+         "pos": "W",
          "pp": "PP2"
         }
        ]
@@ -677,17 +677,17 @@
        "players": [
         {
          "n": "Jason Dickinson",
-         "pos": "",
+         "pos": "C",
          "pp": ""
         },
         {
          "n": "Alex Formenton",
-         "pos": "",
+         "pos": "W",
          "pp": ""
         },
         {
          "n": "Mathieu Joseph",
-         "pos": "",
+         "pos": "W",
          "pp": ""
         }
        ]
@@ -697,17 +697,17 @@
        "players": [
         {
          "n": "Justin Brazeau",
-         "pos": "",
+         "pos": "W",
          "pp": "PP1"
         },
         {
          "n": "Matt Savoie",
-         "pos": "",
+         "pos": "W",
          "pp": "PP2"
         },
         {
          "n": "Owen Michaels",
-         "pos": "",
+         "pos": "C",
          "pp": ""
         }
        ]
@@ -717,32 +717,32 @@
        "players": [
         {
          "n": "Mattias Ekholm",
-         "pos": "",
+         "pos": "D",
          "pp": ""
         },
         {
          "n": "Evan Bouchard",
-         "pos": "",
+         "pos": "D",
          "pp": "PP1"
         },
         {
          "n": "Ryan Shea",
-         "pos": "",
+         "pos": "D",
          "pp": "PP2"
         },
         {
          "n": "Connor Murphy",
-         "pos": "",
+         "pos": "D",
          "pp": ""
         },
         {
          "n": "Ty Emberson",
-         "pos": "",
+         "pos": "D",
          "pp": ""
         },
         {
          "n": "Jake Walman",
-         "pos": "",
+         "pos": "D",
          "pp": ""
         }
        ]
@@ -765,17 +765,17 @@
        "players": [
         {
          "n": "Gage Goncalves",
-         "pos": "",
+         "pos": "W",
          "pp": "PP2"
         },
         {
          "n": "Brayden Point",
-         "pos": "",
+         "pos": "C",
          "pp": "PP1"
         },
         {
          "n": "Nikita Kucherov",
-         "pos": "",
+         "pos": "W",
          "pp": "PP1"
         }
        ]
@@ -785,17 +785,17 @@
        "players": [
         {
          "n": "Sam O'Reilly",
-         "pos": "",
+         "pos": "C",
          "pp": "PP1"
         },
         {
          "n": "Anthony Cirelli",
-         "pos": "",
+         "pos": "W",
          "pp": "PP2"
         },
         {
          "n": "Jake Guentzel",
-         "pos": "",
+         "pos": "W",
          "pp": "PP1"
         }
        ]
@@ -805,12 +805,12 @@
        "players": [
         {
          "n": "Zemgus Girgensons",
-         "pos": "",
+         "pos": "C",
          "pp": ""
         },
         {
          "n": "Ilya Mikheyev",
-         "pos": "",
+         "pos": "W",
          "pp": "PP2"
         }
        ]
@@ -820,17 +820,17 @@
        "players": [
         {
          "n": "Yanni Gourde",
-         "pos": "",
+         "pos": "C",
          "pp": ""
         },
         {
          "n": "Scott Sabourin",
-         "pos": "",
+         "pos": "W",
          "pp": ""
         },
         {
          "n": "Jeffrey Viel",
-         "pos": "",
+         "pos": "W",
          "pp": "PP2"
         }
        ]
@@ -840,37 +840,37 @@
        "players": [
         {
          "n": "John Carlson",
-         "pos": "",
+         "pos": "D",
          "pp": "PP1"
         },
         {
          "n": "Charle-Edouard D'Astous",
-         "pos": "",
+         "pos": "D",
          "pp": "PP2"
         },
         {
          "n": "Ryan McDonagh",
-         "pos": "",
+         "pos": "D",
          "pp": ""
         },
         {
          "n": "Erik Cernak",
-         "pos": "",
+         "pos": "D",
          "pp": ""
         },
         {
          "n": "Max Crozier",
-         "pos": "",
+         "pos": "D",
          "pp": ""
         },
         {
          "n": "J.J. Moser",
-         "pos": "",
+         "pos": "D",
          "pp": ""
         },
         {
          "n": "Victor Hedman",
-         "pos": "",
+         "pos": "D",
          "pp": ""
         }
        ]
@@ -886,17 +886,17 @@
        "players": [
         {
          "n": "Kirill Marchenko",
-         "pos": "",
+         "pos": "W",
          "pp": "PP1"
         },
         {
          "n": "Easton Cowan",
-         "pos": "",
+         "pos": "W",
          "pp": "PP2"
         },
         {
          "n": "Auston Matthews",
-         "pos": "",
+         "pos": "C",
          "pp": "PP1"
         }
        ]
@@ -906,17 +906,17 @@
        "players": [
         {
          "n": "Gavin McKenna",
-         "pos": "",
+         "pos": "W",
          "pp": "PP1"
         },
         {
          "n": "Jack Roslovic",
-         "pos": "",
+         "pos": "W",
          "pp": "PP2"
         },
         {
          "n": "John Tavares",
-         "pos": "",
+         "pos": "C",
          "pp": "PP1"
         }
        ]
@@ -926,17 +926,17 @@
        "players": [
         {
          "n": "Colton Sissons",
-         "pos": "",
+         "pos": "C",
          "pp": ""
         },
         {
          "n": "Nick Paul",
-         "pos": "",
+         "pos": "W",
          "pp": "PP2"
         },
         {
          "n": "William Nylander",
-         "pos": "",
+         "pos": "W",
          "pp": "PP2"
         }
        ]
@@ -946,17 +946,17 @@
        "players": [
         {
          "n": "Brandon Duhaime",
-         "pos": "",
+         "pos": "W",
          "pp": ""
         },
         {
          "n": "Teddy Blueger",
-         "pos": "",
+         "pos": "C",
          "pp": ""
         },
         {
          "n": "Dakota Joshua",
-         "pos": "",
+         "pos": "W",
          "pp": ""
         }
        ]
@@ -966,32 +966,32 @@
        "players": [
         {
          "n": "Jake McCabe",
-         "pos": "",
+         "pos": "D",
          "pp": ""
         },
         {
          "n": "Darren Raddysh",
-         "pos": "",
+         "pos": "D",
          "pp": "PP1"
         },
         {
          "n": "Troy Stecher",
-         "pos": "",
+         "pos": "D",
          "pp": ""
         },
         {
          "n": "Morgan Rielly",
-         "pos": "",
+         "pos": "D",
          "pp": "PP2"
         },
         {
          "n": "Ben Danford",
-         "pos": "",
+         "pos": "D",
          "pp": ""
         },
         {
          "n": "Oliver Ekman-Larsson",
-         "pos": "",
+         "pos": "D",
          "pp": ""
         }
        ]
@@ -1014,17 +1014,17 @@
        "players": [
         {
          "n": "Jake Neighbours",
-         "pos": "",
+         "pos": "W",
          "pp": "PP1"
         },
         {
          "n": "Robert Thomas",
-         "pos": "",
+         "pos": "C",
          "pp": "PP1"
         },
         {
          "n": "Jimmy Snuggerud",
-         "pos": "",
+         "pos": "W",
          "pp": "PP1"
         }
        ]
@@ -1034,17 +1034,17 @@
        "players": [
         {
          "n": "Mason McTavish",
-         "pos": "",
+         "pos": "C",
          "pp": "PP2"
         },
         {
          "n": "Jonatan Berggren",
-         "pos": "",
+         "pos": "W",
          "pp": ""
         },
         {
          "n": "Connor McMichael",
-         "pos": "",
+         "pos": "W",
          "pp": "PP2"
         }
        ]
@@ -1054,17 +1054,17 @@
        "players": [
         {
          "n": "Dylan Holloway",
-         "pos": "",
+         "pos": "C",
          "pp": "PP2"
         },
         {
          "n": "Aleksanteri Kaskimaki",
-         "pos": "",
+         "pos": "W",
          "pp": ""
         },
         {
          "n": "Pavel Buchnevich",
-         "pos": "",
+         "pos": "W",
          "pp": "PP1"
         }
        ]
@@ -1074,17 +1074,17 @@
        "players": [
         {
          "n": "Ross Johnston",
-         "pos": "",
+         "pos": "W",
          "pp": ""
         },
         {
          "n": "Pius Suter",
-         "pos": "",
+         "pos": "C",
          "pp": ""
         },
         {
          "n": "Alexey Toropchenko",
-         "pos": "",
+         "pos": "W",
          "pp": ""
         }
        ]
@@ -1094,27 +1094,27 @@
        "players": [
         {
          "n": "Colton Parayko",
-         "pos": "",
+         "pos": "D",
          "pp": ""
         },
         {
          "n": "Philip Broberg",
-         "pos": "",
+         "pos": "D",
          "pp": "PP1"
         },
         {
          "n": "Cam Fowler",
-         "pos": "",
+         "pos": "D",
          "pp": ""
         },
         {
          "n": "Brandon Carlo",
-         "pos": "",
+         "pos": "D",
          "pp": ""
         },
         {
          "n": "Justin Barron",
-         "pos": "",
+         "pos": "D",
          "pp": "PP2"
         }
        ]
@@ -1130,17 +1130,17 @@
        "players": [
         {
          "n": "Aliaksei Protas",
-         "pos": "",
+         "pos": "W",
          "pp": ""
         },
         {
          "n": "Pierre-Luc Dubois",
-         "pos": "",
+         "pos": "C",
          "pp": "PP1"
         },
         {
          "n": "Jordan Kyrou",
-         "pos": "",
+         "pos": "W",
          "pp": "PP2"
         }
        ]
@@ -1150,17 +1150,17 @@
        "players": [
         {
          "n": "Ilya Protas",
-         "pos": "",
+         "pos": "C",
          "pp": "PP1"
         },
         {
          "n": "Alex Tuch",
-         "pos": "",
+         "pos": "W",
          "pp": "PP1"
         },
         {
          "n": "Ryan Leonard",
-         "pos": "",
+         "pos": "W",
          "pp": "PP1"
         }
        ]
@@ -1170,17 +1170,17 @@
        "players": [
         {
          "n": "Dylan Strome",
-         "pos": "",
+         "pos": "C",
          "pp": "PP2"
         },
         {
          "n": "Anthony Beauvillier",
-         "pos": "",
+         "pos": "W",
          "pp": ""
         },
         {
          "n": "Alex Ovechkin",
-         "pos": "",
+         "pos": "W",
          "pp": "PP2"
         }
        ]
@@ -1190,17 +1190,17 @@
        "players": [
         {
          "n": "Ethen Frank",
-         "pos": "",
+         "pos": "W",
          "pp": ""
         },
         {
          "n": "Justin Sourdif",
-         "pos": "",
+         "pos": "C",
          "pp": ""
         },
         {
          "n": "Tom Wilson",
-         "pos": "",
+         "pos": "W",
          "pp": "PP2"
         }
        ]
@@ -1210,32 +1210,32 @@
        "players": [
         {
          "n": "Rasmus Sandin",
-         "pos": "",
+         "pos": "D",
          "pp": "PP2"
         },
         {
          "n": "Matt Roy",
-         "pos": "",
+         "pos": "D",
          "pp": ""
         },
         {
          "n": "Martin Fehervary",
-         "pos": "",
+         "pos": "D",
          "pp": ""
         },
         {
          "n": "Vincent Desharnais",
-         "pos": "",
+         "pos": "D",
          "pp": ""
         },
         {
          "n": "Cole Hutson",
-         "pos": "",
+         "pos": "D",
          "pp": "PP1"
         },
         {
          "n": "Timothy Liljegren",
-         "pos": "",
+         "pos": "D",
          "pp": ""
         }
        ]
@@ -1258,17 +1258,17 @@
        "players": [
         {
          "n": "Justin Hryckowian",
-         "pos": "",
+         "pos": "W",
          "pp": "PP2"
         },
         {
          "n": "Wyatt Johnston",
-         "pos": "",
+         "pos": "C",
          "pp": "PP1"
         },
         {
          "n": "Mikko Rantanen",
-         "pos": "",
+         "pos": "W",
          "pp": "PP1"
         }
        ]
@@ -1278,17 +1278,17 @@
        "players": [
         {
          "n": "Arttu Hyry",
-         "pos": "",
+         "pos": "W",
          "pp": ""
         },
         {
          "n": "Roope Hintz",
-         "pos": "",
+         "pos": "C",
          "pp": "PP1"
         },
         {
          "n": "Jason Robertson",
-         "pos": "",
+         "pos": "W",
          "pp": "PP1"
         }
        ]
@@ -1298,17 +1298,17 @@
        "players": [
         {
          "n": "Tyler Seguin",
-         "pos": "",
+         "pos": "W",
          "pp": "PP2"
         },
         {
          "n": "Sam Steel",
-         "pos": "",
+         "pos": "C",
          "pp": ""
         },
         {
          "n": "Jamie Benn",
-         "pos": "",
+         "pos": "W",
          "pp": "PP2"
         }
        ]
@@ -1318,17 +1318,17 @@
        "players": [
         {
          "n": "Joel Kiviranta",
-         "pos": "",
+         "pos": "W",
          "pp": ""
         },
         {
          "n": "Oskar Back",
-         "pos": "",
+         "pos": "C",
          "pp": ""
         },
         {
          "n": "Colin Blackwell",
-         "pos": "",
+         "pos": "W",
          "pp": ""
         }
        ]
@@ -1338,32 +1338,32 @@
        "players": [
         {
          "n": "Esa Lindell",
-         "pos": "",
+         "pos": "D",
          "pp": "PP2"
         },
         {
          "n": "Miro Heiskanen",
-         "pos": "",
+         "pos": "D",
          "pp": "PP1"
         },
         {
          "n": "Nils Lundkvist",
-         "pos": "",
+         "pos": "D",
          "pp": ""
         },
         {
          "n": "Thomas Harley",
-         "pos": "",
+         "pos": "D",
          "pp": "PP2"
         },
         {
          "n": "Kyle Capobianco",
-         "pos": "",
+         "pos": "D",
          "pp": ""
         },
         {
          "n": "Kyle Burroughs",
-         "pos": "",
+         "pos": "D",
          "pp": ""
         }
        ]
@@ -1379,17 +1379,17 @@
        "players": [
         {
          "n": "Viggo Bjorck",
-         "pos": "",
+         "pos": "W",
          "pp": "PP2"
         },
         {
          "n": "Mark Scheifele",
-         "pos": "",
+         "pos": "C",
          "pp": "PP1"
         },
         {
          "n": "Kyle Connor",
-         "pos": "",
+         "pos": "W",
          "pp": "PP1"
         }
        ]
@@ -1399,17 +1399,17 @@
        "players": [
         {
          "n": "Cole Perfetti",
-         "pos": "",
+         "pos": "W",
          "pp": "PP1"
         },
         {
          "n": "Morgan Barron",
-         "pos": "",
+         "pos": "C",
          "pp": ""
         },
         {
          "n": "Gabriel Vilardi",
-         "pos": "",
+         "pos": "W",
          "pp": "PP1"
         }
        ]
@@ -1419,17 +1419,17 @@
        "players": [
         {
          "n": "Adam Lowry",
-         "pos": "",
+         "pos": "C",
          "pp": ""
         },
         {
          "n": "Dawson Mercer",
-         "pos": "",
+         "pos": "W",
          "pp": "PP2"
         },
         {
          "n": "Alex Iafallo",
-         "pos": "",
+         "pos": "W",
          "pp": "PP2"
         }
        ]
@@ -1439,17 +1439,17 @@
        "players": [
         {
          "n": "Vladislav Namestnikov",
-         "pos": "",
+         "pos": "C",
          "pp": "PP2"
         },
         {
          "n": "Brayden Yager",
-         "pos": "",
+         "pos": "W",
          "pp": ""
         },
         {
          "n": "Cole Koepke",
-         "pos": "",
+         "pos": "W",
          "pp": ""
         }
        ]
@@ -1459,32 +1459,32 @@
        "players": [
         {
          "n": "Elias Salomonsson",
-         "pos": "",
+         "pos": "D",
          "pp": ""
         },
         {
          "n": "Josh Morrissey",
-         "pos": "",
+         "pos": "D",
          "pp": "PP1"
         },
         {
          "n": "Dylan Samberg",
-         "pos": "",
+         "pos": "D",
          "pp": ""
         },
         {
          "n": "Neal Pionk",
-         "pos": "",
+         "pos": "D",
          "pp": "PP2"
         },
         {
          "n": "Mario Ferraro",
-         "pos": "",
+         "pos": "D",
          "pp": ""
         },
         {
          "n": "Haydn Fleury",
-         "pos": "",
+         "pos": "D",
          "pp": ""
         }
        ]
@@ -1507,17 +1507,17 @@
        "players": [
         {
          "n": "Alex Laferriere",
-         "pos": "",
+         "pos": "C",
          "pp": "PP1"
         },
         {
          "n": "Adrian Kempe",
-         "pos": "",
+         "pos": "W",
          "pp": "PP1"
         },
         {
          "n": "Artemi Panarin",
-         "pos": "",
+         "pos": "W",
          "pp": "PP1"
         }
        ]
@@ -1527,17 +1527,17 @@
        "players": [
         {
          "n": "Quinton Byfield",
-         "pos": "",
+         "pos": "C",
          "pp": "PP1"
         },
         {
          "n": "Mats Zuccarello",
-         "pos": "",
+         "pos": "W",
          "pp": "PP2"
         },
         {
          "n": "Kevin Fiala",
-         "pos": "",
+         "pos": "W",
          "pp": "PP2"
         }
        ]
@@ -1547,17 +1547,17 @@
        "players": [
         {
          "n": "Trevor Moore",
-         "pos": "",
+         "pos": "W",
          "pp": ""
         },
         {
          "n": "Joel Armia",
-         "pos": "",
+         "pos": "W",
          "pp": "PP2"
         },
         {
          "n": "Erik Haula",
-         "pos": "",
+         "pos": "C",
          "pp": "PP2"
         }
        ]
@@ -1567,17 +1567,17 @@
        "players": [
         {
          "n": "Alex Turcotte",
-         "pos": "",
+         "pos": "W",
          "pp": ""
         },
         {
          "n": "Scott Laughton",
-         "pos": "",
+         "pos": "C",
          "pp": ""
         },
         {
          "n": "Andre Lee",
-         "pos": "",
+         "pos": "W",
          "pp": ""
         }
        ]
@@ -1587,32 +1587,32 @@
        "players": [
         {
          "n": "Erik Gustafsson",
-         "pos": "",
+         "pos": "D",
          "pp": "PP2"
         },
         {
          "n": "Brandt Clarke",
-         "pos": "",
+         "pos": "D",
          "pp": "PP1"
         },
         {
          "n": "Drew Doughty",
-         "pos": "",
+         "pos": "D",
          "pp": ""
         },
         {
          "n": "Joel Edmundson",
-         "pos": "",
+         "pos": "D",
          "pp": ""
         },
         {
          "n": "Brian Dumoulin",
-         "pos": "",
+         "pos": "D",
          "pp": ""
         },
         {
          "n": "Mikey Anderson",
-         "pos": "",
+         "pos": "D",
          "pp": ""
         }
        ]
@@ -1628,17 +1628,17 @@
        "players": [
         {
          "n": "Charlie Coyle",
-         "pos": "",
+         "pos": "W",
          "pp": "PP1"
         },
         {
          "n": "Matthew Knies",
-         "pos": "",
+         "pos": "W",
          "pp": "PP1"
         },
         {
          "n": "Adam Fantilli",
-         "pos": "",
+         "pos": "C",
          "pp": "PP2"
         }
        ]
@@ -1648,17 +1648,17 @@
        "players": [
         {
          "n": "Valeri Nichushkin",
-         "pos": "",
+         "pos": "W",
          "pp": "PP2"
         },
         {
          "n": "Sean Monahan",
-         "pos": "",
+         "pos": "C",
          "pp": "PP2"
         },
         {
          "n": "Dmitri Voronkov",
-         "pos": "",
+         "pos": "W",
          "pp": ""
         }
        ]
@@ -1668,17 +1668,17 @@
        "players": [
         {
          "n": "Cole Sillinger",
-         "pos": "",
+         "pos": "W",
          "pp": ""
         },
         {
          "n": "Kent Johnson",
-         "pos": "",
+         "pos": "W",
          "pp": "PP1"
         },
         {
          "n": "Luca Del Bel Belluz",
-         "pos": "",
+         "pos": "C",
          "pp": "PP1"
         }
        ]
@@ -1688,17 +1688,17 @@
        "players": [
         {
          "n": "Mikael Pyyhtia",
-         "pos": "",
+         "pos": "W",
          "pp": ""
         },
         {
          "n": "Isac Lundestrom",
-         "pos": "",
+         "pos": "C",
          "pp": ""
         },
         {
          "n": "Jack Williams",
-         "pos": "",
+         "pos": "W",
          "pp": ""
         }
        ]
@@ -1708,32 +1708,32 @@
        "players": [
         {
          "n": "Damon Severson",
-         "pos": "",
+         "pos": "D",
          "pp": "PP2"
         },
         {
          "n": "Zach Werenski",
-         "pos": "",
+         "pos": "D",
          "pp": "PP1"
         },
         {
          "n": "Denton Mateychuk",
-         "pos": "",
+         "pos": "D",
          "pp": ""
         },
         {
          "n": "Ivan Provorov",
-         "pos": "",
+         "pos": "D",
          "pp": "PP2"
         },
         {
          "n": "Jake Christiansen",
-         "pos": "",
+         "pos": "D",
          "pp": ""
         },
         {
          "n": "Dante Fabbro",
-         "pos": "",
+         "pos": "D",
          "pp": ""
         }
        ]
@@ -1756,17 +1756,17 @@
        "players": [
         {
          "n": "Nick Suzuki",
-         "pos": "",
+         "pos": "C",
          "pp": "PP1"
         },
         {
          "n": "Cole Caufield",
-         "pos": "",
+         "pos": "W",
          "pp": "PP1"
         },
         {
          "n": "Juraj Slafkovsky",
-         "pos": "",
+         "pos": "W",
          "pp": "PP1"
         }
        ]
@@ -1776,17 +1776,17 @@
        "players": [
         {
          "n": "Oliver Kapanen",
-         "pos": "",
+         "pos": "W",
          "pp": "PP2"
         },
         {
          "n": "Dylan Larkin",
-         "pos": "",
+         "pos": "C",
          "pp": "PP1"
         },
         {
          "n": "Alex Newhook",
-         "pos": "",
+         "pos": "W",
          "pp": "PP2"
         }
        ]
@@ -1796,17 +1796,17 @@
        "players": [
         {
          "n": "Josh Anderson",
-         "pos": "",
+         "pos": "W",
          "pp": ""
         },
         {
          "n": "Owen Beck",
-         "pos": "",
+         "pos": "W",
          "pp": ""
         },
         {
          "n": "Jake Evans",
-         "pos": "",
+         "pos": "C",
          "pp": ""
         }
        ]
@@ -1816,17 +1816,17 @@
        "players": [
         {
          "n": "Phillip Danault",
-         "pos": "",
+         "pos": "C",
          "pp": ""
         },
         {
          "n": "Zachary Bolduc",
-         "pos": "",
+         "pos": "W",
          "pp": "PP2"
         },
         {
          "n": "Alexandre Texier",
-         "pos": "",
+         "pos": "W",
          "pp": "PP2"
         }
        ]
@@ -1836,32 +1836,32 @@
        "players": [
         {
          "n": "Mike Matheson",
-         "pos": "",
+         "pos": "D",
          "pp": ""
         },
         {
          "n": "Noah Dobson",
-         "pos": "",
+         "pos": "D",
          "pp": "PP2"
         },
         {
          "n": "David Reinbacher",
-         "pos": "",
+         "pos": "D",
          "pp": ""
         },
         {
          "n": "Lane Hutson",
-         "pos": "",
+         "pos": "D",
          "pp": "PP1"
         },
         {
          "n": "Arber Xhekaj",
-         "pos": "",
+         "pos": "D",
          "pp": ""
         },
         {
          "n": "Alexandre Carrier",
-         "pos": "",
+         "pos": "D",
          "pp": ""
         }
        ]
@@ -1877,18 +1877,18 @@
        "players": [
         {
          "n": "Matt Boldy",
-         "pos": "",
+         "pos": "W",
+         "pp": "PP1"
+        },
+        {
+         "n": "Kirill Kaprizov",
+         "pos": "W",
          "pp": "PP1"
         },
         {
          "n": "Joel Eriksson Ek",
-         "pos": "",
+         "pos": "C",
          "pp": "PP1"
-        },
-        {
-         "n": "Blake Coleman",
-         "pos": "",
-         "pp": "PP2"
         }
        ]
       },
@@ -1897,17 +1897,17 @@
        "players": [
         {
          "n": "Maxim Shabanov",
-         "pos": "",
+         "pos": "W",
          "pp": "PP1"
         },
         {
          "n": "Ryan Hartman",
-         "pos": "",
-         "pp": "PP1"
+         "pos": "C",
+         "pp": "PP2"
         },
         {
-         "n": "Bobby Brink",
-         "pos": "",
+         "n": "Blake Coleman",
+         "pos": "W",
          "pp": "PP2"
         }
        ]
@@ -1916,18 +1916,18 @@
        "label": "Line 3",
        "players": [
         {
-         "n": "Marcus Foligno",
-         "pos": "",
-         "pp": ""
+         "n": "Danila Yurov",
+         "pos": "C",
+         "pp": "PP2"
         },
         {
-         "n": "Danila Yurov",
-         "pos": "",
+         "n": "Bobby Brink",
+         "pos": "W",
          "pp": "PP2"
         },
         {
          "n": "Michael McCarron",
-         "pos": "",
+         "pos": "W",
          "pp": ""
         }
        ]
@@ -1936,18 +1936,18 @@
        "label": "Line 4",
        "players": [
         {
+         "n": "Marcus Foligno",
+         "pos": "W",
+         "pp": ""
+        },
+        {
          "n": "Nico Sturm",
-         "pos": "",
+         "pos": "W",
          "pp": ""
         },
         {
          "n": "Nick Foligno",
-         "pos": "",
-         "pp": ""
-        },
-        {
-         "n": "Dylan Gambrell",
-         "pos": "",
+         "pos": "W",
          "pp": ""
         }
        ]
@@ -1957,32 +1957,32 @@
        "players": [
         {
          "n": "Brock Faber",
-         "pos": "",
+         "pos": "D",
          "pp": "PP2"
         },
         {
          "n": "Quinn Hughes",
-         "pos": "",
+         "pos": "D",
          "pp": "PP1"
         },
         {
          "n": "Jared Spurgeon",
-         "pos": "",
-         "pp": "PP2"
+         "pos": "D",
+         "pp": ""
         },
         {
          "n": "Jonas Brodin",
-         "pos": "",
+         "pos": "D",
          "pp": ""
         },
         {
          "n": "Olli Maatta",
-         "pos": "",
+         "pos": "D",
          "pp": ""
         },
         {
          "n": "Zach Bogosian",
-         "pos": "",
+         "pos": "D",
          "pp": ""
         }
        ]
@@ -2005,17 +2005,17 @@
        "players": [
         {
          "n": "Ivar Stenberg",
-         "pos": "",
+         "pos": "W",
          "pp": "PP1"
         },
         {
          "n": "Will Smith",
-         "pos": "",
+         "pos": "W",
          "pp": "PP2"
         },
         {
          "n": "Macklin Celebrini",
-         "pos": "",
+         "pos": "C",
          "pp": "PP1"
         }
        ]
@@ -2025,17 +2025,17 @@
        "players": [
         {
          "n": "Alexander Wennberg",
-         "pos": "",
+         "pos": "C",
          "pp": "PP1"
         },
         {
          "n": "Collin Graf",
-         "pos": "",
+         "pos": "W",
          "pp": ""
         },
         {
          "n": "Tyler Toffoli",
-         "pos": "",
+         "pos": "W",
          "pp": "PP1"
         }
        ]
@@ -2045,17 +2045,17 @@
        "players": [
         {
          "n": "Mason Marchment",
-         "pos": "",
+         "pos": "W",
          "pp": "PP2"
         },
         {
          "n": "Kiefer Sherwood",
-         "pos": "",
+         "pos": "W",
          "pp": "PP2"
         },
         {
          "n": "Michael Misa",
-         "pos": "",
+         "pos": "C",
          "pp": "PP2"
         }
        ]
@@ -2065,17 +2065,17 @@
        "players": [
         {
          "n": "Barclay Goodrow",
-         "pos": "",
+         "pos": "W",
          "pp": ""
         },
         {
          "n": "Ty Dellandrea",
-         "pos": "",
+         "pos": "W",
          "pp": ""
         },
         {
          "n": "Zack Ostapchuk",
-         "pos": "",
+         "pos": "C",
          "pp": ""
         }
        ]
@@ -2085,32 +2085,32 @@
        "players": [
         {
          "n": "Michael Kesselring",
-         "pos": "",
+         "pos": "D",
          "pp": ""
         },
         {
          "n": "Darnell Nurse",
-         "pos": "",
+         "pos": "D",
          "pp": ""
         },
         {
          "n": "Sam Dickinson",
-         "pos": "",
+         "pos": "D",
          "pp": ""
         },
         {
          "n": "Jacob Trouba",
-         "pos": "",
+         "pos": "D",
          "pp": ""
         },
         {
          "n": "Dmitry Orlov",
-         "pos": "",
+         "pos": "D",
          "pp": "PP2"
         },
         {
          "n": "Luca Cagnoni",
-         "pos": "",
+         "pos": "D",
          "pp": "PP1"
         }
        ]
@@ -2126,17 +2126,17 @@
        "players": [
         {
          "n": "Paul Cotter",
-         "pos": "",
+         "pos": "W",
          "pp": "PP2"
         },
         {
          "n": "Elias Pettersson",
-         "pos": "",
+         "pos": "C",
          "pp": "PP1"
         },
         {
          "n": "Brock Boeser",
-         "pos": "",
+         "pos": "W",
          "pp": "PP1"
         }
        ]
@@ -2146,17 +2146,17 @@
        "players": [
         {
          "n": "Jonathan Lekkerimaki",
-         "pos": "",
+         "pos": "W",
          "pp": "PP1"
         },
         {
          "n": "Liam Ohgren",
-         "pos": "",
+         "pos": "W",
          "pp": "PP2"
         },
         {
          "n": "Marco Rossi",
-         "pos": "",
+         "pos": "C",
          "pp": "PP1"
         }
        ]
@@ -2166,17 +2166,17 @@
        "players": [
         {
          "n": "Ty Mueller",
-         "pos": "",
+         "pos": "C",
          "pp": ""
         },
         {
          "n": "Drew O'Connor",
-         "pos": "",
+         "pos": "W",
          "pp": "PP2"
         },
         {
          "n": "Linus Karlsson",
-         "pos": "",
+         "pos": "W",
          "pp": "PP2"
         }
        ]
@@ -2186,17 +2186,17 @@
        "players": [
         {
          "n": "Brendan Gallagher",
-         "pos": "",
+         "pos": "W",
          "pp": ""
         },
         {
          "n": "Jacob Quillan",
-         "pos": "",
+         "pos": "W",
          "pp": ""
         },
         {
          "n": "Chase Wouters",
-         "pos": "",
+         "pos": "C",
          "pp": ""
         }
        ]
@@ -2206,32 +2206,32 @@
        "players": [
         {
          "n": "Elias Nils Pettersson",
-         "pos": "",
+         "pos": "D",
          "pp": ""
         },
         {
          "n": "Filip Hronek",
-         "pos": "",
+         "pos": "D",
          "pp": "PP1"
         },
         {
          "n": "Cameron Crotty",
-         "pos": "",
+         "pos": "D",
          "pp": ""
         },
         {
          "n": "Jamie Oleksiak",
-         "pos": "",
+         "pos": "D",
          "pp": ""
         },
         {
          "n": "Luke Schenn",
-         "pos": "",
+         "pos": "D",
          "pp": ""
         },
         {
          "n": "Kirill Kudryavtsev",
-         "pos": "",
+         "pos": "D",
          "pp": "PP2"
         }
        ]
