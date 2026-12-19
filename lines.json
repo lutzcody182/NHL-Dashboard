@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-19",
- "updated": "2026-12-19T13:30:20.730Z",
+ "updated": "2026-12-19T14:00:37.394Z",
  "games": [
   {
    "time": "12:00 PM ET",
@@ -2125,12 +2125,12 @@
        "label": "Line 1",
        "players": [
         {
-         "n": "Paul Cotter",
+         "n": "Liam Ohgren",
          "pos": "W",
-         "pp": "PP2"
+         "pp": "PP1"
         },
         {
-         "n": "Elias Pettersson",
+         "n": "Marco Rossi",
          "pos": "C",
          "pp": "PP1"
         },
@@ -2150,21 +2150,6 @@
          "pp": "PP1"
         },
         {
-         "n": "Liam Ohgren",
-         "pos": "W",
-         "pp": "PP2"
-        },
-        {
-         "n": "Marco Rossi",
-         "pos": "C",
-         "pp": "PP1"
-        }
-       ]
-      },
-      {
-       "label": "Line 3",
-       "players": [
-        {
          "n": "Ty Mueller",
          "pos": "C",
          "pp": ""
@@ -2173,16 +2158,11 @@
          "n": "Drew O'Connor",
          "pos": "W",
          "pp": "PP2"
-        },
-        {
-         "n": "Linus Karlsson",
-         "pos": "W",
-         "pp": "PP2"
         }
        ]
       },
       {
-       "label": "Line 4",
+       "label": "Line 3",
        "players": [
         {
          "n": "Brendan Gallagher",
@@ -2195,7 +2175,27 @@
          "pp": ""
         },
         {
+         "n": "Linus Karlsson",
+         "pos": "W",
+         "pp": "PP2"
+        }
+       ]
+      },
+      {
+       "label": "Line 4",
+       "players": [
+        {
          "n": "Chase Wouters",
+         "pos": "C",
+         "pp": ""
+        },
+        {
+         "n": "Paul Cotter",
+         "pos": "W",
+         "pp": "PP2"
+        },
+        {
+         "n": "Cole Reinhardt",
          "pos": "C",
          "pp": ""
         }
@@ -2215,9 +2215,9 @@
          "pp": "PP1"
         },
         {
-         "n": "Cameron Crotty",
+         "n": "Tom Willander",
          "pos": "D",
-         "pp": ""
+         "pp": "PP2"
         },
         {
          "n": "Jamie Oleksiak",
