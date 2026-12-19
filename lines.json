@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-19",
- "updated": "2026-12-19T19:00:22.902Z",
+ "updated": "2026-12-19T20:30:22.160Z",
  "games": [
   {
    "time": "12:00 PM ET",
@@ -517,7 +517,7 @@
         {
          "n": "Vincent Trocheck",
          "pos": "C",
-         "pp": "PP2"
+         "pp": "PP1"
         }
        ]
       },
@@ -530,14 +530,14 @@
          "pp": "PP1"
         },
         {
-         "n": "Anders Lee",
-         "pos": "W",
+         "n": "Barrett Hayton",
+         "pos": "C",
          "pp": "PP2"
         },
         {
-         "n": "Logan Cooley",
-         "pos": "C",
-         "pp": "PP1"
+         "n": "Anders Lee",
+         "pos": "W",
+         "pp": "PP2"
         }
        ]
       },
@@ -545,14 +545,14 @@
        "label": "Line 3",
        "players": [
         {
+         "n": "Kailer Yamamoto",
+         "pos": "W",
+         "pp": "PP2"
+        },
+        {
          "n": "Lawson Crouse",
          "pos": "W",
          "pp": ""
-        },
-        {
-         "n": "Barrett Hayton",
-         "pos": "C",
-         "pp": "PP2"
         },
         {
          "n": "Jack McBain",
@@ -565,9 +565,9 @@
        "label": "Line 4",
        "players": [
         {
-         "n": "Kailer Yamamoto",
+         "n": "Liam O'Brien",
          "pos": "W",
-         "pp": "PP2"
+         "pp": ""
         },
         {
          "n": "Yegor Borikov",
@@ -2059,13 +2059,13 @@
          "pp": ""
         },
         {
-         "n": "Ty Dellandrea",
-         "pos": "W",
+         "n": "Zack Ostapchuk",
+         "pos": "C",
          "pp": ""
         },
         {
-         "n": "Zack Ostapchuk",
-         "pos": "C",
+         "n": "Cam Lund",
+         "pos": "W",
          "pp": ""
         }
        ]
