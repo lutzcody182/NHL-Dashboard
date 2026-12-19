@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-19",
- "updated": "2026-12-19T16:00:36.936Z",
+ "updated": "2026-12-19T17:00:22.707Z",
  "games": [
   {
    "time": "12:00 PM ET",
@@ -203,7 +203,7 @@
          "pp": ""
         },
         {
-         "n": "Lenni Hameenaho",
+         "n": "Stefan Noesen",
          "pos": "W",
          "pp": ""
         }
@@ -1184,7 +1184,7 @@
        "label": "Line 4",
        "players": [
         {
-         "n": "Ethen Frank",
+         "n": "Ivan Miroshnichenko",
          "pos": "W",
          "pp": ""
         },
@@ -1224,14 +1224,14 @@
          "pp": ""
         },
         {
+         "n": "Jack St. Ivany",
+         "pos": "D",
+         "pp": ""
+        },
+        {
          "n": "Cole Hutson",
          "pos": "D",
          "pp": "PP1"
-        },
-        {
-         "n": "Timothy Liljegren",
-         "pos": "D",
-         "pp": ""
         }
        ]
       }
