@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-19",
- "updated": "2026-12-19T15:30:19.861Z",
+ "updated": "2026-12-19T16:00:36.936Z",
  "games": [
   {
    "time": "12:00 PM ET",
@@ -120,11 +120,6 @@
          "n": "Mason Lohrei",
          "pos": "D",
          "pp": "PP2"
-        },
-        {
-         "n": "Jordan Harris",
-         "pos": "D",
-         "pp": ""
         }
        ]
       }
@@ -394,7 +389,7 @@
         {
          "n": "Carter Verhaeghe",
          "pos": "W",
-         "pp": "PP1"
+         "pp": "PP2"
         },
         {
          "n": "Sam Reinhart",
@@ -407,11 +402,6 @@
        "label": "Line 2",
        "players": [
         {
-         "n": "Sandis Vilmanis",
-         "pos": "W",
-         "pp": ""
-        },
-        {
          "n": "Brady Tkachuk",
          "pos": "W",
          "pp": "PP1"
@@ -420,6 +410,11 @@
          "n": "Sam Bennett",
          "pos": "C",
          "pp": "PP2"
+        },
+        {
+         "n": "Matthew Tkachuk",
+         "pos": "W",
+         "pp": "PP1"
         }
        ]
       },
@@ -452,12 +447,12 @@
          "pp": ""
         },
         {
-         "n": "Garnet Hathaway",
+         "n": "Sandis Vilmanis",
          "pos": "W",
          "pp": ""
         },
         {
-         "n": "Bokondji Imama",
+         "n": "Garnet Hathaway",
          "pos": "W",
          "pp": ""
         }
@@ -489,7 +484,7 @@
         {
          "n": "Uvis Balinskis",
          "pos": "D",
-         "pp": "PP2"
+         "pp": ""
         },
         {
          "n": "Dmitry Kulikov",
@@ -890,7 +885,7 @@
          "pp": "PP1"
         },
         {
-         "n": "Easton Cowan",
+         "n": "Jack Roslovic",
          "pos": "W",
          "pp": "PP2"
         },
@@ -905,19 +900,19 @@
        "label": "Line 2",
        "players": [
         {
-         "n": "Gavin McKenna",
+         "n": "Nick Paul",
          "pos": "W",
-         "pp": "PP1"
+         "pp": "PP2"
         },
         {
-         "n": "Jack Roslovic",
+         "n": "Easton Cowan",
          "pos": "W",
          "pp": "PP2"
         },
         {
          "n": "John Tavares",
          "pos": "C",
-         "pp": "PP1"
+         "pp": "PP2"
         }
        ]
       },
@@ -930,14 +925,14 @@
          "pp": ""
         },
         {
-         "n": "Nick Paul",
+         "n": "Gavin McKenna",
          "pos": "W",
-         "pp": "PP2"
+         "pp": "PP1"
         },
         {
          "n": "William Nylander",
          "pos": "W",
-         "pp": "PP2"
+         "pp": "PP1"
         }
        ]
       },
@@ -1621,7 +1616,7 @@
     },
     {
      "team": "Columbus Blue Jackets",
-     "goalie": "Cam Talbot",
+     "goalie": "Jet Greaves",
      "groups": [
       {
        "label": "Line 1",
@@ -1906,7 +1901,7 @@
          "pp": "PP2"
         },
         {
-         "n": "Blake Coleman",
+         "n": "Bobby Brink",
          "pos": "W",
          "pp": "PP2"
         }
@@ -1921,7 +1916,7 @@
          "pp": "PP2"
         },
         {
-         "n": "Bobby Brink",
+         "n": "Blake Coleman",
          "pos": "W",
          "pp": "PP2"
         },
