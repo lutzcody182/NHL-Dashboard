@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-18",
- "updated": "2026-12-18T23:04:54.538Z",
+ "updated": "2026-12-19T00:00:23.136Z",
  "games": [
   {
    "time": "1:00 PM ET",
@@ -271,7 +271,7 @@
          "pp": "PP2"
         },
         {
-         "n": "Jared McCann",
+         "n": "Kaapo Kakko",
          "pos": "W",
          "pp": "PP1"
         },
@@ -291,9 +291,9 @@
          "pp": "PP2"
         },
         {
-         "n": "Bobby McMann",
+         "n": "Jared McCann",
          "pos": "W",
-         "pp": "PP2"
+         "pp": "PP1"
         },
         {
          "n": "Freddy Gaudreau",
@@ -306,14 +306,14 @@
        "label": "Line 3",
        "players": [
         {
-         "n": "Kaapo Kakko",
-         "pos": "W",
-         "pp": "PP1"
-        },
-        {
          "n": "Matthew Wood",
          "pos": "C",
          "pp": "PP2"
+        },
+        {
+         "n": "Jagger Firkus",
+         "pos": "W",
+         "pp": "PP1"
         },
         {
          "n": "Ryan Winterton",
@@ -326,14 +326,14 @@
        "label": "Line 4",
        "players": [
         {
+         "n": "Bobby McMann",
+         "pos": "W",
+         "pp": "PP2"
+        },
+        {
          "n": "Jacob Melanson",
          "pos": "W",
          "pp": ""
-        },
-        {
-         "n": "Jagger Firkus",
-         "pos": "W",
-         "pp": "PP1"
         },
         {
          "n": "Ben Meyers",
@@ -399,7 +399,7 @@
         {
          "n": "Tommy Novak",
          "pos": "W",
-         "pp": "PP2"
+         "pp": "PP1"
         }
        ]
       },
@@ -407,13 +407,13 @@
        "label": "Line 2",
        "players": [
         {
-         "n": "Ben Kindel",
-         "pos": "C",
-         "pp": "PP1"
+         "n": "Ville Koivunen",
+         "pos": "W",
+         "pp": "PP2"
         },
         {
-         "n": "Evgeni Malkin",
-         "pos": "W",
+         "n": "Ben Kindel",
+         "pos": "C",
          "pp": "PP1"
         }
        ]
@@ -427,9 +427,9 @@
          "pp": "PP2"
         },
         {
-         "n": "Ville Koivunen",
+         "n": "Elmer Soderblom",
          "pos": "W",
-         "pp": "PP2"
+         "pp": ""
         },
         {
          "n": "Nick Robertson",
@@ -447,7 +447,7 @@
          "pp": ""
         },
         {
-         "n": "Elmer Soderblom",
+         "n": "Connor Dewar",
          "pos": "W",
          "pp": ""
         }
@@ -474,7 +474,7 @@
         {
          "n": "Samuel Girard",
          "pos": "D",
-         "pp": ""
+         "pp": "PP2"
         },
         {
          "n": "Declan Carlile",
@@ -565,14 +565,14 @@
        "label": "Line 4",
        "players": [
         {
-         "n": "Nate Danielson",
-         "pos": "C",
-         "pp": ""
-        },
-        {
          "n": "Marco Kasper",
          "pos": "W",
          "pp": "PP2"
+        },
+        {
+         "n": "Michael Rasmussen",
+         "pos": "C",
+         "pp": ""
         },
         {
          "n": "Carter Mazur",
@@ -605,7 +605,7 @@
          "pp": "PP2"
         },
         {
-         "n": "William Wallinder",
+         "n": "Anton Johansson",
          "pos": "D",
          "pp": ""
         },
@@ -844,7 +844,7 @@
          "pp": "PP1"
         },
         {
-         "n": "Nick Perbix",
+         "n": "Daemon Hunt",
          "pos": "D",
          "pp": ""
         },
