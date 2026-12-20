@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-20",
- "updated": "2026-12-20T21:00:22.505Z",
+ "updated": "2026-12-20T22:05:11.413Z",
  "games": [
   {
    "time": "8:00 AM ET",
@@ -509,19 +509,19 @@
    "teams": [
     {
      "team": "Tampa Bay Lightning",
-     "goalie": "Dennis Hildeby",
+     "goalie": "Mads Sogaard",
      "groups": [
       {
        "label": "Line 1",
        "players": [
         {
-         "n": "Anthony Cirelli",
+         "n": "Gage Goncalves",
          "pos": "W",
          "pp": "PP2"
         },
         {
-         "n": "Jake Guentzel",
-         "pos": "W",
+         "n": "Brayden Point",
+         "pos": "C",
          "pp": "PP1"
         },
         {
@@ -535,19 +535,19 @@
        "label": "Line 2",
        "players": [
         {
-         "n": "Gage Goncalves",
+         "n": "Anthony Cirelli",
          "pos": "W",
          "pp": "PP2"
         },
         {
-         "n": "Sam O'Reilly",
-         "pos": "C",
+         "n": "Jake Guentzel",
+         "pos": "W",
          "pp": "PP1"
         },
         {
-         "n": "Brayden Point",
-         "pos": "C",
-         "pp": "PP1"
+         "n": "Jakob Pelletier",
+         "pos": "W",
+         "pp": ""
         }
        ]
       },
@@ -570,9 +570,9 @@
        "label": "Line 4",
        "players": [
         {
-         "n": "Lucas Mercuri",
+         "n": "Sam O'Reilly",
          "pos": "C",
-         "pp": ""
+         "pp": "PP1"
         },
         {
          "n": "Scott Sabourin",
@@ -696,14 +696,14 @@
        "label": "Line 4",
        "players": [
         {
+         "n": "Nate Danielson",
+         "pos": "C",
+         "pp": ""
+        },
+        {
          "n": "Marco Kasper",
          "pos": "C",
          "pp": "PP2"
-        },
-        {
-         "n": "Michael Rasmussen",
-         "pos": "W",
-         "pp": ""
         },
         {
          "n": "Carter Mazur",
@@ -784,9 +784,9 @@
        "label": "Line 2",
        "players": [
         {
-         "n": "Justin Hryckowian",
+         "n": "Joel Kiviranta",
          "pos": "W",
-         "pp": "PP2"
+         "pp": ""
         },
         {
          "n": "Wyatt Johnston",
@@ -804,14 +804,14 @@
        "label": "Line 3",
        "players": [
         {
-         "n": "David Perron",
+         "n": "Justin Hryckowian",
          "pos": "W",
          "pp": "PP2"
         },
         {
-         "n": "Joel Kiviranta",
+         "n": "David Perron",
          "pos": "W",
-         "pp": ""
+         "pp": "PP2"
         },
         {
          "n": "Sam Steel",
@@ -823,11 +823,6 @@
       {
        "label": "Line 4",
        "players": [
-        {
-         "n": "Matthew Seminoff",
-         "pos": "W",
-         "pp": ""
-        },
         {
          "n": "Oskar Back",
          "pos": "C",
@@ -854,7 +849,7 @@
          "pp": "PP1"
         },
         {
-         "n": "Lian Bichsel",
+         "n": "Nils Lundkvist",
          "pos": "D",
          "pp": ""
         },
@@ -864,7 +859,7 @@
          "pp": "PP2"
         },
         {
-         "n": "Kyle Capobianco",
+         "n": "Lian Bichsel",
          "pos": "D",
          "pp": ""
         },
@@ -879,7 +874,7 @@
     },
     {
      "team": "Winnipeg Jets",
-     "goalie": "Nico Daws",
+     "goalie": "Stuart Skinner",
      "groups": [
       {
        "label": "Line 1",
@@ -990,7 +985,7 @@
          "pp": ""
         },
         {
-         "n": "Haydn Fleury",
+         "n": "Henry Thrun",
          "pos": "D",
          "pp": ""
         }
@@ -1166,7 +1161,7 @@
         {
          "n": "Peyton Krebs",
          "pos": "W",
-         "pp": ""
+         "pp": "PP2"
         }
        ]
       },
@@ -1951,8 +1946,8 @@
          "pp": ""
         },
         {
-         "n": "Stefan Noesen",
-         "pos": "W",
+         "n": "Cody Glass",
+         "pos": "C",
          "pp": ""
         }
        ]
