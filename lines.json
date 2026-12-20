@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-20",
- "updated": "2026-12-20T17:04:52.688Z",
+ "updated": "2026-12-20T18:00:40.893Z",
  "games": [
   {
    "time": "8:00 AM ET",
@@ -266,19 +266,19 @@
        "label": "Line 1",
        "players": [
         {
-         "n": "Matvei Michkov",
+         "n": "Trevor Zegras",
          "pos": "W",
          "pp": "PP1"
         },
         {
-         "n": "Noah Cates",
-         "pos": "C",
+         "n": "Travis Konecny",
+         "pos": "W",
          "pp": "PP2"
         },
         {
-         "n": "Michael Bunting",
-         "pos": "W",
-         "pp": ""
+         "n": "Christian Dvorak",
+         "pos": "C",
+         "pp": "PP2"
         }
        ]
       },
@@ -286,17 +286,17 @@
        "label": "Line 2",
        "players": [
         {
-         "n": "Noel Acciari",
-         "pos": "W",
-         "pp": ""
-        },
-        {
-         "n": "Trevor Zegras",
+         "n": "Matvei Michkov",
          "pos": "W",
          "pp": "PP1"
         },
         {
-         "n": "Christian Dvorak",
+         "n": "Porter Martone",
+         "pos": "W",
+         "pp": "PP1"
+        },
+        {
+         "n": "Noah Cates",
          "pos": "C",
          "pp": "PP2"
         }
@@ -326,14 +326,14 @@
        "label": "Line 4",
        "players": [
         {
-         "n": "Porter Martone",
+         "n": "Noel Acciari",
          "pos": "W",
-         "pp": "PP1"
+         "pp": ""
         },
         {
-         "n": "Travis Konecny",
+         "n": "Michael Bunting",
          "pos": "W",
-         "pp": "PP2"
+         "pp": ""
         },
         {
          "n": "Sean Couturier",
@@ -392,9 +392,9 @@
          "pp": "PP1"
         },
         {
-         "n": "Marat Khusnutdinov",
+         "n": "Casey Mittelstadt",
          "pos": "W",
-         "pp": ""
+         "pp": "PP2"
         },
         {
          "n": "Fraser Minten",
@@ -427,18 +427,18 @@
        "label": "Line 3",
        "players": [
         {
-         "n": "Ivan Ivan",
-         "pos": "C",
-         "pp": ""
-        },
-        {
          "n": "JJ Peterka",
          "pos": "W",
          "pp": "PP1"
         },
         {
-         "n": "Casey Mittelstadt",
+         "n": "Marat Khusnutdinov",
          "pos": "W",
+         "pp": ""
+        },
+        {
+         "n": "Matthew Poitras",
+         "pos": "C",
          "pp": "PP2"
         }
        ]
@@ -446,6 +446,11 @@
       {
        "label": "Line 4",
        "players": [
+        {
+         "n": "Ivan Ivan",
+         "pos": "C",
+         "pp": ""
+        },
         {
          "n": "Mark Kastelic",
          "pos": "W",
@@ -455,11 +460,6 @@
          "n": "Tanner Jeannot",
          "pos": "W",
          "pp": ""
-        },
-        {
-         "n": "Matthew Poitras",
-         "pos": "C",
-         "pp": "PP2"
         }
        ]
       },
@@ -854,22 +854,22 @@
          "pp": "PP1"
         },
         {
+         "n": "Lian Bichsel",
+         "pos": "D",
+         "pp": ""
+        },
+        {
          "n": "Thomas Harley",
          "pos": "D",
          "pp": "PP2"
         },
         {
-         "n": "Kyle Burroughs",
-         "pos": "D",
-         "pp": ""
-        },
-        {
-         "n": "Trey Taylor",
-         "pos": "D",
-         "pp": ""
-        },
-        {
          "n": "Kyle Capobianco",
+         "pos": "D",
+         "pp": ""
+        },
+        {
+         "n": "Kyle Burroughs",
          "pos": "D",
          "pp": ""
         }
