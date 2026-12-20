@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-20",
- "updated": "2026-12-20T22:05:11.413Z",
+ "updated": "2026-12-20T23:04:48.341Z",
  "games": [
   {
    "time": "8:00 AM ET",
@@ -1378,8 +1378,8 @@
        "label": "Line 1",
        "players": [
         {
-         "n": "Bo Horvat",
-         "pos": "C",
+         "n": "Matias Maccelli",
+         "pos": "W",
          "pp": "PP1"
         },
         {
@@ -1405,7 +1405,7 @@
         {
          "n": "Brayden Schenn",
          "pos": "C",
-         "pp": "PP2"
+         "pp": "PP1"
         },
         {
          "n": "Victor Eklund",
@@ -1425,7 +1425,7 @@
         {
          "n": "Ondrej Palat",
          "pos": "W",
-         "pp": ""
+         "pp": "PP2"
         },
         {
          "n": "Jean-Gabriel Pageau",
@@ -1443,14 +1443,14 @@
          "pp": ""
         },
         {
-         "n": "Mitchell Chaffee",
-         "pos": "W",
+         "n": "Kyle MacLean",
+         "pos": "C",
          "pp": ""
         },
         {
-         "n": "Matias Maccelli",
+         "n": "Pierre Engvall",
          "pos": "W",
-         "pp": "PP1"
+         "pp": ""
         }
        ]
       },
