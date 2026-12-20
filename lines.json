@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-20",
- "updated": "2026-12-20T15:35:02.500Z",
+ "updated": "2026-12-20T16:04:43.980Z",
  "games": [
   {
    "time": "8:00 AM ET",
@@ -260,7 +260,7 @@
    "teams": [
     {
      "team": "Philadelphia Flyers",
-     "goalie": "Joseph Woll",
+     "goalie": "",
      "groups": [
       {
        "label": "Line 1",
@@ -286,19 +286,19 @@
        "label": "Line 2",
        "players": [
         {
+         "n": "Noel Acciari",
+         "pos": "W",
+         "pp": ""
+        },
+        {
          "n": "Trevor Zegras",
          "pos": "W",
          "pp": "PP1"
         },
         {
-         "n": "Owen Tippett",
-         "pos": "W",
-         "pp": "PP2"
-        },
-        {
          "n": "Christian Dvorak",
          "pos": "C",
-         "pp": ""
+         "pp": "PP2"
         }
        ]
       },
