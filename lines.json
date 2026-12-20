@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-20",
- "updated": "2026-12-20T13:00:34.250Z",
+ "updated": "2026-12-20T14:00:24.320Z",
  "games": [
   {
    "time": "8:00 AM ET",
@@ -582,7 +582,7 @@
         {
          "n": "Jeffrey Viel",
          "pos": "W",
-         "pp": "PP2"
+         "pp": ""
         }
        ]
       },
@@ -622,7 +622,7 @@
         {
          "n": "Victor Hedman",
          "pos": "D",
-         "pp": ""
+         "pp": "PP2"
         }
        ]
       }
