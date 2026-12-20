@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-20",
- "updated": "2026-12-20T14:00:24.320Z",
+ "updated": "2026-12-20T15:35:02.500Z",
  "games": [
   {
    "time": "8:00 AM ET",
@@ -1154,11 +1154,6 @@
        "label": "Line 2",
        "players": [
         {
-         "n": "Jason Zucker",
-         "pos": "W",
-         "pp": "PP2"
-        },
-        {
          "n": "Jack Quinn",
          "pos": "W",
          "pp": "PP1"
@@ -1167,6 +1162,11 @@
          "n": "Jiri Kulich",
          "pos": "C",
          "pp": "PP2"
+        },
+        {
+         "n": "Peyton Krebs",
+         "pos": "W",
+         "pp": ""
         }
        ]
       },
@@ -1179,14 +1179,14 @@
          "pp": "PP2"
         },
         {
-         "n": "Peyton Krebs",
-         "pos": "W",
-         "pp": ""
-        },
-        {
          "n": "Josh Norris",
          "pos": "C",
          "pp": "PP2"
+        },
+        {
+         "n": "Tyson Kozak",
+         "pos": "C",
+         "pp": ""
         }
        ]
       },
@@ -1204,7 +1204,7 @@
          "pp": ""
         },
         {
-         "n": "Tyson Kozak",
+         "n": "Justin Danforth",
          "pos": "C",
          "pp": ""
         }
@@ -1216,7 +1216,7 @@
         {
          "n": "Olen Zellweger",
          "pos": "D",
-         "pp": ""
+         "pp": "PP2"
         },
         {
          "n": "Rasmus Dahlin",
