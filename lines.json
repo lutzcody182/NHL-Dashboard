@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-21",
- "updated": "2026-12-21T20:00:20.806Z",
+ "updated": "2026-12-21T22:35:18.486Z",
  "games": [
   {
    "time": "2:00 PM ET",
@@ -651,26 +651,6 @@
        "label": "Line 2",
        "players": [
         {
-         "n": "Matvei Michkov",
-         "pos": "W",
-         "pp": "PP1"
-        },
-        {
-         "n": "Porter Martone",
-         "pos": "W",
-         "pp": "PP1"
-        },
-        {
-         "n": "Noah Cates",
-         "pos": "C",
-         "pp": "PP2"
-        }
-       ]
-      },
-      {
-       "label": "Line 3",
-       "players": [
-        {
          "n": "Tyson Foerster",
          "pos": "W",
          "pp": "PP2"
@@ -688,7 +668,7 @@
        ]
       },
       {
-       "label": "Line 4",
+       "label": "Line 3",
        "players": [
         {
          "n": "Noel Acciari",
@@ -698,12 +678,27 @@
         {
          "n": "Michael Bunting",
          "pos": "W",
-         "pp": ""
+         "pp": "PP1"
         },
         {
          "n": "Sean Couturier",
          "pos": "C",
          "pp": ""
+        }
+       ]
+      },
+      {
+       "label": "Line 4",
+       "players": [
+        {
+         "n": "Porter Martone",
+         "pos": "W",
+         "pp": "PP1"
+        },
+        {
+         "n": "Noah Cates",
+         "pos": "C",
+         "pp": "PP2"
         }
        ]
       },
@@ -718,7 +713,7 @@
         {
          "n": "Travis Sanheim",
          "pos": "D",
-         "pp": "PP2"
+         "pp": ""
         },
         {
          "n": "Jamie Drysdale",
