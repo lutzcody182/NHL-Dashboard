@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-21",
- "updated": "2026-12-21T17:00:43.926Z",
+ "updated": "2026-12-21T17:34:47.997Z",
  "games": [
   {
    "time": "2:00 PM ET",
@@ -260,7 +260,7 @@
    "teams": [
     {
      "team": "St. Louis Blues",
-     "goalie": "Joel Hofer",
+     "goalie": "Jordan Binnington",
      "groups": [
       {
        "label": "Line 1",
@@ -288,12 +288,12 @@
         {
          "n": "Mason McTavish",
          "pos": "C",
-         "pp": "PP1"
+         "pp": "PP2"
         },
         {
          "n": "Jonatan Berggren",
          "pos": "W",
-         "pp": "PP2"
+         "pp": ""
         },
         {
          "n": "Connor McMichael",
@@ -311,14 +311,14 @@
          "pp": "PP2"
         },
         {
-         "n": "Otto Stenberg",
+         "n": "Aleksanteri Kaskimaki",
          "pos": "W",
          "pp": ""
         },
         {
-         "n": "Aleksanteri Kaskimaki",
+         "n": "Pavel Buchnevich",
          "pos": "W",
-         "pp": ""
+         "pp": "PP1"
         }
        ]
       },
@@ -326,17 +326,17 @@
        "label": "Line 4",
        "players": [
         {
-         "n": "Ross Johnston",
-         "pos": "W",
-         "pp": ""
-        },
-        {
          "n": "Pius Suter",
          "pos": "C",
          "pp": ""
         },
         {
          "n": "Alexey Toropchenko",
+         "pos": "W",
+         "pp": ""
+        },
+        {
+         "n": "Otto Stenberg",
          "pos": "W",
          "pp": ""
         }
