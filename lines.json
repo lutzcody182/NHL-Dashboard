@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-21",
- "updated": "2026-12-21T13:00:25.651Z",
+ "updated": "2026-12-21T17:00:43.926Z",
  "games": [
   {
    "time": "2:00 PM ET",
@@ -132,7 +132,7 @@
     },
     {
      "team": "Toronto Maple Leafs",
-     "goalie": "Anthony Stolarz",
+     "goalie": "Sergei Bobrovsky",
      "groups": [
       {
        "label": "Line 1",
@@ -540,9 +540,9 @@
          "pp": "PP2"
         },
         {
-         "n": "Dmitri Voronkov",
+         "n": "Conor Garland",
          "pos": "W",
-         "pp": ""
+         "pp": "PP2"
         }
        ]
       },
@@ -592,7 +592,7 @@
         {
          "n": "Damon Severson",
          "pos": "D",
-         "pp": "PP2"
+         "pp": ""
         },
         {
          "n": "Zach Werenski",
