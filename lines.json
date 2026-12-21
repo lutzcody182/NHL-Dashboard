@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-21",
- "updated": "2026-12-21T17:34:47.997Z",
+ "updated": "2026-12-21T19:00:27.008Z",
  "games": [
   {
    "time": "2:00 PM ET",
@@ -22,14 +22,14 @@
          "pp": ""
         },
         {
+         "n": "Tom Wilson",
+         "pos": "W",
+         "pp": "PP2"
+        },
+        {
          "n": "Pierre-Luc Dubois",
          "pos": "C",
          "pp": "PP1"
-        },
-        {
-         "n": "Jordan Kyrou",
-         "pos": "W",
-         "pp": "PP2"
         }
        ]
       },
@@ -67,7 +67,7 @@
          "pp": ""
         },
         {
-         "n": "Alex Ovechkin",
+         "n": "Jordan Kyrou",
          "pos": "W",
          "pp": "PP2"
         }
@@ -87,7 +87,7 @@
          "pp": ""
         },
         {
-         "n": "Tom Wilson",
+         "n": "Alex Ovechkin",
          "pos": "W",
          "pp": "PP2"
         }
@@ -117,14 +117,14 @@
          "pp": ""
         },
         {
-         "n": "Jack St. Ivany",
-         "pos": "D",
-         "pp": ""
-        },
-        {
          "n": "Cole Hutson",
          "pos": "D",
          "pp": "PP1"
+        },
+        {
+         "n": "Timothy Liljegren",
+         "pos": "D",
+         "pp": ""
         }
        ]
       }
