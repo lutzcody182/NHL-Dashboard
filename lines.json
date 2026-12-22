@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-22",
- "updated": "2026-12-22T17:05:07.302Z",
+ "updated": "2026-12-22T17:35:01.687Z",
  "games": [
   {
    "time": "7:00 PM ET",
@@ -1048,9 +1048,9 @@
          "pp": ""
         },
         {
-         "n": "Owen Beck",
+         "n": "Chris Kreider",
          "pos": "W",
-         "pp": ""
+         "pp": "PP2"
         },
         {
          "n": "Jake Evans",
@@ -1073,9 +1073,9 @@
          "pp": "PP2"
         },
         {
-         "n": "Chris Kreider",
+         "n": "Owen Beck",
          "pos": "W",
-         "pp": "PP2"
+         "pp": ""
         }
        ]
       },
@@ -1966,12 +1966,12 @@
          "pp": "PP2"
         },
         {
-         "n": "Lian Bichsel",
+         "n": "Tyler Myers",
          "pos": "D",
          "pp": ""
         },
         {
-         "n": "Kyle Burroughs",
+         "n": "Lian Bichsel",
          "pos": "D",
          "pp": ""
         }
