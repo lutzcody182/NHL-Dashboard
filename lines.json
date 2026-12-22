@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-22",
- "updated": "2026-12-22T20:35:00.524Z",
+ "updated": "2026-12-22T23:00:21.740Z",
  "games": [
   {
    "time": "7:00 PM ET",
@@ -255,7 +255,7 @@
    "teams": [
     {
      "team": "Boston Bruins",
-     "goalie": "Michael DiPietro",
+     "goalie": "Jeremy Swayman",
      "groups": [
       {
        "label": "Line 1",
@@ -1118,30 +1118,10 @@
     },
     {
      "team": "Columbus Blue Jackets",
-     "goalie": "Cam Talbot",
+     "goalie": "Jet Greaves",
      "groups": [
       {
        "label": "Line 1",
-       "players": [
-        {
-         "n": "Matthew Knies",
-         "pos": "W",
-         "pp": "PP1"
-        },
-        {
-         "n": "Adam Fantilli",
-         "pos": "C",
-         "pp": "PP2"
-        },
-        {
-         "n": "Conor Garland",
-         "pos": "W",
-         "pp": "PP2"
-        }
-       ]
-      },
-      {
-       "label": "Line 2",
        "players": [
         {
          "n": "Valeri Nichushkin",
@@ -1161,12 +1141,12 @@
        ]
       },
       {
-       "label": "Line 3",
+       "label": "Line 2",
        "players": [
         {
-         "n": "Cole Sillinger",
+         "n": "Matthew Knies",
          "pos": "W",
-         "pp": ""
+         "pp": "PP1"
         },
         {
          "n": "Kent Johnson",
@@ -1181,16 +1161,36 @@
        ]
       },
       {
-       "label": "Line 4",
+       "label": "Line 3",
        "players": [
         {
-         "n": "Mikael Pyyhtia",
+         "n": "Cole Sillinger",
          "pos": "W",
          "pp": ""
         },
         {
          "n": "Isac Lundestrom",
          "pos": "C",
+         "pp": ""
+        },
+        {
+         "n": "Conor Garland",
+         "pos": "W",
+         "pp": "PP2"
+        }
+       ]
+      },
+      {
+       "label": "Line 4",
+       "players": [
+        {
+         "n": "Dmitri Voronkov",
+         "pos": "W",
+         "pp": ""
+        },
+        {
+         "n": "Mikael Pyyhtia",
+         "pos": "W",
          "pp": ""
         },
         {
@@ -1206,7 +1206,7 @@
         {
          "n": "Damon Severson",
          "pos": "D",
-         "pp": ""
+         "pp": "PP2"
         },
         {
          "n": "Zach Werenski",
