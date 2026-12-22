@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-22",
- "updated": "2026-12-22T16:03:57.994Z",
+ "updated": "2026-12-22T17:05:07.302Z",
  "games": [
   {
    "time": "7:00 PM ET",
@@ -42,8 +42,8 @@
          "pp": "PP1"
         },
         {
-         "n": "Jiri Kulich",
-         "pos": "C",
+         "n": "Konsta Helenius",
+         "pos": "W",
          "pp": "PP2"
         },
         {
@@ -57,14 +57,14 @@
        "label": "Line 3",
        "players": [
         {
-         "n": "Konsta Helenius",
-         "pos": "W",
-         "pp": "PP2"
-        },
-        {
          "n": "Josh Norris",
          "pos": "C",
          "pp": "PP2"
+        },
+        {
+         "n": "Justin Danforth",
+         "pos": "W",
+         "pp": ""
         },
         {
          "n": "Tyson Kozak",
@@ -82,12 +82,12 @@
          "pp": ""
         },
         {
-         "n": "Beck Malenstyn",
+         "n": "Jason Polin",
          "pos": "W",
-         "pp": ""
+         "pp": "PP2"
         },
         {
-         "n": "Justin Danforth",
+         "n": "Beck Malenstyn",
          "pos": "W",
          "pp": ""
         }
@@ -166,11 +166,6 @@
          "n": "Ben Kindel",
          "pos": "C",
          "pp": "PP1"
-        },
-        {
-         "n": "Evgeni Malkin",
-         "pos": "W",
-         "pp": "PP2"
         }
        ]
       },
@@ -184,6 +179,11 @@
         },
         {
          "n": "Elmer Soderblom",
+         "pos": "W",
+         "pp": ""
+        },
+        {
+         "n": "Nick Robertson",
          "pos": "W",
          "pp": ""
         }
@@ -203,9 +203,9 @@
          "pp": ""
         },
         {
-         "n": "Nick Robertson",
-         "pos": "W",
-         "pp": ""
+         "n": "Bill Zonnon",
+         "pos": "C",
+         "pp": "PP2"
         }
        ]
       },
@@ -218,17 +218,7 @@
          "pp": "PP1"
         },
         {
-         "n": "Spencer Stastney",
-         "pos": "D",
-         "pp": ""
-        },
-        {
          "n": "Kaedan Korczak",
-         "pos": "D",
-         "pp": ""
-        },
-        {
-         "n": "Samuel Girard",
          "pos": "D",
          "pp": ""
         },
@@ -241,6 +231,16 @@
          "n": "Kris Letang",
          "pos": "D",
          "pp": "PP2"
+        },
+        {
+         "n": "Nick Blankenburg",
+         "pos": "D",
+         "pp": ""
+        },
+        {
+         "n": "Spencer Stastney",
+         "pos": "D",
+         "pp": ""
         }
        ]
       }
@@ -1073,7 +1073,7 @@
          "pp": "PP2"
         },
         {
-         "n": "Alexandre Texier",
+         "n": "Chris Kreider",
          "pos": "W",
          "pp": "PP2"
         }
