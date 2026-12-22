@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-22",
- "updated": "2026-12-22T13:00:25.809Z",
+ "updated": "2026-12-22T16:03:57.994Z",
  "games": [
   {
    "time": "7:00 PM ET",
@@ -932,7 +932,7 @@
         {
          "n": "Sam O'Reilly",
          "pos": "C",
-         "pp": "PP1"
+         "pp": "PP2"
         },
         {
          "n": "Scott Sabourin",
@@ -977,7 +977,7 @@
         {
          "n": "Charle-Edouard D'Astous",
          "pos": "D",
-         "pp": "PP2"
+         "pp": "PP1"
         },
         {
          "n": "Victor Hedman",
