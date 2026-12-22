@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-22",
- "updated": "2026-12-22T17:35:01.687Z",
+ "updated": "2026-12-22T18:04:50.665Z",
  "games": [
   {
    "time": "7:00 PM ET",
@@ -1526,12 +1526,12 @@
          "pp": "PP1"
         },
         {
-         "n": "Mats Zuccarello",
+         "n": "Corey Perry",
          "pos": "W",
          "pp": "PP2"
         },
         {
-         "n": "Kevin Fiala",
+         "n": "Mats Zuccarello",
          "pos": "W",
          "pp": "PP2"
         }
@@ -2074,7 +2074,7 @@
        "label": "Defensive Pairs",
        "players": [
         {
-         "n": "Elias Salomonsson",
+         "n": "Mario Ferraro",
          "pos": "D",
          "pp": ""
         },
@@ -2094,7 +2094,7 @@
          "pp": "PP2"
         },
         {
-         "n": "Mario Ferraro",
+         "n": "Haydn Fleury",
          "pos": "D",
          "pp": ""
         },
@@ -2369,14 +2369,14 @@
          "pp": "PP1"
         },
         {
-         "n": "Anton Wahlberg",
-         "pos": "W",
-         "pp": ""
-        },
-        {
          "n": "Leo Carlsson",
          "pos": "C",
          "pp": "PP1"
+        },
+        {
+         "n": "Nikita Nesterenko",
+         "pos": "C",
+         "pp": ""
         }
        ]
       },
@@ -2424,13 +2424,13 @@
        "label": "Line 4",
        "players": [
         {
-         "n": "Frank Vatrano",
+         "n": "Anton Wahlberg",
          "pos": "W",
          "pp": ""
         },
         {
-         "n": "Nikita Nesterenko",
-         "pos": "C",
+         "n": "Sam Colangelo",
+         "pos": "W",
          "pp": ""
         },
         {
@@ -2653,6 +2653,11 @@
        "label": "Line 3",
        "players": [
         {
+         "n": "Bobby McMann",
+         "pos": "W",
+         "pp": "PP2"
+        },
+        {
          "n": "Matthew Wood",
          "pos": "C",
          "pp": "PP2"
@@ -2661,22 +2666,12 @@
          "n": "Jagger Firkus",
          "pos": "W",
          "pp": "PP2"
-        },
-        {
-         "n": "Ryan Winterton",
-         "pos": "W",
-         "pp": ""
         }
        ]
       },
       {
        "label": "Line 4",
        "players": [
-        {
-         "n": "Bobby McMann",
-         "pos": "W",
-         "pp": "PP2"
-        },
         {
          "n": "Jacob Melanson",
          "pos": "W",
@@ -2685,6 +2680,11 @@
         {
          "n": "Ben Meyers",
          "pos": "C",
+         "pp": ""
+        },
+        {
+         "n": "Ryan Winterton",
+         "pos": "W",
          "pp": ""
         }
        ]
