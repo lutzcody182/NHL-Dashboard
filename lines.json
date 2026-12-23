@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-22",
- "updated": "2026-12-23T00:05:06.346Z",
+ "updated": "2026-12-23T02:30:22.125Z",
  "games": [
   {
    "time": "7:00 PM ET",
@@ -721,14 +721,14 @@
          "pp": ""
         },
         {
-         "n": "Marcus Pettersson",
+         "n": "Scott Morrow",
          "pos": "D",
          "pp": ""
         },
         {
-         "n": "Sean Durzi",
+         "n": "Marcus Pettersson",
          "pos": "D",
-         "pp": "PP2"
+         "pp": ""
         },
         {
          "n": "Matthew Robertson",
@@ -736,9 +736,9 @@
          "pp": ""
         },
         {
-         "n": "Scott Morrow",
+         "n": "Sean Durzi",
          "pos": "D",
-         "pp": ""
+         "pp": "PP2"
         }
        ]
       }
@@ -819,17 +819,17 @@
        "label": "Line 4",
        "players": [
         {
+         "n": "Ross Johnston",
+         "pos": "W",
+         "pp": ""
+        },
+        {
          "n": "Pius Suter",
          "pos": "C",
          "pp": ""
         },
         {
          "n": "Alexey Toropchenko",
-         "pos": "W",
-         "pp": ""
-        },
-        {
-         "n": "Otto Stenberg",
          "pos": "W",
          "pp": ""
         }
@@ -1083,9 +1083,19 @@
        "label": "Defensive Pairs",
        "players": [
         {
+         "n": "Mike Matheson",
+         "pos": "D",
+         "pp": ""
+        },
+        {
          "n": "Noah Dobson",
          "pos": "D",
          "pp": "PP2"
+        },
+        {
+         "n": "David Reinbacher",
+         "pos": "D",
+         "pp": ""
         },
         {
          "n": "Lane Hutson",
@@ -1093,22 +1103,12 @@
          "pp": "PP1"
         },
         {
-         "n": "Mike Matheson",
-         "pos": "D",
-         "pp": ""
-        },
-        {
-         "n": "Alexandre Carrier",
-         "pos": "D",
-         "pp": ""
-        },
-        {
          "n": "Arber Xhekaj",
          "pos": "D",
          "pp": ""
         },
         {
-         "n": "David Reinbacher",
+         "n": "Alexandre Carrier",
          "pos": "D",
          "pp": ""
         }
