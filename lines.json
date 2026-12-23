@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-22",
- "updated": "2026-12-22T23:00:21.740Z",
+ "updated": "2026-12-23T00:05:06.346Z",
  "games": [
   {
    "time": "7:00 PM ET",
@@ -218,7 +218,7 @@
          "pp": "PP1"
         },
         {
-         "n": "Kaedan Korczak",
+         "n": "Spencer Stastney",
          "pos": "D",
          "pp": ""
         },
@@ -238,7 +238,7 @@
          "pp": ""
         },
         {
-         "n": "Spencer Stastney",
+         "n": "Kaedan Korczak",
          "pos": "D",
          "pp": ""
         }
@@ -1134,9 +1134,9 @@
          "pp": "PP1"
         },
         {
-         "n": "Sean Monahan",
-         "pos": "C",
-         "pp": "PP2"
+         "n": "Cole Sillinger",
+         "pos": "W",
+         "pp": ""
         }
        ]
       },
@@ -1164,13 +1164,13 @@
        "label": "Line 3",
        "players": [
         {
-         "n": "Cole Sillinger",
-         "pos": "W",
-         "pp": ""
+         "n": "Sean Monahan",
+         "pos": "C",
+         "pp": "PP2"
         },
         {
-         "n": "Isac Lundestrom",
-         "pos": "C",
+         "n": "Dmitri Voronkov",
+         "pos": "W",
          "pp": ""
         },
         {
@@ -1184,13 +1184,13 @@
        "label": "Line 4",
        "players": [
         {
-         "n": "Dmitri Voronkov",
+         "n": "Mikael Pyyhtia",
          "pos": "W",
          "pp": ""
         },
         {
-         "n": "Mikael Pyyhtia",
-         "pos": "W",
+         "n": "Isac Lundestrom",
+         "pos": "C",
          "pp": ""
         },
         {
@@ -1246,7 +1246,7 @@
    "teams": [
     {
      "team": "Toronto Maple Leafs",
-     "goalie": "Anthony Stolarz",
+     "goalie": "Sergei Bobrovsky",
      "groups": [
       {
        "label": "Line 1",
@@ -1357,7 +1357,7 @@
          "pp": ""
         },
         {
-         "n": "Oliver Ekman-Larsson",
+         "n": "Dakota Mermis",
          "pos": "D",
          "pp": ""
         }
@@ -2182,7 +2182,7 @@
         {
          "n": "Ross Colton",
          "pos": "W",
-         "pp": ""
+         "pp": "PP2"
         },
         {
          "n": "Adam Edstrom",
