@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-26",
- "updated": "2026-12-26T18:05:05.400Z",
+ "updated": "2026-12-26T19:00:23.048Z",
  "games": [
   {
    "time": "6:00 PM ET",
@@ -1739,7 +1739,7 @@
    "teams": [
     {
      "team": "Columbus Blue Jackets",
-     "goalie": "Cam Talbot",
+     "goalie": "Jet Greaves",
      "groups": [
       {
        "label": "Line 1",
@@ -2140,12 +2140,12 @@
          "pp": "PP1"
         },
         {
-         "n": "Corey Perry",
+         "n": "Mats Zuccarello",
          "pos": "W",
          "pp": "PP2"
         },
         {
-         "n": "Mats Zuccarello",
+         "n": "Kevin Fiala",
          "pos": "W",
          "pp": "PP2"
         }
@@ -2364,9 +2364,9 @@
        "label": "Line 1",
        "players": [
         {
-         "n": "Collin Graf",
+         "n": "Ivar Stenberg",
          "pos": "W",
-         "pp": ""
+         "pp": "PP1"
         },
         {
          "n": "Will Smith",
@@ -2389,14 +2389,14 @@
          "pp": "PP1"
         },
         {
-         "n": "Adam Gaudette",
+         "n": "Kiefer Sherwood",
          "pos": "W",
          "pp": "PP2"
         },
         {
          "n": "Tyler Toffoli",
          "pos": "W",
-         "pp": "PP1"
+         "pp": "PP2"
         }
        ]
       },
@@ -2409,13 +2409,13 @@
          "pp": "PP2"
         },
         {
-         "n": "Kiefer Sherwood",
+         "n": "Collin Graf",
          "pos": "W",
-         "pp": "PP2"
+         "pp": ""
         },
         {
-         "n": "Michael Misa",
-         "pos": "C",
+         "n": "Adam Gaudette",
+         "pos": "W",
          "pp": "PP2"
         }
        ]
@@ -2429,13 +2429,13 @@
          "pp": ""
         },
         {
-         "n": "Zack Ostapchuk",
-         "pos": "C",
+         "n": "Ty Dellandrea",
+         "pos": "W",
          "pp": ""
         },
         {
-         "n": "Cam Lund",
-         "pos": "W",
+         "n": "Zack Ostapchuk",
+         "pos": "C",
          "pp": ""
         }
        ]
@@ -2562,7 +2562,7 @@
          "pp": "PP2"
         },
         {
-         "n": "Cole Reinhardt",
+         "n": "Arshdeep Bains",
          "pos": "W",
          "pp": ""
         }
