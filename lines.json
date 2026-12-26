@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-26",
- "updated": "2026-12-26T19:00:23.048Z",
+ "updated": "2026-12-26T23:05:08.685Z",
  "games": [
   {
    "time": "6:00 PM ET",
@@ -44,7 +44,7 @@
         {
          "n": "Brandon Hagel",
          "pos": "W",
-         "pp": "PP2"
+         "pp": "PP1"
         },
         {
          "n": "Jake Guentzel",
@@ -203,12 +203,12 @@
          "pp": ""
         },
         {
-         "n": "Sandis Vilmanis",
+         "n": "Garnet Hathaway",
          "pos": "W",
          "pp": ""
         },
         {
-         "n": "Garnet Hathaway",
+         "n": "Bokondji Imama",
          "pos": "W",
          "pp": ""
         }
@@ -1790,7 +1790,7 @@
          "pp": "PP2"
         },
         {
-         "n": "Dmitri Voronkov",
+         "n": "Mikael Pyyhtia",
          "pos": "W",
          "pp": ""
         },
@@ -1805,7 +1805,7 @@
        "label": "Line 4",
        "players": [
         {
-         "n": "Mikael Pyyhtia",
+         "n": "Ryan Lomberg",
          "pos": "W",
          "pp": ""
         },
@@ -2333,16 +2333,6 @@
          "pp": ""
         },
         {
-         "n": "Dylan Coghlan",
-         "pos": "D",
-         "pp": ""
-        },
-        {
-         "n": "Parker Wotherspoon",
-         "pos": "D",
-         "pp": ""
-        },
-        {
          "n": "Jeremy Lauzon",
          "pos": "D",
          "pp": ""
@@ -2351,6 +2341,16 @@
          "n": "Noah Hanifin",
          "pos": "D",
          "pp": "PP2"
+        },
+        {
+         "n": "Dylan Coghlan",
+         "pos": "D",
+         "pp": ""
+        },
+        {
+         "n": "Parker Wotherspoon",
+         "pos": "D",
+         "pp": ""
         }
        ]
       }
