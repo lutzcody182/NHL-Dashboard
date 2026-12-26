@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-26",
- "updated": "2026-12-26T16:00:27.125Z",
+ "updated": "2026-12-26T16:30:20.387Z",
  "games": [
   {
    "time": "6:00 PM ET",
@@ -879,7 +879,7 @@
     },
     {
      "team": "Boston Bruins",
-     "goalie": "Jeremy Swayman",
+     "goalie": "Michael DiPietro",
      "groups": [
       {
        "label": "Line 1",
@@ -1128,7 +1128,7 @@
     },
     {
      "team": "Montreal Canadiens",
-     "goalie": "Jacob Fowler",
+     "goalie": "Jakub Dobes",
      "groups": [
       {
        "label": "Line 1",
@@ -1204,7 +1204,7 @@
          "pp": "PP2"
         },
         {
-         "n": "Owen Beck",
+         "n": "Alexandre Texier",
          "pos": "W",
          "pp": ""
         }
