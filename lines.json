@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-26",
- "updated": "2026-12-26T17:05:24.106Z",
+ "updated": "2026-12-26T17:34:52.663Z",
  "games": [
   {
    "time": "6:00 PM ET",
@@ -832,11 +832,6 @@
          "n": "Kyle MacLean",
          "pos": "W",
          "pp": ""
-        },
-        {
-         "n": "Pierre Engvall",
-         "pos": "W",
-         "pp": ""
         }
        ]
       },
@@ -1038,9 +1033,9 @@
          "pp": "PP2"
         },
         {
-         "n": "Easton Cowan",
+         "n": "Gavin McKenna",
          "pos": "W",
-         "pp": "PP2"
+         "pp": "PP1"
         },
         {
          "n": "John Tavares",
@@ -1058,14 +1053,14 @@
          "pp": ""
         },
         {
-         "n": "Gavin McKenna",
+         "n": "William Nylander",
          "pos": "W",
          "pp": "PP1"
         },
         {
-         "n": "William Nylander",
+         "n": "Easton Cowan",
          "pos": "W",
-         "pp": "PP1"
+         "pp": "PP2"
         }
        ]
       },
@@ -1113,7 +1108,7 @@
          "pp": "PP2"
         },
         {
-         "n": "Ben Danford",
+         "n": "Oliver Ekman-Larsson",
          "pos": "D",
          "pp": ""
         },
@@ -2685,7 +2680,7 @@
         {
          "n": "Adam Klapka",
          "pos": "W",
-         "pp": ""
+         "pp": "PP2"
         },
         {
          "n": "Jonathan Castagna",
@@ -2703,9 +2698,9 @@
        "label": "Defensive Pairs",
        "players": [
         {
-         "n": "Zach Whitecloud",
+         "n": "Simon Nemec",
          "pos": "D",
-         "pp": ""
+         "pp": "PP1"
         },
         {
          "n": "Jacob Middleton",
@@ -2713,9 +2708,9 @@
          "pp": ""
         },
         {
-         "n": "Simon Nemec",
+         "n": "Zach Whitecloud",
          "pos": "D",
-         "pp": "PP2"
+         "pp": ""
         },
         {
          "n": "Joel Hanley",
@@ -2723,12 +2718,12 @@
          "pp": ""
         },
         {
-         "n": "Zayne Parekh",
+         "n": "Yan Kuznetsov",
          "pos": "D",
-         "pp": "PP1"
+         "pp": ""
         },
         {
-         "n": "Yan Kuznetsov",
+         "n": "Brayden Pachal",
          "pos": "D",
          "pp": ""
         }
