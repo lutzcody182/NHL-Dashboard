@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-26",
- "updated": "2026-12-26T16:30:20.387Z",
+ "updated": "2026-12-26T17:05:24.106Z",
  "games": [
   {
    "time": "6:00 PM ET",
@@ -1282,6 +1282,11 @@
        "label": "Line 2",
        "players": [
         {
+         "n": "Dawson Mercer",
+         "pos": "W",
+         "pp": "PP2"
+        },
+        {
          "n": "Cole Perfetti",
          "pos": "W",
          "pp": "PP1"
@@ -1290,11 +1295,6 @@
          "n": "Morgan Barron",
          "pos": "C",
          "pp": ""
-        },
-        {
-         "n": "Isak Rosen",
-         "pos": "W",
-         "pp": "PP2"
         }
        ]
       },
@@ -1307,7 +1307,7 @@
          "pp": ""
         },
         {
-         "n": "Dawson Mercer",
+         "n": "Isak Rosen",
          "pos": "W",
          "pp": "PP2"
         },
@@ -1337,7 +1337,7 @@
        "label": "Defensive Pairs",
        "players": [
         {
-         "n": "Mario Ferraro",
+         "n": "Elias Salomonsson",
          "pos": "D",
          "pp": ""
         },
@@ -1357,7 +1357,7 @@
          "pp": "PP2"
         },
         {
-         "n": "Haydn Fleury",
+         "n": "Mario Ferraro",
          "pos": "D",
          "pp": ""
         },
@@ -1458,11 +1458,6 @@
        "label": "Defensive Pairs",
        "players": [
         {
-         "n": "Brock Faber",
-         "pos": "D",
-         "pp": "PP2"
-        },
-        {
          "n": "Quinn Hughes",
          "pos": "D",
          "pp": "PP1"
@@ -1471,6 +1466,11 @@
          "n": "Jared Spurgeon",
          "pos": "D",
          "pp": ""
+        },
+        {
+         "n": "Brock Faber",
+         "pos": "D",
+         "pp": "PP2"
         },
         {
          "n": "Jonas Brodin",
