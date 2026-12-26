@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-26",
- "updated": "2026-12-26T17:34:52.663Z",
+ "updated": "2026-12-26T18:05:05.400Z",
  "games": [
   {
    "time": "6:00 PM ET",
@@ -515,11 +515,6 @@
        "label": "Line 1",
        "players": [
         {
-         "n": "Connor Brown",
-         "pos": "W",
-         "pp": "PP1"
-        },
-        {
          "n": "Timo Meier",
          "pos": "W",
          "pp": "PP2"
@@ -527,6 +522,11 @@
         {
          "n": "Jack Hughes",
          "pos": "C",
+         "pp": "PP1"
+        },
+        {
+         "n": "Jesper Bratt",
+         "pos": "W",
          "pp": "PP1"
         }
        ]
@@ -555,29 +555,9 @@
        "label": "Line 3",
        "players": [
         {
-         "n": "Anthony Mantha",
-         "pos": "W",
-         "pp": "PP2"
-        },
-        {
-         "n": "Evan Rodrigues",
-         "pos": "C",
-         "pp": ""
-        },
-        {
-         "n": "Jesper Bratt",
+         "n": "Connor Brown",
          "pos": "W",
          "pp": "PP1"
-        }
-       ]
-      },
-      {
-       "label": "Line 4",
-       "players": [
-        {
-         "n": "Amadeus Lombardi",
-         "pos": "W",
-         "pp": ""
         },
         {
          "n": "Jesper Boqvist",
@@ -585,8 +565,28 @@
          "pp": ""
         },
         {
-         "n": "Cody Glass",
+         "n": "Evan Rodrigues",
          "pos": "C",
+         "pp": ""
+        }
+       ]
+      },
+      {
+       "label": "Line 4",
+       "players": [
+        {
+         "n": "Anthony Mantha",
+         "pos": "W",
+         "pp": "PP2"
+        },
+        {
+         "n": "Amadeus Lombardi",
+         "pos": "W",
+         "pp": ""
+        },
+        {
+         "n": "Stefan Noesen",
+         "pos": "W",
          "pp": ""
         }
        ]
@@ -1108,12 +1108,12 @@
          "pp": "PP2"
         },
         {
-         "n": "Oliver Ekman-Larsson",
+         "n": "Christopher Tanev",
          "pos": "D",
          "pp": ""
         },
         {
-         "n": "Dakota Mermis",
+         "n": "Oliver Ekman-Larsson",
          "pos": "D",
          "pp": ""
         }
@@ -1320,11 +1320,6 @@
          "n": "Vladislav Namestnikov",
          "pos": "C",
          "pp": "PP2"
-        },
-        {
-         "n": "Cole Koepke",
-         "pos": "W",
-         "pp": ""
         }
        ]
       },
