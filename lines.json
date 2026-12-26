@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-26",
- "updated": "2026-12-26T13:05:22.483Z",
+ "updated": "2026-12-26T16:00:27.125Z",
  "games": [
   {
    "time": "6:00 PM ET",
@@ -37,12 +37,12 @@
        "label": "Line 2",
        "players": [
         {
-         "n": "Sam O'Reilly",
-         "pos": "C",
+         "n": "Anthony Cirelli",
+         "pos": "W",
          "pp": "PP2"
         },
         {
-         "n": "Anthony Cirelli",
+         "n": "Brandon Hagel",
          "pos": "W",
          "pp": "PP2"
         },
@@ -64,7 +64,7 @@
         {
          "n": "Victor Hedman",
          "pos": "W",
-         "pp": "PP2"
+         "pp": ""
         },
         {
          "n": "Ilya Mikheyev",
@@ -77,9 +77,9 @@
        "label": "Line 4",
        "players": [
         {
-         "n": "Lucas Mercuri",
+         "n": "Sam O'Reilly",
          "pos": "C",
-         "pp": ""
+         "pp": "PP2"
         },
         {
          "n": "Scott Sabourin",
@@ -124,7 +124,7 @@
         {
          "n": "Charle-Edouard D'Astous",
          "pos": "D",
-         "pp": "PP1"
+         "pp": "PP2"
         }
        ]
       }
@@ -429,7 +429,7 @@
         {
          "n": "Seth Jarvis",
          "pos": "W",
-         "pp": "PP2"
+         "pp": "PP1"
         },
         {
          "n": "Jordan Staal",
@@ -439,7 +439,7 @@
         {
          "n": "Nikolaj Ehlers",
          "pos": "W",
-         "pp": "PP1"
+         "pp": "PP2"
         }
        ]
       },
@@ -630,7 +630,7 @@
     },
     {
      "team": "Buffalo Sabres",
-     "goalie": "Ukko-Pekka Luukkonen",
+     "goalie": "Colten Ellis",
      "groups": [
       {
        "label": "Line 1",
@@ -885,14 +885,14 @@
        "label": "Line 1",
        "players": [
         {
-         "n": "David Pastrnak",
+         "n": "Morgan Geekie",
          "pos": "W",
          "pp": "PP1"
         },
         {
-         "n": "Casey Mittelstadt",
+         "n": "David Pastrnak",
          "pos": "W",
-         "pp": "PP2"
+         "pp": "PP1"
         },
         {
          "n": "Pavel Zacha",
@@ -905,9 +905,9 @@
        "label": "Line 2",
        "players": [
         {
-         "n": "Morgan Geekie",
+         "n": "Casey Mittelstadt",
          "pos": "W",
-         "pp": "PP1"
+         "pp": "PP2"
         },
         {
          "n": "James Hagens",
@@ -945,6 +945,11 @@
        "label": "Line 4",
        "players": [
         {
+         "n": "Ivan Ivan",
+         "pos": "C",
+         "pp": ""
+        },
+        {
          "n": "Mark Kastelic",
          "pos": "W",
          "pp": ""
@@ -953,11 +958,6 @@
          "n": "Tanner Jeannot",
          "pos": "W",
          "pp": ""
-        },
-        {
-         "n": "Sean Kuraly",
-         "pos": "C",
-         "pp": ""
         }
        ]
       },
@@ -965,7 +965,7 @@
        "label": "Defensive Pairs",
        "players": [
         {
-         "n": "Jonathan Aspirot",
+         "n": "Mason Lohrei",
          "pos": "D",
          "pp": ""
         },
@@ -985,7 +985,7 @@
          "pp": "PP2"
         },
         {
-         "n": "Mason Lohrei",
+         "n": "Jonathan Aspirot",
          "pos": "D",
          "pp": ""
         },
@@ -1916,6 +1916,11 @@
        "label": "Line 3",
        "players": [
         {
+         "n": "Ethen Frank",
+         "pos": "W",
+         "pp": ""
+        },
+        {
          "n": "Dylan Strome",
          "pos": "C",
          "pp": "PP2"
@@ -1924,11 +1929,6 @@
          "n": "Anthony Beauvillier",
          "pos": "W",
          "pp": ""
-        },
-        {
-         "n": "Jordan Kyrou",
-         "pos": "W",
-         "pp": "PP2"
         }
        ]
       },
@@ -1943,7 +1943,7 @@
         {
          "n": "Justin Sourdif",
          "pos": "C",
-         "pp": ""
+         "pp": "PP2"
         },
         {
          "n": "Alex Ovechkin",
