@@ -1,33 +1,526 @@
 {
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
- "date": "2026-12-26",
- "updated": "2026-12-27T00:00:24.538Z",
+ "date": "2026-12-27",
+ "updated": "2026-12-27T13:00:28.422Z",
  "games": [
   {
+   "time": "3:00 PM ET",
+   "away": "Philadelphia Flyers",
+   "home": "Chicago Blackhawks",
+   "teams": [
+    {
+     "team": "Philadelphia Flyers",
+     "goalie": "Joseph Woll",
+     "groups": [
+      {
+       "label": "Line 1",
+       "players": [
+        {
+         "n": "Trevor Zegras",
+         "pos": "W",
+         "pp": "PP1"
+        },
+        {
+         "n": "Travis Konecny",
+         "pos": "W",
+         "pp": "PP1"
+        },
+        {
+         "n": "Christian Dvorak",
+         "pos": "C",
+         "pp": "PP2"
+        }
+       ]
+      },
+      {
+       "label": "Line 2",
+       "players": [
+        {
+         "n": "Tyson Foerster",
+         "pos": "W",
+         "pp": "PP2"
+        },
+        {
+         "n": "Cole Knuble",
+         "pos": "W",
+         "pp": ""
+        },
+        {
+         "n": "Denver Barkey",
+         "pos": "C",
+         "pp": "PP1"
+        }
+       ]
+      },
+      {
+       "label": "Line 3",
+       "players": [
+        {
+         "n": "Matvei Michkov",
+         "pos": "W",
+         "pp": "PP1"
+        },
+        {
+         "n": "Alex Bump",
+         "pos": "W",
+         "pp": "PP2"
+        },
+        {
+         "n": "Noah Cates",
+         "pos": "C",
+         "pp": "PP2"
+        }
+       ]
+      },
+      {
+       "label": "Line 4",
+       "players": [
+        {
+         "n": "Noel Acciari",
+         "pos": "W",
+         "pp": ""
+        },
+        {
+         "n": "Michael Bunting",
+         "pos": "W",
+         "pp": ""
+        },
+        {
+         "n": "Sean Couturier",
+         "pos": "C",
+         "pp": ""
+        }
+       ]
+      },
+      {
+       "label": "Defensive Pairs",
+       "players": [
+        {
+         "n": "Rasmus Ristolainen",
+         "pos": "D",
+         "pp": ""
+        },
+        {
+         "n": "Travis Sanheim",
+         "pos": "D",
+         "pp": "PP2"
+        },
+        {
+         "n": "Jamie Drysdale",
+         "pos": "D",
+         "pp": "PP1"
+        },
+        {
+         "n": "Simon Benoit",
+         "pos": "D",
+         "pp": ""
+        },
+        {
+         "n": "Cam York",
+         "pos": "D",
+         "pp": ""
+        },
+        {
+         "n": "Nick Seeler",
+         "pos": "D",
+         "pp": ""
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "team": "Chicago Blackhawks",
+     "goalie": "Spencer Knight",
+     "groups": [
+      {
+       "label": "Line 1",
+       "players": [
+        {
+         "n": "Roman Kantserov",
+         "pos": "C",
+         "pp": "PP1"
+        },
+        {
+         "n": "Tyler Bertuzzi",
+         "pos": "W",
+         "pp": "PP1"
+        },
+        {
+         "n": "Anton Frondell",
+         "pos": "W",
+         "pp": "PP2"
+        }
+       ]
+      },
+      {
+       "label": "Line 2",
+       "players": [
+        {
+         "n": "Patrick Kane",
+         "pos": "W",
+         "pp": "PP1"
+        },
+        {
+         "n": "Oliver Moore",
+         "pos": "W",
+         "pp": ""
+        },
+        {
+         "n": "Frank Nazar",
+         "pos": "C",
+         "pp": "PP1"
+        }
+       ]
+      },
+      {
+       "label": "Line 3",
+       "players": [
+        {
+         "n": "Ryan Donato",
+         "pos": "W",
+         "pp": "PP2"
+        },
+        {
+         "n": "Teuvo Teravainen",
+         "pos": "W",
+         "pp": "PP2"
+        },
+        {
+         "n": "Ryan Greene",
+         "pos": "C",
+         "pp": ""
+        }
+       ]
+      },
+      {
+       "label": "Line 4",
+       "players": [
+        {
+         "n": "Luke Glendening",
+         "pos": "C",
+         "pp": ""
+        },
+        {
+         "n": "Cole Smith",
+         "pos": "W",
+         "pp": ""
+        },
+        {
+         "n": "Andrew Mangiapane",
+         "pos": "W",
+         "pp": "PP2"
+        }
+       ]
+      },
+      {
+       "label": "Defensive Pairs",
+       "players": [
+        {
+         "n": "Alex Vlasic",
+         "pos": "D",
+         "pp": ""
+        },
+        {
+         "n": "Sam Rinzel",
+         "pos": "D",
+         "pp": "PP1"
+        },
+        {
+         "n": "Ian Cole",
+         "pos": "D",
+         "pp": ""
+        },
+        {
+         "n": "Wyatt Kaiser",
+         "pos": "D",
+         "pp": ""
+        },
+        {
+         "n": "Artyom Levshunov",
+         "pos": "D",
+         "pp": "PP2"
+        },
+        {
+         "n": "Ethan Del Mastro",
+         "pos": "D",
+         "pp": ""
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "time": "5:00 PM ET",
+   "away": "New York Rangers",
+   "home": "St. Louis Blues",
+   "teams": [
+    {
+     "team": "New York Rangers",
+     "goalie": "Dylan Garand",
+     "groups": [
+      {
+       "label": "Line 1",
+       "players": [
+        {
+         "n": "Alexis Lafreniere",
+         "pos": "W",
+         "pp": "PP1"
+        },
+        {
+         "n": "Gabe Perreault",
+         "pos": "W",
+         "pp": "PP1"
+        },
+        {
+         "n": "Mika Zibanejad",
+         "pos": "C",
+         "pp": "PP1"
+        }
+       ]
+      },
+      {
+       "label": "Line 2",
+       "players": [
+        {
+         "n": "Tye Kartye",
+         "pos": "W",
+         "pp": ""
+        },
+        {
+         "n": "Pavel Dorofeyev",
+         "pos": "W",
+         "pp": "PP2"
+        },
+        {
+         "n": "J.T. Miller",
+         "pos": "C",
+         "pp": "PP1"
+        }
+       ]
+      },
+      {
+       "label": "Line 3",
+       "players": [
+        {
+         "n": "Will Cuylle",
+         "pos": "W",
+         "pp": "PP2"
+        },
+        {
+         "n": "Vladimir Tarasenko",
+         "pos": "W",
+         "pp": "PP2"
+        },
+        {
+         "n": "Ryan McLeod",
+         "pos": "C",
+         "pp": "PP2"
+        }
+       ]
+      },
+      {
+       "label": "Line 4",
+       "players": [
+        {
+         "n": "Matt Rempe",
+         "pos": "W",
+         "pp": ""
+        },
+        {
+         "n": "Noah Laba",
+         "pos": "C",
+         "pp": ""
+        },
+        {
+         "n": "Jaroslav Chmelar",
+         "pos": "W",
+         "pp": ""
+        }
+       ]
+      },
+      {
+       "label": "Defensive Pairs",
+       "players": [
+        {
+         "n": "Adam Fox",
+         "pos": "D",
+         "pp": "PP1"
+        },
+        {
+         "n": "Vladislav Gavrikov",
+         "pos": "D",
+         "pp": ""
+        },
+        {
+         "n": "Scott Morrow",
+         "pos": "D",
+         "pp": ""
+        },
+        {
+         "n": "Marcus Pettersson",
+         "pos": "D",
+         "pp": ""
+        },
+        {
+         "n": "Matthew Robertson",
+         "pos": "D",
+         "pp": ""
+        },
+        {
+         "n": "Sean Durzi",
+         "pos": "D",
+         "pp": "PP2"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "team": "St. Louis Blues",
+     "goalie": "Joel Hofer",
+     "groups": [
+      {
+       "label": "Line 1",
+       "players": [
+        {
+         "n": "Jake Neighbours",
+         "pos": "W",
+         "pp": "PP1"
+        },
+        {
+         "n": "Robert Thomas",
+         "pos": "C",
+         "pp": "PP1"
+        },
+        {
+         "n": "Jimmy Snuggerud",
+         "pos": "W",
+         "pp": "PP1"
+        }
+       ]
+      },
+      {
+       "label": "Line 2",
+       "players": [
+        {
+         "n": "Mason McTavish",
+         "pos": "C",
+         "pp": "PP2"
+        },
+        {
+         "n": "Jonatan Berggren",
+         "pos": "W",
+         "pp": ""
+        },
+        {
+         "n": "Connor McMichael",
+         "pos": "W",
+         "pp": "PP2"
+        }
+       ]
+      },
+      {
+       "label": "Line 3",
+       "players": [
+        {
+         "n": "Dylan Holloway",
+         "pos": "C",
+         "pp": "PP2"
+        },
+        {
+         "n": "Aleksanteri Kaskimaki",
+         "pos": "W",
+         "pp": ""
+        },
+        {
+         "n": "Pavel Buchnevich",
+         "pos": "W",
+         "pp": "PP1"
+        }
+       ]
+      },
+      {
+       "label": "Line 4",
+       "players": [
+        {
+         "n": "Ross Johnston",
+         "pos": "W",
+         "pp": ""
+        },
+        {
+         "n": "Pius Suter",
+         "pos": "C",
+         "pp": ""
+        },
+        {
+         "n": "Alexey Toropchenko",
+         "pos": "W",
+         "pp": ""
+        }
+       ]
+      },
+      {
+       "label": "Defensive Pairs",
+       "players": [
+        {
+         "n": "Colton Parayko",
+         "pos": "D",
+         "pp": ""
+        },
+        {
+         "n": "Philip Broberg",
+         "pos": "D",
+         "pp": "PP1"
+        },
+        {
+         "n": "Justin Barron",
+         "pos": "D",
+         "pp": "PP2"
+        },
+        {
+         "n": "Cam Fowler",
+         "pos": "D",
+         "pp": ""
+        },
+        {
+         "n": "Brandon Carlo",
+         "pos": "D",
+         "pp": ""
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
    "time": "6:00 PM ET",
-   "away": "Tampa Bay Lightning",
-   "home": "Florida Panthers",
+   "away": "Edmonton Oilers",
+   "home": "Columbus Blue Jackets",
    "teams": [
     {
-     "team": "Tampa Bay Lightning",
-     "goalie": "Andrei Vasilevskiy",
+     "team": "Edmonton Oilers",
+     "goalie": "Devon Levi",
      "groups": [
       {
        "label": "Line 1",
        "players": [
         {
-         "n": "Gage Goncalves",
-         "pos": "W",
-         "pp": "PP2"
-        },
-        {
-         "n": "Brayden Point",
+         "n": "Connor McDavid",
          "pos": "C",
          "pp": "PP1"
         },
         {
-         "n": "Nikita Kucherov",
+         "n": "Vasily Podkolzin",
+         "pos": "W",
+         "pp": "PP2"
+        },
+        {
+         "n": "Leon Draisaitl",
          "pos": "W",
          "pp": "PP1"
         }
@@ -37,19 +530,19 @@
        "label": "Line 2",
        "players": [
         {
-         "n": "Anthony Cirelli",
+         "n": "Colton Dach",
          "pos": "W",
          "pp": "PP2"
         },
         {
-         "n": "Brandon Hagel",
-         "pos": "W",
+         "n": "Ryan Nugent-Hopkins",
+         "pos": "C",
          "pp": "PP1"
         },
         {
-         "n": "Jake Guentzel",
+         "n": "Kasperi Kapanen",
          "pos": "W",
-         "pp": "PP1"
+         "pp": "PP2"
         }
        ]
       },
@@ -57,19 +550,19 @@
        "label": "Line 3",
        "players": [
         {
-         "n": "Zemgus Girgensons",
+         "n": "Jason Dickinson",
          "pos": "C",
          "pp": ""
         },
         {
-         "n": "Victor Hedman",
+         "n": "Alex Formenton",
          "pos": "W",
          "pp": ""
         },
         {
-         "n": "Ilya Mikheyev",
+         "n": "Mathieu Joseph",
          "pos": "W",
-         "pp": "PP2"
+         "pp": ""
         }
        ]
       },
@@ -77,18 +570,18 @@
        "label": "Line 4",
        "players": [
         {
-         "n": "Sam O'Reilly",
-         "pos": "C",
+         "n": "Justin Brazeau",
+         "pos": "W",
+         "pp": "PP1"
+        },
+        {
+         "n": "Matt Savoie",
+         "pos": "W",
          "pp": "PP2"
         },
         {
-         "n": "Scott Sabourin",
-         "pos": "W",
-         "pp": ""
-        },
-        {
-         "n": "Jeffrey Viel",
-         "pos": "W",
+         "n": "Owen Michaels",
+         "pos": "C",
          "pp": ""
         }
        ]
@@ -97,60 +590,60 @@
        "label": "Defensive Pairs",
        "players": [
         {
-         "n": "John Carlson",
+         "n": "Mattias Ekholm",
+         "pos": "D",
+         "pp": ""
+        },
+        {
+         "n": "Evan Bouchard",
          "pos": "D",
          "pp": "PP1"
         },
         {
-         "n": "J.J. Moser",
-         "pos": "D",
-         "pp": ""
-        },
-        {
-         "n": "Ryan McDonagh",
-         "pos": "D",
-         "pp": ""
-        },
-        {
-         "n": "Erik Cernak",
-         "pos": "D",
-         "pp": ""
-        },
-        {
-         "n": "Max Crozier",
-         "pos": "D",
-         "pp": ""
-        },
-        {
-         "n": "Charle-Edouard D'Astous",
+         "n": "Ryan Shea",
          "pos": "D",
          "pp": "PP2"
+        },
+        {
+         "n": "Connor Murphy",
+         "pos": "D",
+         "pp": ""
+        },
+        {
+         "n": "Ty Emberson",
+         "pos": "D",
+         "pp": ""
+        },
+        {
+         "n": "Jake Walman",
+         "pos": "D",
+         "pp": ""
         }
        ]
       }
      ]
     },
     {
-     "team": "Florida Panthers",
-     "goalie": "Jacob Markstrom",
+     "team": "Columbus Blue Jackets",
+     "goalie": "Cam Talbot",
      "groups": [
       {
        "label": "Line 1",
        "players": [
         {
-         "n": "Aleksander Barkov",
+         "n": "Valeri Nichushkin",
+         "pos": "W",
+         "pp": "PP2"
+        },
+        {
+         "n": "Charlie Coyle",
          "pos": "C",
          "pp": "PP1"
         },
         {
-         "n": "Brady Tkachuk",
+         "n": "Cole Sillinger",
          "pos": "W",
-         "pp": "PP1"
-        },
-        {
-         "n": "Sam Reinhart",
-         "pos": "W",
-         "pp": "PP1"
+         "pp": ""
         }
        ]
       },
@@ -158,18 +651,18 @@
        "label": "Line 2",
        "players": [
         {
-         "n": "Carter Verhaeghe",
+         "n": "Matthew Knies",
          "pos": "W",
-         "pp": "PP2"
+         "pp": "PP1"
         },
         {
-         "n": "Sam Bennett",
+         "n": "Kent Johnson",
+         "pos": "W",
+         "pp": "PP1"
+        },
+        {
+         "n": "Luca Del Bel Belluz",
          "pos": "C",
-         "pp": "PP2"
-        },
-        {
-         "n": "Matthew Tkachuk",
-         "pos": "W",
          "pp": "PP1"
         }
        ]
@@ -178,17 +671,17 @@
        "label": "Line 3",
        "players": [
         {
-         "n": "Anton Lundell",
+         "n": "Sean Monahan",
          "pos": "C",
          "pp": "PP2"
         },
         {
-         "n": "Eetu Luostarinen",
+         "n": "Jack Williams",
          "pos": "W",
          "pp": ""
         },
         {
-         "n": "Brad Marchand",
+         "n": "Conor Garland",
          "pos": "W",
          "pp": "PP2"
         }
@@ -198,18 +691,18 @@
        "label": "Line 4",
        "players": [
         {
-         "n": "Lars Eller",
+         "n": "Ryan Lomberg",
+         "pos": "W",
+         "pp": ""
+        },
+        {
+         "n": "Mikael Pyyhtia",
+         "pos": "W",
+         "pp": ""
+        },
+        {
+         "n": "Isac Lundestrom",
          "pos": "C",
-         "pp": ""
-        },
-        {
-         "n": "Garnet Hathaway",
-         "pos": "W",
-         "pp": ""
-        },
-        {
-         "n": "Bokondji Imama",
-         "pos": "W",
          "pp": ""
         }
        ]
@@ -218,32 +711,32 @@
        "label": "Defensive Pairs",
        "players": [
         {
-         "n": "Aaron Ekblad",
+         "n": "Damon Severson",
          "pos": "D",
          "pp": "PP2"
         },
         {
-         "n": "Gustav Forsling",
-         "pos": "D",
-         "pp": ""
-        },
-        {
-         "n": "Seth Jones",
+         "n": "Zach Werenski",
          "pos": "D",
          "pp": "PP1"
         },
         {
-         "n": "Niko Mikkola",
+         "n": "Denton Mateychuk",
          "pos": "D",
          "pp": ""
         },
         {
-         "n": "Uvis Balinskis",
+         "n": "Ivan Provorov",
+         "pos": "D",
+         "pp": "PP2"
+        },
+        {
+         "n": "Jake Christiansen",
          "pos": "D",
          "pp": ""
         },
         {
-         "n": "Dmitry Kulikov",
+         "n": "Dante Fabbro",
          "pos": "D",
          "pp": ""
         }
@@ -255,28 +748,28 @@
   },
   {
    "time": "7:00 PM ET",
-   "away": "Pittsburgh Penguins",
-   "home": "Carolina Hurricanes",
+   "away": "Ottawa Senators",
+   "home": "New York Islanders",
    "teams": [
     {
-     "team": "Pittsburgh Penguins",
-     "goalie": "Arturs Silovs",
+     "team": "Ottawa Senators",
+     "goalie": "Linus Ullmark",
      "groups": [
       {
        "label": "Line 1",
        "players": [
         {
-         "n": "Sidney Crosby",
+         "n": "Tim Stutzle",
          "pos": "C",
          "pp": "PP1"
         },
         {
-         "n": "Bryan Rust",
+         "n": "Dylan Cozens",
          "pos": "W",
-         "pp": "PP1"
+         "pp": "PP2"
         },
         {
-         "n": "Tommy Novak",
+         "n": "Andre Burakovsky",
          "pos": "W",
          "pp": "PP1"
         }
@@ -286,19 +779,19 @@
        "label": "Line 2",
        "players": [
         {
-         "n": "Ville Koivunen",
+         "n": "Drake Batherson",
          "pos": "W",
-         "pp": "PP2"
-        },
-        {
-         "n": "Ben Kindel",
-         "pos": "C",
          "pp": "PP1"
         },
         {
-         "n": "Rutger McGroarty",
-         "pos": "W",
+         "n": "Shane Pinto",
+         "pos": "C",
          "pp": "PP2"
+        },
+        {
+         "n": "Philip Tomasino",
+         "pos": "W",
+         "pp": ""
         }
        ]
       },
@@ -306,19 +799,19 @@
        "label": "Line 3",
        "players": [
         {
-         "n": "Hendrix Lapierre",
+         "n": "Ridly Greig",
          "pos": "C",
+         "pp": "PP1"
+        },
+        {
+         "n": "Michael Amadio",
+         "pos": "W",
+         "pp": ""
+        },
+        {
+         "n": "Claude Giroux",
+         "pos": "W",
          "pp": "PP2"
-        },
-        {
-         "n": "Elmer Soderblom",
-         "pos": "W",
-         "pp": ""
-        },
-        {
-         "n": "Nick Robertson",
-         "pos": "W",
-         "pp": ""
         }
        ]
       },
@@ -326,19 +819,19 @@
        "label": "Line 4",
        "players": [
         {
-         "n": "Atley Calvert",
+         "n": "Fabian Zetterlund",
          "pos": "W",
          "pp": ""
         },
         {
-         "n": "Connor Dewar",
-         "pos": "W",
-         "pp": ""
-        },
-        {
-         "n": "Bill Zonnon",
+         "n": "Stephen Halliday",
          "pos": "C",
          "pp": "PP2"
+        },
+        {
+         "n": "Nick Cousins",
+         "pos": "W",
+         "pp": ""
         }
        ]
       },
@@ -346,32 +839,32 @@
        "label": "Defensive Pairs",
        "players": [
         {
-         "n": "Erik Karlsson",
+         "n": "Jake Sanderson",
          "pos": "D",
          "pp": "PP1"
         },
         {
-         "n": "Spencer Stastney",
+         "n": "Artem Zub",
          "pos": "D",
          "pp": ""
         },
         {
-         "n": "Declan Carlile",
+         "n": "Jordan Spence",
          "pos": "D",
          "pp": ""
         },
         {
-         "n": "Kris Letang",
+         "n": "Thomas Chabot",
          "pos": "D",
          "pp": "PP2"
         },
         {
-         "n": "Nick Blankenburg",
+         "n": "Nikolas Matinpalo",
          "pos": "D",
          "pp": ""
         },
         {
-         "n": "Kaedan Korczak",
+         "n": "Tyler Kleven",
          "pos": "D",
          "pp": ""
         }
@@ -379,383 +872,6 @@
       }
      ]
     },
-    {
-     "team": "Carolina Hurricanes",
-     "goalie": "Pyotr Kochetkov",
-     "groups": [
-      {
-       "label": "Line 1",
-       "players": [
-        {
-         "n": "Andrei Svechnikov",
-         "pos": "W",
-         "pp": "PP1"
-        },
-        {
-         "n": "Sebastian Aho",
-         "pos": "C",
-         "pp": "PP1"
-        },
-        {
-         "n": "William Carrier",
-         "pos": "W",
-         "pp": ""
-        }
-       ]
-      },
-      {
-       "label": "Line 2",
-       "players": [
-        {
-         "n": "Taylor Hall",
-         "pos": "W",
-         "pp": "PP2"
-        },
-        {
-         "n": "Logan Stankoven",
-         "pos": "C",
-         "pp": "PP2"
-        },
-        {
-         "n": "Jackson Blake",
-         "pos": "W",
-         "pp": "PP1"
-        }
-       ]
-      },
-      {
-       "label": "Line 3",
-       "players": [
-        {
-         "n": "Seth Jarvis",
-         "pos": "W",
-         "pp": "PP1"
-        },
-        {
-         "n": "Jordan Staal",
-         "pos": "C",
-         "pp": ""
-        },
-        {
-         "n": "Nikolaj Ehlers",
-         "pos": "W",
-         "pp": "PP2"
-        }
-       ]
-      },
-      {
-       "label": "Line 4",
-       "players": [
-        {
-         "n": "Jordan Martinook",
-         "pos": "W",
-         "pp": ""
-        },
-        {
-         "n": "Eric Robinson",
-         "pos": "W",
-         "pp": ""
-        },
-        {
-         "n": "Mark Jankowski",
-         "pos": "C",
-         "pp": "PP2"
-        }
-       ]
-      },
-      {
-       "label": "Defensive Pairs",
-       "players": [
-        {
-         "n": "Jalen Chatfield",
-         "pos": "D",
-         "pp": ""
-        },
-        {
-         "n": "Jaccob Slavin",
-         "pos": "D",
-         "pp": ""
-        },
-        {
-         "n": "K'Andre Miller",
-         "pos": "D",
-         "pp": ""
-        },
-        {
-         "n": "Sean Walker",
-         "pos": "D",
-         "pp": ""
-        },
-        {
-         "n": "Shayne Gostisbehere",
-         "pos": "D",
-         "pp": "PP1"
-        },
-        {
-         "n": "Alexander Nikishin",
-         "pos": "D",
-         "pp": "PP2"
-        }
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "time": "7:00 PM ET",
-   "away": "New Jersey Devils",
-   "home": "Buffalo Sabres",
-   "teams": [
-    {
-     "team": "New Jersey Devils",
-     "goalie": "Connor Hellebuyck",
-     "groups": [
-      {
-       "label": "Line 1",
-       "players": [
-        {
-         "n": "Timo Meier",
-         "pos": "W",
-         "pp": "PP2"
-        },
-        {
-         "n": "Jack Hughes",
-         "pos": "C",
-         "pp": "PP1"
-        },
-        {
-         "n": "Jesper Bratt",
-         "pos": "W",
-         "pp": "PP1"
-        }
-       ]
-      },
-      {
-       "label": "Line 2",
-       "players": [
-        {
-         "n": "Luke Evangelista",
-         "pos": "W",
-         "pp": "PP2"
-        },
-        {
-         "n": "Nico Hischier",
-         "pos": "C",
-         "pp": "PP1"
-        },
-        {
-         "n": "Arseny Gritsyuk",
-         "pos": "W",
-         "pp": "PP2"
-        }
-       ]
-      },
-      {
-       "label": "Line 3",
-       "players": [
-        {
-         "n": "Connor Brown",
-         "pos": "W",
-         "pp": "PP1"
-        },
-        {
-         "n": "Jesper Boqvist",
-         "pos": "W",
-         "pp": ""
-        },
-        {
-         "n": "Evan Rodrigues",
-         "pos": "C",
-         "pp": ""
-        }
-       ]
-      },
-      {
-       "label": "Line 4",
-       "players": [
-        {
-         "n": "Anthony Mantha",
-         "pos": "W",
-         "pp": "PP2"
-        },
-        {
-         "n": "Amadeus Lombardi",
-         "pos": "W",
-         "pp": ""
-        },
-        {
-         "n": "Stefan Noesen",
-         "pos": "W",
-         "pp": ""
-        }
-       ]
-      },
-      {
-       "label": "Defensive Pairs",
-       "players": [
-        {
-         "n": "Luke Hughes",
-         "pos": "D",
-         "pp": "PP1"
-        },
-        {
-         "n": "Jonas Siegenthaler",
-         "pos": "D",
-         "pp": ""
-        },
-        {
-         "n": "Anton Silayev",
-         "pos": "",
-         "pp": ""
-        },
-        {
-         "n": "Dougie Hamilton",
-         "pos": "D",
-         "pp": "PP2"
-        },
-        {
-         "n": "Declan Chisholm",
-         "pos": "D",
-         "pp": ""
-        },
-        {
-         "n": "Brenden Dillon",
-         "pos": "D",
-         "pp": ""
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "team": "Buffalo Sabres",
-     "goalie": "Colten Ellis",
-     "groups": [
-      {
-       "label": "Line 1",
-       "players": [
-        {
-         "n": "Zach Benson",
-         "pos": "W",
-         "pp": "PP1"
-        },
-        {
-         "n": "Josh Doan",
-         "pos": "W",
-         "pp": "PP1"
-        },
-        {
-         "n": "Tage Thompson",
-         "pos": "C",
-         "pp": "PP1"
-        }
-       ]
-      },
-      {
-       "label": "Line 2",
-       "players": [
-        {
-         "n": "Jack Quinn",
-         "pos": "W",
-         "pp": "PP1"
-        },
-        {
-         "n": "Konsta Helenius",
-         "pos": "C",
-         "pp": "PP2"
-        },
-        {
-         "n": "Peyton Krebs",
-         "pos": "W",
-         "pp": "PP2"
-        }
-       ]
-      },
-      {
-       "label": "Line 3",
-       "players": [
-        {
-         "n": "Josh Norris",
-         "pos": "C",
-         "pp": "PP2"
-        },
-        {
-         "n": "Justin Danforth",
-         "pos": "W",
-         "pp": ""
-        },
-        {
-         "n": "Tyson Kozak",
-         "pos": "W",
-         "pp": ""
-        }
-       ]
-      },
-      {
-       "label": "Line 4",
-       "players": [
-        {
-         "n": "Sam Carrick",
-         "pos": "C",
-         "pp": ""
-        },
-        {
-         "n": "Jason Polin",
-         "pos": "W",
-         "pp": "PP2"
-        },
-        {
-         "n": "Beck Malenstyn",
-         "pos": "W",
-         "pp": ""
-        }
-       ]
-      },
-      {
-       "label": "Defensive Pairs",
-       "players": [
-        {
-         "n": "Olen Zellweger",
-         "pos": "D",
-         "pp": ""
-        },
-        {
-         "n": "Rasmus Dahlin",
-         "pos": "D",
-         "pp": "PP1"
-        },
-        {
-         "n": "Braden Schneider",
-         "pos": "D",
-         "pp": ""
-        },
-        {
-         "n": "Owen Power",
-         "pos": "D",
-         "pp": "PP2"
-        },
-        {
-         "n": "Conor Timmins",
-         "pos": "D",
-         "pp": ""
-        },
-        {
-         "n": "Zach Metsa",
-         "pos": "D",
-         "pp": ""
-        }
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "time": "7:00 PM ET",
-   "away": "New York Islanders",
-   "home": "Boston Bruins",
-   "teams": [
     {
      "team": "New York Islanders",
      "goalie": "Semyon Varlamov",
@@ -871,7 +987,258 @@
        ]
       }
      ]
+    }
+   ]
+  },
+  {
+   "time": "7:00 PM ET",
+   "away": "Dallas Stars",
+   "home": "Montreal Canadiens",
+   "teams": [
+    {
+     "team": "Dallas Stars",
+     "goalie": "Jake Oettinger",
+     "groups": [
+      {
+       "label": "Line 1",
+       "players": [
+        {
+         "n": "Justin Hryckowian",
+         "pos": "W",
+         "pp": "PP1"
+        },
+        {
+         "n": "Wyatt Johnston",
+         "pos": "C",
+         "pp": "PP1"
+        },
+        {
+         "n": "Jamie Benn",
+         "pos": "W",
+         "pp": "PP1"
+        }
+       ]
+      },
+      {
+       "label": "Line 2",
+       "players": [
+        {
+         "n": "Arttu Hyry",
+         "pos": "W",
+         "pp": "PP2"
+        },
+        {
+         "n": "Roope Hintz",
+         "pos": "C",
+         "pp": "PP1"
+        },
+        {
+         "n": "Joel Kiviranta",
+         "pos": "W",
+         "pp": ""
+        }
+       ]
+      },
+      {
+       "label": "Line 3",
+       "players": [
+        {
+         "n": "David Perron",
+         "pos": "W",
+         "pp": "PP2"
+        },
+        {
+         "n": "Oskar Back",
+         "pos": "C",
+         "pp": ""
+        },
+        {
+         "n": "Sam Steel",
+         "pos": "C",
+         "pp": "PP2"
+        }
+       ]
+      },
+      {
+       "label": "Line 4",
+       "players": [
+        {
+         "n": "Dylan Hryckowian",
+         "pos": "W",
+         "pp": ""
+        },
+        {
+         "n": "Colin Blackwell",
+         "pos": "W",
+         "pp": ""
+        }
+       ]
+      },
+      {
+       "label": "Defensive Pairs",
+       "players": [
+        {
+         "n": "Esa Lindell",
+         "pos": "D",
+         "pp": ""
+        },
+        {
+         "n": "Miro Heiskanen",
+         "pos": "D",
+         "pp": "PP1"
+        },
+        {
+         "n": "Nils Lundkvist",
+         "pos": "D",
+         "pp": ""
+        },
+        {
+         "n": "Thomas Harley",
+         "pos": "D",
+         "pp": "PP2"
+        },
+        {
+         "n": "Tyler Myers",
+         "pos": "D",
+         "pp": ""
+        },
+        {
+         "n": "Lian Bichsel",
+         "pos": "D",
+         "pp": ""
+        }
+       ]
+      }
+     ]
     },
+    {
+     "team": "Montreal Canadiens",
+     "goalie": "Jacob Fowler",
+     "groups": [
+      {
+       "label": "Line 1",
+       "players": [
+        {
+         "n": "Nick Suzuki",
+         "pos": "C",
+         "pp": "PP1"
+        },
+        {
+         "n": "Cole Caufield",
+         "pos": "W",
+         "pp": "PP1"
+        },
+        {
+         "n": "Alex Newhook",
+         "pos": "W",
+         "pp": "PP2"
+        }
+       ]
+      },
+      {
+       "label": "Line 2",
+       "players": [
+        {
+         "n": "Josh Anderson",
+         "pos": "W",
+         "pp": ""
+        },
+        {
+         "n": "Chris Kreider",
+         "pos": "W",
+         "pp": "PP1"
+        },
+        {
+         "n": "Jake Evans",
+         "pos": "C",
+         "pp": ""
+        }
+       ]
+      },
+      {
+       "label": "Line 3",
+       "players": [
+        {
+         "n": "Phillip Danault",
+         "pos": "C",
+         "pp": ""
+        },
+        {
+         "n": "Zachary Bolduc",
+         "pos": "W",
+         "pp": "PP1"
+        },
+        {
+         "n": "Alexandre Texier",
+         "pos": "W",
+         "pp": "PP2"
+        }
+       ]
+      },
+      {
+       "label": "Line 4",
+       "players": [
+        {
+         "n": "Oliver Kapanen",
+         "pos": "W",
+         "pp": "PP2"
+        },
+        {
+         "n": "Florian Xhekaj",
+         "pos": "W",
+         "pp": ""
+        },
+        {
+         "n": "Owen Beck",
+         "pos": "W",
+         "pp": ""
+        }
+       ]
+      },
+      {
+       "label": "Defensive Pairs",
+       "players": [
+        {
+         "n": "Mike Matheson",
+         "pos": "D",
+         "pp": ""
+        },
+        {
+         "n": "Noah Dobson",
+         "pos": "D",
+         "pp": "PP2"
+        },
+        {
+         "n": "David Reinbacher",
+         "pos": "D",
+         "pp": ""
+        },
+        {
+         "n": "Lane Hutson",
+         "pos": "D",
+         "pp": "PP1"
+        },
+        {
+         "n": "Arber Xhekaj",
+         "pos": "D",
+         "pp": ""
+        },
+        {
+         "n": "Alexandre Carrier",
+         "pos": "D",
+         "pp": ""
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "time": "7:00 PM ET",
+   "away": "Boston Bruins",
+   "home": "New Jersey Devils",
+   "teams": [
     {
      "team": "Boston Bruins",
      "goalie": "Michael DiPietro",
@@ -992,154 +1359,26 @@
        ]
       }
      ]
-    }
-   ]
-  },
-  {
-   "time": "7:00 PM ET",
-   "away": "Toronto Maple Leafs",
-   "home": "Montreal Canadiens",
-   "teams": [
-    {
-     "team": "Toronto Maple Leafs",
-     "goalie": "Anthony Stolarz",
-     "groups": [
-      {
-       "label": "Line 1",
-       "players": [
-        {
-         "n": "Kirill Marchenko",
-         "pos": "W",
-         "pp": "PP1"
-        },
-        {
-         "n": "Jack Roslovic",
-         "pos": "W",
-         "pp": "PP2"
-        },
-        {
-         "n": "Auston Matthews",
-         "pos": "C",
-         "pp": "PP1"
-        }
-       ]
-      },
-      {
-       "label": "Line 2",
-       "players": [
-        {
-         "n": "Nick Paul",
-         "pos": "W",
-         "pp": "PP2"
-        },
-        {
-         "n": "Gavin McKenna",
-         "pos": "W",
-         "pp": "PP1"
-        },
-        {
-         "n": "John Tavares",
-         "pos": "C",
-         "pp": "PP2"
-        }
-       ]
-      },
-      {
-       "label": "Line 3",
-       "players": [
-        {
-         "n": "Colton Sissons",
-         "pos": "C",
-         "pp": ""
-        },
-        {
-         "n": "William Nylander",
-         "pos": "W",
-         "pp": "PP1"
-        },
-        {
-         "n": "Easton Cowan",
-         "pos": "W",
-         "pp": "PP2"
-        }
-       ]
-      },
-      {
-       "label": "Line 4",
-       "players": [
-        {
-         "n": "Brandon Duhaime",
-         "pos": "W",
-         "pp": ""
-        },
-        {
-         "n": "Teddy Blueger",
-         "pos": "C",
-         "pp": ""
-        },
-        {
-         "n": "Dakota Joshua",
-         "pos": "W",
-         "pp": ""
-        }
-       ]
-      },
-      {
-       "label": "Defensive Pairs",
-       "players": [
-        {
-         "n": "Jake McCabe",
-         "pos": "D",
-         "pp": ""
-        },
-        {
-         "n": "Darren Raddysh",
-         "pos": "D",
-         "pp": "PP1"
-        },
-        {
-         "n": "Troy Stecher",
-         "pos": "D",
-         "pp": ""
-        },
-        {
-         "n": "Morgan Rielly",
-         "pos": "D",
-         "pp": "PP2"
-        },
-        {
-         "n": "Christopher Tanev",
-         "pos": "D",
-         "pp": ""
-        },
-        {
-         "n": "Oliver Ekman-Larsson",
-         "pos": "D",
-         "pp": ""
-        }
-       ]
-      }
-     ]
     },
     {
-     "team": "Montreal Canadiens",
-     "goalie": "Jakub Dobes",
+     "team": "New Jersey Devils",
+     "goalie": "Jake Allen",
      "groups": [
       {
        "label": "Line 1",
        "players": [
         {
-         "n": "Nick Suzuki",
+         "n": "Timo Meier",
+         "pos": "W",
+         "pp": "PP2"
+        },
+        {
+         "n": "Jack Hughes",
          "pos": "C",
          "pp": "PP1"
         },
         {
-         "n": "Cole Caufield",
-         "pos": "W",
-         "pp": "PP1"
-        },
-        {
-         "n": "Juraj Slafkovsky",
+         "n": "Jesper Bratt",
          "pos": "W",
          "pp": "PP1"
         }
@@ -1149,17 +1388,17 @@
        "label": "Line 2",
        "players": [
         {
-         "n": "Oliver Kapanen",
+         "n": "Luke Evangelista",
          "pos": "W",
          "pp": "PP2"
         },
         {
-         "n": "Dylan Larkin",
+         "n": "Nico Hischier",
          "pos": "C",
          "pp": "PP1"
         },
         {
-         "n": "Alex Newhook",
+         "n": "Arseny Gritsyuk",
          "pos": "W",
          "pp": "PP2"
         }
@@ -1169,17 +1408,17 @@
        "label": "Line 3",
        "players": [
         {
-         "n": "Josh Anderson",
+         "n": "Connor Brown",
+         "pos": "W",
+         "pp": "PP1"
+        },
+        {
+         "n": "Jesper Boqvist",
          "pos": "W",
          "pp": ""
         },
         {
-         "n": "Chris Kreider",
-         "pos": "W",
-         "pp": "PP2"
-        },
-        {
-         "n": "Jake Evans",
+         "n": "Evan Rodrigues",
          "pos": "C",
          "pp": ""
         }
@@ -1189,17 +1428,17 @@
        "label": "Line 4",
        "players": [
         {
-         "n": "Phillip Danault",
-         "pos": "C",
-         "pp": ""
-        },
-        {
-         "n": "Zachary Bolduc",
+         "n": "Anthony Mantha",
          "pos": "W",
          "pp": "PP2"
         },
         {
-         "n": "Alexandre Texier",
+         "n": "Amadeus Lombardi",
+         "pos": "W",
+         "pp": ""
+        },
+        {
+         "n": "Stefan Noesen",
          "pos": "W",
          "pp": ""
         }
@@ -1209,520 +1448,32 @@
        "label": "Defensive Pairs",
        "players": [
         {
-         "n": "Mike Matheson",
-         "pos": "D",
-         "pp": ""
-        },
-        {
-         "n": "Noah Dobson",
-         "pos": "D",
-         "pp": "PP2"
-        },
-        {
-         "n": "David Reinbacher",
-         "pos": "D",
-         "pp": ""
-        },
-        {
-         "n": "Lane Hutson",
+         "n": "Luke Hughes",
          "pos": "D",
          "pp": "PP1"
         },
         {
-         "n": "Arber Xhekaj",
+         "n": "Jonas Siegenthaler",
          "pos": "D",
          "pp": ""
         },
         {
-         "n": "Alexandre Carrier",
-         "pos": "D",
-         "pp": ""
-        }
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "time": "7:00 PM ET",
-   "away": "Winnipeg Jets",
-   "home": "Minnesota Wild",
-   "teams": [
-    {
-     "team": "Winnipeg Jets",
-     "goalie": "Stuart Skinner",
-     "groups": [
-      {
-       "label": "Line 1",
-       "players": [
-        {
-         "n": "Viggo Bjorck",
-         "pos": "W",
-         "pp": "PP2"
-        },
-        {
-         "n": "Mark Scheifele",
-         "pos": "C",
-         "pp": "PP1"
-        },
-        {
-         "n": "Kyle Connor",
-         "pos": "W",
-         "pp": "PP1"
-        }
-       ]
-      },
-      {
-       "label": "Line 2",
-       "players": [
-        {
-         "n": "Dawson Mercer",
-         "pos": "W",
-         "pp": "PP2"
-        },
-        {
-         "n": "Cole Perfetti",
-         "pos": "W",
-         "pp": "PP1"
-        },
-        {
-         "n": "Morgan Barron",
-         "pos": "C",
-         "pp": ""
-        }
-       ]
-      },
-      {
-       "label": "Line 3",
-       "players": [
-        {
-         "n": "Adam Lowry",
-         "pos": "C",
+         "n": "Anton Silayev",
+         "pos": "",
          "pp": ""
         },
         {
-         "n": "Isak Rosen",
-         "pos": "W",
-         "pp": "PP2"
-        },
-        {
-         "n": "Alex Iafallo",
-         "pos": "W",
-         "pp": "PP1"
-        }
-       ]
-      },
-      {
-       "label": "Line 4",
-       "players": [
-        {
-         "n": "Vladislav Namestnikov",
-         "pos": "C",
-         "pp": "PP2"
-        }
-       ]
-      },
-      {
-       "label": "Defensive Pairs",
-       "players": [
-        {
-         "n": "Elias Salomonsson",
-         "pos": "D",
-         "pp": ""
-        },
-        {
-         "n": "Josh Morrissey",
-         "pos": "D",
-         "pp": "PP1"
-        },
-        {
-         "n": "Dylan Samberg",
-         "pos": "D",
-         "pp": ""
-        },
-        {
-         "n": "Neal Pionk",
+         "n": "Dougie Hamilton",
          "pos": "D",
          "pp": "PP2"
         },
         {
-         "n": "Mario Ferraro",
+         "n": "Declan Chisholm",
          "pos": "D",
          "pp": ""
         },
         {
-         "n": "Henry Thrun",
-         "pos": "D",
-         "pp": ""
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "team": "Minnesota Wild",
-     "goalie": "Jesper Wallstedt",
-     "groups": [
-      {
-       "label": "Line 1",
-       "players": [
-        {
-         "n": "Matt Boldy",
-         "pos": "W",
-         "pp": "PP1"
-        },
-        {
-         "n": "Kirill Kaprizov",
-         "pos": "W",
-         "pp": "PP1"
-        },
-        {
-         "n": "Joel Eriksson Ek",
-         "pos": "C",
-         "pp": "PP1"
-        }
-       ]
-      },
-      {
-       "label": "Line 2",
-       "players": [
-        {
-         "n": "Maxim Shabanov",
-         "pos": "W",
-         "pp": "PP2"
-        },
-        {
-         "n": "Ryan Hartman",
-         "pos": "C",
-         "pp": "PP1"
-        },
-        {
-         "n": "Bobby Brink",
-         "pos": "W",
-         "pp": "PP2"
-        }
-       ]
-      },
-      {
-       "label": "Line 3",
-       "players": [
-        {
-         "n": "Danila Yurov",
-         "pos": "C",
-         "pp": "PP2"
-        },
-        {
-         "n": "Blake Coleman",
-         "pos": "W",
-         "pp": "PP2"
-        },
-        {
-         "n": "Michael McCarron",
-         "pos": "W",
-         "pp": ""
-        }
-       ]
-      },
-      {
-       "label": "Line 4",
-       "players": [
-        {
-         "n": "Marcus Foligno",
-         "pos": "W",
-         "pp": ""
-        },
-        {
-         "n": "Nico Sturm",
-         "pos": "C",
-         "pp": ""
-        },
-        {
-         "n": "Nick Foligno",
-         "pos": "W",
-         "pp": ""
-        }
-       ]
-      },
-      {
-       "label": "Defensive Pairs",
-       "players": [
-        {
-         "n": "Quinn Hughes",
-         "pos": "D",
-         "pp": "PP1"
-        },
-        {
-         "n": "Jared Spurgeon",
-         "pos": "D",
-         "pp": ""
-        },
-        {
-         "n": "Brock Faber",
-         "pos": "D",
-         "pp": "PP2"
-        },
-        {
-         "n": "Jonas Brodin",
-         "pos": "D",
-         "pp": ""
-        },
-        {
-         "n": "Olli Maatta",
-         "pos": "D",
-         "pp": ""
-        },
-        {
-         "n": "Zach Bogosian",
-         "pos": "D",
-         "pp": ""
-        }
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "time": "7:00 PM ET",
-   "away": "Detroit Red Wings",
-   "home": "Nashville Predators",
-   "teams": [
-    {
-     "team": "Detroit Red Wings",
-     "goalie": "Michal Postava",
-     "groups": [
-      {
-       "label": "Line 1",
-       "players": [
-        {
-         "n": "Andrew Copp",
-         "pos": "C",
-         "pp": "PP1"
-        },
-        {
-         "n": "Lucas Raymond",
-         "pos": "W",
-         "pp": "PP1"
-        },
-        {
-         "n": "Marco Kasper",
-         "pos": "W",
-         "pp": "PP2"
-        }
-       ]
-      },
-      {
-       "label": "Line 2",
-       "players": [
-        {
-         "n": "Alex DeBrincat",
-         "pos": "W",
-         "pp": "PP1"
-        },
-        {
-         "n": "Emmitt Finnie",
-         "pos": "C",
-         "pp": "PP1"
-        },
-        {
-         "n": "Michael Brandsegg-Nygard",
-         "pos": "W",
-         "pp": "PP2"
-        }
-       ]
-      },
-      {
-       "label": "Line 3",
-       "players": [
-        {
-         "n": "Keegan Kolesar",
-         "pos": "W",
-         "pp": ""
-        },
-        {
-         "n": "Kirby Dach",
-         "pos": "C",
-         "pp": "PP2"
-        },
-        {
-         "n": "J.T. Compher",
-         "pos": "W",
-         "pp": "PP2"
-        }
-       ]
-      },
-      {
-       "label": "Line 4",
-       "players": [
-        {
-         "n": "Nate Danielson",
-         "pos": "C",
-         "pp": ""
-        },
-        {
-         "n": "Michael Rasmussen",
-         "pos": "W",
-         "pp": ""
-        },
-        {
-         "n": "Carter Mazur",
-         "pos": "W",
-         "pp": ""
-        }
-       ]
-      },
-      {
-       "label": "Defensive Pairs",
-       "players": [
-        {
-         "n": "Moritz Seider",
-         "pos": "D",
-         "pp": "PP1"
-        },
-        {
-         "n": "Albert Johansson",
-         "pos": "D",
-         "pp": ""
-        },
-        {
-         "n": "Simon Edvinsson",
-         "pos": "D",
-         "pp": ""
-        },
-        {
-         "n": "Justin Faulk",
-         "pos": "D",
-         "pp": "PP2"
-        },
-        {
-         "n": "Anton Johansson",
-         "pos": "D",
-         "pp": ""
-        },
-        {
-         "n": "William Wallinder",
-         "pos": "D",
-         "pp": ""
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "team": "Nashville Predators",
-     "goalie": "Juuse Saros",
-     "groups": [
-      {
-       "label": "Line 1",
-       "players": [
-        {
-         "n": "Steven Stamkos",
-         "pos": "W",
-         "pp": "PP1"
-        },
-        {
-         "n": "Mavrik Bourque",
-         "pos": "W",
-         "pp": "PP2"
-        },
-        {
-         "n": "Ryan O'Reilly",
-         "pos": "C",
-         "pp": "PP1"
-        }
-       ]
-      },
-      {
-       "label": "Line 2",
-       "players": [
-        {
-         "n": "Shane Wright",
-         "pos": "C",
-         "pp": "PP2"
-        },
-        {
-         "n": "Nils Hoglander",
-         "pos": "W",
-         "pp": "PP2"
-        },
-        {
-         "n": "Filip Forsberg",
-         "pos": "W",
-         "pp": "PP1"
-        }
-       ]
-      },
-      {
-       "label": "Line 3",
-       "players": [
-        {
-         "n": "Alexander Kerfoot",
-         "pos": "C",
-         "pp": "PP2"
-        },
-        {
-         "n": "Nino Niederreiter",
-         "pos": "W",
-         "pp": ""
-        },
-        {
-         "n": "Jonathan Marchessault",
-         "pos": "W",
-         "pp": "PP1"
-        }
-       ]
-      },
-      {
-       "label": "Line 4",
-       "players": [
-        {
-         "n": "Jack Drury",
-         "pos": "C",
-         "pp": ""
-        },
-        {
-         "n": "Ross Colton",
-         "pos": "W",
-         "pp": "PP2"
-        },
-        {
-         "n": "Adam Edstrom",
-         "pos": "W",
-         "pp": ""
-        }
-       ]
-      },
-      {
-       "label": "Defensive Pairs",
-       "players": [
-        {
-         "n": "Adam Wilsby",
-         "pos": "D",
-         "pp": ""
-        },
-        {
-         "n": "Roman Josi",
-         "pos": "D",
-         "pp": "PP1"
-        },
-        {
-         "n": "Daemon Hunt",
-         "pos": "D",
-         "pp": ""
-        },
-        {
-         "n": "Brady Skjei",
-         "pos": "D",
-         "pp": "PP2"
-        },
-        {
-         "n": "Nicolas Hague",
-         "pos": "D",
-         "pp": ""
-        },
-        {
-         "n": "Jayden Struble",
+         "n": "Brenden Dillon",
          "pos": "D",
          "pp": ""
         }
@@ -1734,30 +1485,30 @@
   },
   {
    "time": "8:00 PM ET",
-   "away": "Columbus Blue Jackets",
-   "home": "Washington Capitals",
+   "away": "Colorado Avalanche",
+   "home": "Anaheim Ducks",
    "teams": [
     {
-     "team": "Columbus Blue Jackets",
-     "goalie": "Jet Greaves",
+     "team": "Colorado Avalanche",
+     "goalie": "Scott Wedgewood",
      "groups": [
       {
        "label": "Line 1",
        "players": [
         {
-         "n": "Valeri Nichushkin",
-         "pos": "W",
-         "pp": "PP2"
-        },
-        {
-         "n": "Charlie Coyle",
+         "n": "Nathan MacKinnon",
          "pos": "C",
          "pp": "PP1"
         },
         {
-         "n": "Cole Sillinger",
+         "n": "Martin Necas",
          "pos": "W",
-         "pp": ""
+         "pp": "PP1"
+        },
+        {
+         "n": "Artturi Lehkonen",
+         "pos": "W",
+         "pp": "PP2"
         }
        ]
       },
@@ -1765,19 +1516,19 @@
        "label": "Line 2",
        "players": [
         {
-         "n": "Matthew Knies",
+         "n": "T.J. Hughes",
+         "pos": "W",
+         "pp": "PP2"
+        },
+        {
+         "n": "Gabriel Landeskog",
          "pos": "W",
          "pp": "PP1"
         },
         {
-         "n": "Kent Johnson",
-         "pos": "W",
-         "pp": "PP1"
-        },
-        {
-         "n": "Luca Del Bel Belluz",
+         "n": "Brock Nelson",
          "pos": "C",
-         "pp": "PP1"
+         "pp": "PP2"
         }
        ]
       },
@@ -1785,19 +1536,19 @@
        "label": "Line 3",
        "players": [
         {
-         "n": "Sean Monahan",
-         "pos": "C",
+         "n": "Jaden Schwartz",
+         "pos": "W",
          "pp": "PP2"
         },
         {
-         "n": "Mikael Pyyhtia",
+         "n": "Fedor Svechkov",
          "pos": "W",
          "pp": ""
         },
         {
-         "n": "Conor Garland",
-         "pos": "W",
-         "pp": "PP2"
+         "n": "Nazem Kadri",
+         "pos": "C",
+         "pp": "PP1"
         }
        ]
       },
@@ -1805,18 +1556,18 @@
        "label": "Line 4",
        "players": [
         {
-         "n": "Ryan Lomberg",
+         "n": "Parker Kelly",
          "pos": "W",
          "pp": ""
         },
         {
-         "n": "Isac Lundestrom",
+         "n": "Zachary L'Heureux",
+         "pos": "W",
+         "pp": ""
+        },
+        {
+         "n": "Nicolas Roy",
          "pos": "C",
-         "pp": ""
-        },
-        {
-         "n": "Jack Williams",
-         "pos": "W",
          "pp": ""
         }
        ]
@@ -1825,32 +1576,32 @@
        "label": "Defensive Pairs",
        "players": [
         {
-         "n": "Damon Severson",
+         "n": "Brett Kulak",
          "pos": "D",
-         "pp": "PP2"
+         "pp": ""
         },
         {
-         "n": "Zach Werenski",
+         "n": "Cale Makar",
          "pos": "D",
          "pp": "PP1"
         },
         {
-         "n": "Denton Mateychuk",
+         "n": "Sam Malinski",
          "pos": "D",
          "pp": ""
         },
         {
-         "n": "Ivan Provorov",
+         "n": "Devon Toews",
          "pos": "D",
          "pp": "PP2"
         },
         {
-         "n": "Jake Christiansen",
+         "n": "Mike Reilly",
          "pos": "D",
          "pp": ""
         },
         {
-         "n": "Dante Fabbro",
+         "n": "Brent Burns",
          "pos": "D",
          "pp": ""
         }
@@ -1859,26 +1610,26 @@
      ]
     },
     {
-     "team": "Washington Capitals",
-     "goalie": "Logan Thompson",
+     "team": "Anaheim Ducks",
+     "goalie": "Ville Husso",
      "groups": [
       {
        "label": "Line 1",
        "players": [
         {
-         "n": "Aliaksei Protas",
+         "n": "Cutter Gauthier",
          "pos": "W",
-         "pp": ""
+         "pp": "PP1"
         },
         {
-         "n": "Tom Wilson",
-         "pos": "W",
-         "pp": "PP2"
-        },
-        {
-         "n": "Pierre-Luc Dubois",
+         "n": "Leo Carlsson",
          "pos": "C",
          "pp": "PP1"
+        },
+        {
+         "n": "Nikita Nesterenko",
+         "pos": "W",
+         "pp": ""
         }
        ]
       },
@@ -1886,17 +1637,17 @@
        "label": "Line 2",
        "players": [
         {
-         "n": "Ilya Protas",
+         "n": "Alex Killorn",
+         "pos": "W",
+         "pp": "PP2"
+        },
+        {
+         "n": "Mikael Granlund",
          "pos": "C",
          "pp": "PP1"
         },
         {
-         "n": "Alex Tuch",
-         "pos": "W",
-         "pp": "PP1"
-        },
-        {
-         "n": "Ryan Leonard",
+         "n": "Beckett Sennecke",
          "pos": "W",
          "pp": "PP1"
         }
@@ -1906,515 +1657,17 @@
        "label": "Line 3",
        "players": [
         {
-         "n": "Ethen Frank",
+         "n": "Nico Myatovic",
          "pos": "W",
          "pp": ""
         },
         {
-         "n": "Dylan Strome",
+         "n": "Ryan Poehling",
          "pos": "C",
          "pp": "PP2"
         },
         {
-         "n": "Anthony Beauvillier",
-         "pos": "W",
-         "pp": ""
-        }
-       ]
-      },
-      {
-       "label": "Line 4",
-       "players": [
-        {
-         "n": "Ivan Miroshnichenko",
-         "pos": "W",
-         "pp": ""
-        },
-        {
-         "n": "Justin Sourdif",
-         "pos": "C",
-         "pp": "PP2"
-        },
-        {
-         "n": "Alex Ovechkin",
-         "pos": "W",
-         "pp": "PP2"
-        }
-       ]
-      },
-      {
-       "label": "Defensive Pairs",
-       "players": [
-        {
-         "n": "Rasmus Sandin",
-         "pos": "D",
-         "pp": "PP2"
-        },
-        {
-         "n": "Matt Roy",
-         "pos": "D",
-         "pp": ""
-        },
-        {
-         "n": "Martin Fehervary",
-         "pos": "D",
-         "pp": ""
-        },
-        {
-         "n": "Vincent Desharnais",
-         "pos": "D",
-         "pp": ""
-        },
-        {
-         "n": "Cole Hutson",
-         "pos": "D",
-         "pp": "PP1"
-        },
-        {
-         "n": "Timothy Liljegren",
-         "pos": "D",
-         "pp": ""
-        }
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "time": "10:00 PM ET",
-   "away": "Utah Hockey Club",
-   "home": "Los Angeles Kings",
-   "teams": [
-    {
-     "team": "Utah Hockey Club",
-     "goalie": "Karel Vejmelka",
-     "groups": [
-      {
-       "label": "Line 1",
-       "players": [
-        {
-         "n": "Clayton Keller",
-         "pos": "W",
-         "pp": "PP1"
-        },
-        {
-         "n": "Nick Schmaltz",
-         "pos": "W",
-         "pp": "PP1"
-        },
-        {
-         "n": "Vincent Trocheck",
-         "pos": "C",
-         "pp": "PP2"
-        }
-       ]
-      },
-      {
-       "label": "Line 2",
-       "players": [
-        {
-         "n": "Dylan Guenther",
-         "pos": "W",
-         "pp": "PP1"
-        },
-        {
-         "n": "Anders Lee",
-         "pos": "W",
-         "pp": "PP2"
-        },
-        {
-         "n": "Logan Cooley",
-         "pos": "C",
-         "pp": "PP1"
-        }
-       ]
-      },
-      {
-       "label": "Line 3",
-       "players": [
-        {
-         "n": "Lawson Crouse",
-         "pos": "W",
-         "pp": ""
-        },
-        {
-         "n": "Barrett Hayton",
-         "pos": "C",
-         "pp": "PP2"
-        },
-        {
-         "n": "Jack McBain",
-         "pos": "W",
-         "pp": ""
-        }
-       ]
-      },
-      {
-       "label": "Line 4",
-       "players": [
-        {
-         "n": "Kailer Yamamoto",
-         "pos": "W",
-         "pp": "PP2"
-        },
-        {
-         "n": "Yegor Borikov",
-         "pos": "W",
-         "pp": ""
-        },
-        {
-         "n": "Kevin Stenlund",
-         "pos": "C",
-         "pp": ""
-        }
-       ]
-      },
-      {
-       "label": "Defensive Pairs",
-       "players": [
-        {
-         "n": "Mikhail Sergachev",
-         "pos": "D",
-         "pp": "PP1"
-        },
-        {
-         "n": "Andrew Peeke",
-         "pos": "D",
-         "pp": ""
-        },
-        {
-         "n": "Dmitri Simashev",
-         "pos": "D",
-         "pp": "PP2"
-        },
-        {
-         "n": "MacKenzie Weegar",
-         "pos": "D",
-         "pp": ""
-        },
-        {
-         "n": "John Marino",
-         "pos": "D",
-         "pp": ""
-        },
-        {
-         "n": "Nate Schmidt",
-         "pos": "D",
-         "pp": ""
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "team": "Los Angeles Kings",
-     "goalie": "Anton Forsberg",
-     "groups": [
-      {
-       "label": "Line 1",
-       "players": [
-        {
-         "n": "Alex Laferriere",
-         "pos": "C",
-         "pp": "PP1"
-        },
-        {
-         "n": "Adrian Kempe",
-         "pos": "W",
-         "pp": "PP1"
-        },
-        {
-         "n": "Artemi Panarin",
-         "pos": "W",
-         "pp": "PP1"
-        }
-       ]
-      },
-      {
-       "label": "Line 2",
-       "players": [
-        {
-         "n": "Quinton Byfield",
-         "pos": "C",
-         "pp": "PP1"
-        },
-        {
-         "n": "Mats Zuccarello",
-         "pos": "W",
-         "pp": "PP2"
-        },
-        {
-         "n": "Kevin Fiala",
-         "pos": "W",
-         "pp": "PP2"
-        }
-       ]
-      },
-      {
-       "label": "Line 3",
-       "players": [
-        {
-         "n": "Trevor Moore",
-         "pos": "W",
-         "pp": ""
-        },
-        {
-         "n": "Joel Armia",
-         "pos": "W",
-         "pp": "PP2"
-        },
-        {
-         "n": "Erik Haula",
-         "pos": "C",
-         "pp": "PP2"
-        }
-       ]
-      },
-      {
-       "label": "Line 4",
-       "players": [
-        {
-         "n": "Alex Turcotte",
-         "pos": "W",
-         "pp": ""
-        },
-        {
-         "n": "Scott Laughton",
-         "pos": "C",
-         "pp": ""
-        },
-        {
-         "n": "Andre Lee",
-         "pos": "W",
-         "pp": ""
-        }
-       ]
-      },
-      {
-       "label": "Defensive Pairs",
-       "players": [
-        {
-         "n": "Erik Gustafsson",
-         "pos": "D",
-         "pp": "PP2"
-        },
-        {
-         "n": "Brandt Clarke",
-         "pos": "D",
-         "pp": "PP1"
-        },
-        {
-         "n": "Drew Doughty",
-         "pos": "D",
-         "pp": ""
-        },
-        {
-         "n": "Joel Edmundson",
-         "pos": "D",
-         "pp": ""
-        },
-        {
-         "n": "Brian Dumoulin",
-         "pos": "D",
-         "pp": ""
-        },
-        {
-         "n": "Mikey Anderson",
-         "pos": "D",
-         "pp": ""
-        }
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "time": "10:00 PM ET",
-   "away": "Vegas Golden Knights",
-   "home": "San Jose Sharks",
-   "teams": [
-    {
-     "team": "Vegas Golden Knights",
-     "goalie": "Adin Hill",
-     "groups": [
-      {
-       "label": "Line 1",
-       "players": [
-        {
-         "n": "Mark Stone",
-         "pos": "W",
-         "pp": "PP1"
-        },
-        {
-         "n": "Ivan Barbashev",
-         "pos": "W",
-         "pp": "PP2"
-        },
-        {
-         "n": "Jack Eichel",
-         "pos": "C",
-         "pp": "PP1"
-        }
-       ]
-      },
-      {
-       "label": "Line 2",
-       "players": [
-        {
-         "n": "William Karlsson",
-         "pos": "C",
-         "pp": "PP2"
-        },
-        {
-         "n": "Trevor Connelly",
-         "pos": "W",
-         "pp": "PP1"
-        },
-        {
-         "n": "Mitch Marner",
-         "pos": "W",
-         "pp": "PP1"
-        }
-       ]
-      },
-      {
-       "label": "Line 3",
-       "players": [
-        {
-         "n": "Braeden Bowman",
-         "pos": "W",
-         "pp": "PP2"
-        },
-        {
-         "n": "Raphael Lavoie",
-         "pos": "W",
-         "pp": ""
-        },
-        {
-         "n": "Tomas Hertl",
-         "pos": "C",
-         "pp": "PP1"
-        }
-       ]
-      },
-      {
-       "label": "Line 4",
-       "players": [
-        {
-         "n": "Jonas Rondbjerg",
-         "pos": "W",
-         "pp": ""
-        },
-        {
-         "n": "Marc Gatcomb",
-         "pos": "W",
-         "pp": ""
-        },
-        {
-         "n": "Nic Dowd",
-         "pos": "C",
-         "pp": ""
-        }
-       ]
-      },
-      {
-       "label": "Defensive Pairs",
-       "players": [
-        {
-         "n": "Shea Theodore",
-         "pos": "D",
-         "pp": "PP2"
-        },
-        {
-         "n": "Brayden McNabb",
-         "pos": "D",
-         "pp": ""
-        },
-        {
-         "n": "Jeremy Lauzon",
-         "pos": "D",
-         "pp": ""
-        },
-        {
-         "n": "Noah Hanifin",
-         "pos": "D",
-         "pp": "PP2"
-        },
-        {
-         "n": "Dylan Coghlan",
-         "pos": "D",
-         "pp": ""
-        },
-        {
-         "n": "Parker Wotherspoon",
-         "pos": "D",
-         "pp": ""
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "team": "San Jose Sharks",
-     "goalie": "Alex Nedeljkovic",
-     "groups": [
-      {
-       "label": "Line 1",
-       "players": [
-        {
-         "n": "Ivar Stenberg",
-         "pos": "W",
-         "pp": "PP1"
-        },
-        {
-         "n": "Will Smith",
-         "pos": "W",
-         "pp": "PP1"
-        },
-        {
-         "n": "Macklin Celebrini",
-         "pos": "C",
-         "pp": "PP1"
-        }
-       ]
-      },
-      {
-       "label": "Line 2",
-       "players": [
-        {
-         "n": "Alexander Wennberg",
-         "pos": "C",
-         "pp": "PP1"
-        },
-        {
-         "n": "Kiefer Sherwood",
-         "pos": "W",
-         "pp": "PP2"
-        },
-        {
-         "n": "Tyler Toffoli",
-         "pos": "W",
-         "pp": "PP2"
-        }
-       ]
-      },
-      {
-       "label": "Line 3",
-       "players": [
-        {
-         "n": "Mason Marchment",
-         "pos": "W",
-         "pp": "PP2"
-        },
-        {
-         "n": "Collin Graf",
-         "pos": "W",
-         "pp": ""
-        },
-        {
-         "n": "Adam Gaudette",
+         "n": "Judd Caulfield",
          "pos": "W",
          "pp": "PP2"
         }
@@ -2424,145 +1677,17 @@
        "label": "Line 4",
        "players": [
         {
-         "n": "Barclay Goodrow",
-         "pos": "W",
-         "pp": ""
-        },
-        {
-         "n": "Ty Dellandrea",
-         "pos": "W",
-         "pp": ""
-        },
-        {
-         "n": "Zack Ostapchuk",
-         "pos": "C",
-         "pp": ""
-        }
-       ]
-      },
-      {
-       "label": "Defensive Pairs",
-       "players": [
-        {
-         "n": "Michael Kesselring",
-         "pos": "D",
-         "pp": ""
-        },
-        {
-         "n": "Darnell Nurse",
-         "pos": "D",
-         "pp": ""
-        },
-        {
-         "n": "Sam Dickinson",
-         "pos": "D",
-         "pp": ""
-        },
-        {
-         "n": "Jacob Trouba",
-         "pos": "D",
-         "pp": ""
-        },
-        {
-         "n": "Dmitry Orlov",
-         "pos": "D",
-         "pp": "PP2"
-        },
-        {
-         "n": "Luca Cagnoni",
-         "pos": "D",
-         "pp": "PP1"
-        }
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "time": "10:00 PM ET",
-   "away": "Vancouver Canucks",
-   "home": "Calgary Flames",
-   "teams": [
-    {
-     "team": "Vancouver Canucks",
-     "goalie": "Leevi Merilainen",
-     "groups": [
-      {
-       "label": "Line 1",
-       "players": [
-        {
-         "n": "Liam Ohgren",
-         "pos": "W",
-         "pp": "PP1"
-        },
-        {
-         "n": "Marco Rossi",
-         "pos": "C",
-         "pp": "PP1"
-        },
-        {
-         "n": "Brock Boeser",
-         "pos": "W",
-         "pp": "PP1"
-        }
-       ]
-      },
-      {
-       "label": "Line 2",
-       "players": [
-        {
-         "n": "Ty Mueller",
+         "n": "Anton Wahlberg",
          "pos": "C",
          "pp": ""
         },
         {
-         "n": "Drew O'Connor",
-         "pos": "W",
-         "pp": "PP2"
-        },
-        {
-         "n": "Linus Karlsson",
-         "pos": "W",
-         "pp": "PP2"
-        }
-       ]
-      },
-      {
-       "label": "Line 3",
-       "players": [
-        {
-         "n": "Jonathan Lekkerimaki",
-         "pos": "W",
-         "pp": "PP1"
-        },
-        {
-         "n": "Brendan Gallagher",
+         "n": "Sam Colangelo",
          "pos": "W",
          "pp": ""
         },
         {
-         "n": "Jacob Quillan",
-         "pos": "C",
-         "pp": ""
-        }
-       ]
-      },
-      {
-       "label": "Line 4",
-       "players": [
-        {
-         "n": "Chase Wouters",
-         "pos": "C",
-         "pp": ""
-        },
-        {
-         "n": "Paul Cotter",
-         "pos": "W",
-         "pp": "PP2"
-        },
-        {
-         "n": "Arshdeep Bains",
+         "n": "A.J. Greer",
          "pos": "W",
          "pp": ""
         }
@@ -2572,153 +1697,32 @@
        "label": "Defensive Pairs",
        "players": [
         {
-         "n": "Elias Nils Pettersson",
+         "n": "Ian Moore",
          "pos": "D",
          "pp": ""
         },
         {
-         "n": "Filip Hronek",
+         "n": "Jackson LaCombe",
          "pos": "D",
          "pp": "PP1"
         },
         {
-         "n": "Tom Willander",
+         "n": "Tristan Luneau",
          "pos": "D",
          "pp": "PP2"
         },
         {
-         "n": "Jamie Oleksiak",
-         "pos": "D",
-         "pp": ""
-        },
-        {
-         "n": "Luke Schenn",
-         "pos": "D",
-         "pp": ""
-        },
-        {
-         "n": "Kirill Kudryavtsev",
+         "n": "Stian Solberg",
          "pos": "D",
          "pp": "PP2"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "team": "Calgary Flames",
-     "goalie": "Dustin Wolf",
-     "groups": [
-      {
-       "label": "Line 1",
-       "players": [
-        {
-         "n": "Matvei Gridin",
-         "pos": "W",
-         "pp": "PP1"
         },
         {
-         "n": "Martin Pospisil",
-         "pos": "C",
-         "pp": ""
-        },
-        {
-         "n": "Jonathan Huberdeau",
-         "pos": "W",
-         "pp": "PP2"
-        }
-       ]
-      },
-      {
-       "label": "Line 2",
-       "players": [
-        {
-         "n": "Mikael Backlund",
-         "pos": "C",
-         "pp": ""
-        },
-        {
-         "n": "Matt Coronato",
-         "pos": "W",
-         "pp": "PP1"
-        },
-        {
-         "n": "Yegor Sharangovich",
-         "pos": "W",
-         "pp": "PP2"
-        }
-       ]
-      },
-      {
-       "label": "Line 3",
-       "players": [
-        {
-         "n": "Aydar Suniev",
-         "pos": "W",
-         "pp": "PP2"
-        },
-        {
-         "n": "Morgan Frost",
-         "pos": "C",
-         "pp": "PP1"
-        },
-        {
-         "n": "Joel Farabee",
-         "pos": "W",
-         "pp": "PP1"
-        }
-       ]
-      },
-      {
-       "label": "Line 4",
-       "players": [
-        {
-         "n": "Adam Klapka",
-         "pos": "W",
-         "pp": "PP2"
-        },
-        {
-         "n": "Jonathan Castagna",
-         "pos": "C",
-         "pp": ""
-        },
-        {
-         "n": "Ryan Strome",
-         "pos": "W",
-         "pp": "PP2"
-        }
-       ]
-      },
-      {
-       "label": "Defensive Pairs",
-       "players": [
-        {
-         "n": "Simon Nemec",
-         "pos": "D",
-         "pp": "PP1"
-        },
-        {
-         "n": "Jacob Middleton",
+         "n": "Pavel Mintyukov",
          "pos": "D",
          "pp": ""
         },
         {
-         "n": "Zach Whitecloud",
-         "pos": "D",
-         "pp": ""
-        },
-        {
-         "n": "Joel Hanley",
-         "pos": "D",
-         "pp": ""
-        },
-        {
-         "n": "Yan Kuznetsov",
-         "pos": "D",
-         "pp": ""
-        },
-        {
-         "n": "Brayden Pachal",
+         "n": "Drew Helleson",
          "pos": "D",
          "pp": ""
         }
