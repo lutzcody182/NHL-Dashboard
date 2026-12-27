@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-27",
- "updated": "2026-12-27T21:35:09.480Z",
+ "updated": "2026-12-27T23:04:57.679Z",
  "games": [
   {
    "time": "3:00 PM ET",
@@ -641,9 +641,9 @@
          "pp": "PP1"
         },
         {
-         "n": "Cole Sillinger",
-         "pos": "W",
-         "pp": ""
+         "n": "Sean Monahan",
+         "pos": "C",
+         "pp": "PP2"
         }
        ]
       },
@@ -671,12 +671,12 @@
        "label": "Line 3",
        "players": [
         {
-         "n": "Sean Monahan",
-         "pos": "C",
-         "pp": "PP2"
+         "n": "Ryan Lomberg",
+         "pos": "W",
+         "pp": ""
         },
         {
-         "n": "Jack Williams",
+         "n": "Cole Sillinger",
          "pos": "W",
          "pp": ""
         },
@@ -691,11 +691,6 @@
        "label": "Line 4",
        "players": [
         {
-         "n": "Ryan Lomberg",
-         "pos": "W",
-         "pp": ""
-        },
-        {
          "n": "Mikael Pyyhtia",
          "pos": "W",
          "pp": ""
@@ -703,6 +698,11 @@
         {
          "n": "Isac Lundestrom",
          "pos": "C",
+         "pp": ""
+        },
+        {
+         "n": "Jack Williams",
+         "pos": "W",
          "pp": ""
         }
        ]
