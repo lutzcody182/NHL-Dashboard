@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-26",
- "updated": "2026-12-26T23:05:08.685Z",
+ "updated": "2026-12-27T00:00:24.538Z",
  "games": [
   {
    "time": "6:00 PM ET",
@@ -960,7 +960,7 @@
        "label": "Defensive Pairs",
        "players": [
         {
-         "n": "Mason Lohrei",
+         "n": "Jonathan Aspirot",
          "pos": "D",
          "pp": ""
         },
@@ -980,7 +980,7 @@
          "pp": "PP2"
         },
         {
-         "n": "Jonathan Aspirot",
+         "n": "Mason Lohrei",
          "pos": "D",
          "pp": ""
         },
@@ -1498,7 +1498,7 @@
         {
          "n": "Andrew Copp",
          "pos": "C",
-         "pp": "PP2"
+         "pp": "PP1"
         },
         {
          "n": "Lucas Raymond",
@@ -1506,9 +1506,9 @@
          "pp": "PP1"
         },
         {
-         "n": "Viktor Arvidsson",
+         "n": "Marco Kasper",
          "pos": "W",
-         "pp": "PP1"
+         "pp": "PP2"
         }
        ]
       },
@@ -1528,7 +1528,7 @@
         {
          "n": "Michael Brandsegg-Nygard",
          "pos": "W",
-         "pp": ""
+         "pp": "PP2"
         }
        ]
       },
@@ -1561,9 +1561,9 @@
          "pp": ""
         },
         {
-         "n": "Marco Kasper",
+         "n": "Michael Rasmussen",
          "pos": "W",
-         "pp": "PP2"
+         "pp": ""
         },
         {
          "n": "Carter Mazur",
