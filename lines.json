@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-27",
- "updated": "2026-12-27T19:00:35.652Z",
+ "updated": "2026-12-27T20:00:33.977Z",
  "games": [
   {
    "time": "3:00 PM ET",
@@ -24,7 +24,7 @@
         {
          "n": "Travis Konecny",
          "pos": "W",
-         "pp": "PP1"
+         "pp": "PP2"
         },
         {
          "n": "Christian Dvorak",
@@ -82,9 +82,9 @@
          "pp": ""
         },
         {
-         "n": "Michael Bunting",
+         "n": "Porter Martone",
          "pos": "W",
-         "pp": ""
+         "pp": "PP1"
         },
         {
          "n": "Sean Couturier",
@@ -190,7 +190,7 @@
         {
          "n": "Ryan Greene",
          "pos": "C",
-         "pp": ""
+         "pp": "PP2"
         }
        ]
       },
@@ -208,9 +208,9 @@
          "pp": ""
         },
         {
-         "n": "Andrew Mangiapane",
+         "n": "Jordan Greenway",
          "pos": "W",
-         "pp": "PP2"
+         "pp": ""
         }
        ]
       },
@@ -1344,12 +1344,12 @@
         {
          "n": "Frederic Brunet",
          "pos": "D",
-         "pp": "PP2"
+         "pp": ""
         },
         {
          "n": "Mason Lohrei",
          "pos": "D",
-         "pp": ""
+         "pp": "PP2"
         },
         {
          "n": "Henri Jokiharju",
