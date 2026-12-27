@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-27",
- "updated": "2026-12-27T13:00:28.422Z",
+ "updated": "2026-12-27T19:00:35.652Z",
  "games": [
   {
    "time": "3:00 PM ET",
@@ -260,7 +260,7 @@
    "teams": [
     {
      "team": "New York Rangers",
-     "goalie": "Dylan Garand",
+     "goalie": "Joonas Korpisalo",
      "groups": [
       {
        "label": "Line 1",
@@ -1184,12 +1184,12 @@
          "pp": "PP2"
         },
         {
-         "n": "Florian Xhekaj",
+         "n": "Owen Beck",
          "pos": "W",
          "pp": ""
         },
         {
-         "n": "Owen Beck",
+         "n": "Brett Berard",
          "pos": "W",
          "pp": ""
         }
