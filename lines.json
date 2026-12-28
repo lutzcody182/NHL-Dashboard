@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-27",
- "updated": "2026-12-27T23:04:57.679Z",
+ "updated": "2026-12-28T00:00:28.691Z",
  "games": [
   {
    "time": "3:00 PM ET",
@@ -943,6 +943,11 @@
          "n": "Kyle MacLean",
          "pos": "W",
          "pp": ""
+        },
+        {
+         "n": "Pierre Engvall",
+         "pos": "W",
+         "pp": ""
         }
        ]
       },
@@ -1114,6 +1119,11 @@
        "label": "Line 1",
        "players": [
         {
+         "n": "Zachary Bolduc",
+         "pos": "W",
+         "pp": "PP1"
+        },
+        {
          "n": "Nick Suzuki",
          "pos": "C",
          "pp": "PP1"
@@ -1122,11 +1132,6 @@
          "n": "Cole Caufield",
          "pos": "W",
          "pp": "PP1"
-        },
-        {
-         "n": "Alex Newhook",
-         "pos": "W",
-         "pp": "PP2"
         }
        ]
       },
@@ -1154,17 +1159,17 @@
        "label": "Line 3",
        "players": [
         {
-         "n": "Phillip Danault",
-         "pos": "C",
-         "pp": ""
-        },
-        {
-         "n": "Zachary Bolduc",
-         "pos": "W",
-         "pp": "PP1"
-        },
-        {
          "n": "Alexandre Texier",
+         "pos": "W",
+         "pp": "PP2"
+        },
+        {
+         "n": "Oliver Kapanen",
+         "pos": "W",
+         "pp": "PP2"
+        },
+        {
+         "n": "Alex Newhook",
          "pos": "W",
          "pp": "PP2"
         }
@@ -1174,9 +1179,9 @@
        "label": "Line 4",
        "players": [
         {
-         "n": "Oliver Kapanen",
-         "pos": "W",
-         "pp": "PP2"
+         "n": "Phillip Danault",
+         "pos": "C",
+         "pp": ""
         },
         {
          "n": "Owen Beck",
