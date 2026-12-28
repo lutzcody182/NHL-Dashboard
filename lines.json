@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-28",
- "updated": "2026-12-28T16:03:43.714Z",
+ "updated": "2026-12-28T16:30:21.332Z",
  "games": [
   {
    "time": "2:00 PM ET",
@@ -381,7 +381,7 @@
     },
     {
      "team": "Florida Panthers",
-     "goalie": "Jacob Markstrom",
+     "goalie": "Akira Schmid",
      "groups": [
       {
        "label": "Line 1",
@@ -452,12 +452,12 @@
          "pp": ""
         },
         {
-         "n": "Garnet Hathaway",
+         "n": "Sandis Vilmanis",
          "pos": "W",
          "pp": ""
         },
         {
-         "n": "Bokondji Imama",
+         "n": "Garnet Hathaway",
          "pos": "W",
          "pp": ""
         }
@@ -1174,17 +1174,17 @@
        "label": "Line 3",
        "players": [
         {
+         "n": "Jason Zucker",
+         "pos": "W",
+         "pp": "PP2"
+        },
+        {
          "n": "Jiri Kulich",
          "pos": "C",
          "pp": "PP2"
         },
         {
          "n": "Justin Danforth",
-         "pos": "W",
-         "pp": ""
-        },
-        {
-         "n": "Tyson Kozak",
          "pos": "W",
          "pp": ""
         }
@@ -1199,12 +1199,12 @@
          "pp": ""
         },
         {
-         "n": "Jason Polin",
+         "n": "Beck Malenstyn",
          "pos": "W",
-         "pp": "PP2"
+         "pp": ""
         },
         {
-         "n": "Beck Malenstyn",
+         "n": "Tyson Kozak",
          "pos": "W",
          "pp": ""
         }
@@ -1385,7 +1385,7 @@
         {
          "n": "Viggo Bjorck",
          "pos": "W",
-         "pp": "PP2"
+         "pp": "PP1"
         },
         {
          "n": "Mark Scheifele",
@@ -1415,7 +1415,7 @@
         {
          "n": "Morgan Barron",
          "pos": "C",
-         "pp": "PP1"
+         "pp": "PP2"
         }
        ]
       },
