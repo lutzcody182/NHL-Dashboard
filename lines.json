@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-28",
- "updated": "2026-12-28T19:05:04.377Z",
+ "updated": "2026-12-28T19:35:10.849Z",
  "games": [
   {
    "time": "2:00 PM ET",
@@ -1342,9 +1342,9 @@
        "label": "Defensive Pairs",
        "players": [
         {
-         "n": "Michael Kesselring",
+         "n": "Luca Cagnoni",
          "pos": "D",
-         "pp": ""
+         "pp": "PP1"
         },
         {
          "n": "Darnell Nurse",
@@ -1367,9 +1367,9 @@
          "pp": "PP2"
         },
         {
-         "n": "Luca Cagnoni",
+         "n": "Michael Kesselring",
          "pos": "D",
-         "pp": "PP1"
+         "pp": ""
         }
        ]
       }
@@ -1611,7 +1611,7 @@
          "pp": ""
         },
         {
-         "n": "Mikey Anderson",
+         "n": "Cody Ceci",
          "pos": "D",
          "pp": ""
         }
