@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-28",
- "updated": "2026-12-28T16:30:21.332Z",
+ "updated": "2026-12-28T19:05:04.377Z",
  "games": [
   {
    "time": "2:00 PM ET",
@@ -163,12 +163,12 @@
          "pp": "PP1"
         },
         {
-         "n": "Ryan Hartman",
+         "n": "Danila Yurov",
          "pos": "C",
          "pp": "PP2"
         },
         {
-         "n": "Bobby Brink",
+         "n": "Blake Coleman",
          "pos": "W",
          "pp": "PP2"
         }
@@ -178,12 +178,12 @@
        "label": "Line 3",
        "players": [
         {
-         "n": "Danila Yurov",
-         "pos": "C",
-         "pp": "PP2"
+         "n": "Marcus Foligno",
+         "pos": "W",
+         "pp": ""
         },
         {
-         "n": "Blake Coleman",
+         "n": "Bobby Brink",
          "pos": "W",
          "pp": "PP2"
         },
@@ -198,17 +198,17 @@
        "label": "Line 4",
        "players": [
         {
-         "n": "Marcus Foligno",
+         "n": "Nick Foligno",
          "pos": "W",
          "pp": ""
         },
         {
-         "n": "Nico Sturm",
+         "n": "Ryan Hartman",
          "pos": "C",
-         "pp": ""
+         "pp": "PP2"
         },
         {
-         "n": "Nick Foligno",
+         "n": "Rieger Lorenz",
          "pos": "W",
          "pp": ""
         }
@@ -537,12 +537,12 @@
         {
          "n": "Anthony Cirelli",
          "pos": "C",
-         "pp": "PP2"
+         "pp": "PP1"
         },
         {
-         "n": "Brandon Hagel",
-         "pos": "W",
-         "pp": "PP1"
+         "n": "Dominic James",
+         "pos": "C",
+         "pp": "PP2"
         },
         {
          "n": "Jake Guentzel",
@@ -570,7 +570,7 @@
        "label": "Line 4",
        "players": [
         {
-         "n": "Sam O'Reilly",
+         "n": "Lucas Mercuri",
          "pos": "C",
          "pp": "PP2"
         },
@@ -957,7 +957,7 @@
         {
          "n": "Justin Sourdif",
          "pos": "C",
-         "pp": "PP2"
+         "pp": ""
         }
        ]
       },
@@ -965,22 +965,22 @@
        "label": "Defensive Pairs",
        "players": [
         {
-         "n": "Rasmus Sandin",
-         "pos": "D",
-         "pp": "PP2"
-        },
-        {
          "n": "Matt Roy",
          "pos": "D",
          "pp": ""
         },
         {
-         "n": "Martin Fehervary",
+         "n": "Jakob Chychrun",
          "pos": "D",
-         "pp": ""
+         "pp": "PP2"
         },
         {
-         "n": "Vincent Desharnais",
+         "n": "Rasmus Sandin",
+         "pos": "D",
+         "pp": "PP2"
+        },
+        {
+         "n": "Martin Fehervary",
          "pos": "D",
          "pp": ""
         },
@@ -990,7 +990,7 @@
          "pp": "PP1"
         },
         {
-         "n": "Timothy Liljegren",
+         "n": "Vincent Desharnais",
          "pos": "D",
          "pp": ""
         }
@@ -1332,8 +1332,8 @@
          "pp": ""
         },
         {
-         "n": "Zack Ostapchuk",
-         "pos": "C",
+         "n": "Cam Lund",
+         "pos": "W",
          "pp": ""
         }
        ]
@@ -1483,7 +1483,7 @@
          "pp": ""
         },
         {
-         "n": "Henry Thrun",
+         "n": "Dylan DeMelo",
          "pos": "D",
          "pp": ""
         }
@@ -1621,7 +1621,7 @@
     },
     {
      "team": "Vancouver Canucks",
-     "goalie": "Leevi Merilainen",
+     "goalie": "Kevin Lankinen",
      "groups": [
       {
        "label": "Line 1",
