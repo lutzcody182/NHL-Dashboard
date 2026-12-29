@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-29",
- "updated": "2026-12-29T23:04:59.103Z",
+ "updated": "2026-12-29T23:34:38.454Z",
  "games": [
   {
    "time": "7:00 PM ET",
@@ -29,7 +29,7 @@
         {
          "n": "Michael Brandsegg-Nygard",
          "pos": "W",
-         "pp": ""
+         "pp": "PP1"
         }
        ]
       },
@@ -104,7 +104,7 @@
         {
          "n": "Simon Edvinsson",
          "pos": "D",
-         "pp": "PP1"
+         "pp": ""
         },
         {
          "n": "Justin Faulk",
