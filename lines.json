@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-29",
- "updated": "2026-12-29T17:05:06.187Z",
+ "updated": "2026-12-29T17:30:19.045Z",
  "games": [
   {
    "time": "7:00 PM ET",
@@ -940,12 +940,12 @@
          "pp": ""
         },
         {
-         "n": "Owen Beck",
+         "n": "Florian Xhekaj",
          "pos": "W",
          "pp": ""
         },
         {
-         "n": "Brett Berard",
+         "n": "Owen Beck",
          "pos": "W",
          "pp": ""
         }
@@ -955,19 +955,9 @@
        "label": "Defensive Pairs",
        "players": [
         {
-         "n": "Mike Matheson",
-         "pos": "D",
-         "pp": ""
-        },
-        {
          "n": "Noah Dobson",
          "pos": "D",
          "pp": "PP2"
-        },
-        {
-         "n": "David Reinbacher",
-         "pos": "D",
-         "pp": ""
         },
         {
          "n": "Lane Hutson",
@@ -975,12 +965,22 @@
          "pp": "PP1"
         },
         {
-         "n": "Arber Xhekaj",
+         "n": "Mike Matheson",
          "pos": "D",
          "pp": ""
         },
         {
          "n": "Alexandre Carrier",
+         "pos": "D",
+         "pp": ""
+        },
+        {
+         "n": "Arber Xhekaj",
+         "pos": "D",
+         "pp": ""
+        },
+        {
+         "n": "Adam Engstrom",
          "pos": "D",
          "pp": ""
         }
@@ -1452,6 +1452,11 @@
       {
        "label": "Defensive Pairs",
        "players": [
+        {
+         "n": "Simon Nemec",
+         "pos": "D",
+         "pp": "PP1"
+        },
         {
          "n": "Jacob Middleton",
          "pos": "D",
