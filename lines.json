@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-29",
- "updated": "2026-12-29T17:30:19.045Z",
+ "updated": "2026-12-29T18:04:55.368Z",
  "games": [
   {
    "time": "7:00 PM ET",
@@ -326,8 +326,8 @@
        "label": "Line 4",
        "players": [
         {
-         "n": "Dylan Hryckowian",
-         "pos": "W",
+         "n": "Matthew Seminoff",
+         "pos": "C",
          "pp": ""
         },
         {
@@ -2109,7 +2109,7 @@
     },
     {
      "team": "Colorado Avalanche",
-     "goalie": "Ilya Nabokov",
+     "goalie": "Scott Wedgewood",
      "groups": [
       {
        "label": "Line 1",
@@ -2215,12 +2215,12 @@
          "pp": "PP2"
         },
         {
-         "n": "Brent Burns",
+         "n": "Josh Manson",
          "pos": "D",
          "pp": ""
         },
         {
-         "n": "Noah Juulsen",
+         "n": "Brent Burns",
          "pos": "D",
          "pp": ""
         }
