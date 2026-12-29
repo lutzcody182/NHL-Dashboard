@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-29",
- "updated": "2026-12-29T13:00:23.269Z",
+ "updated": "2026-12-29T15:05:10.450Z",
  "games": [
   {
    "time": "7:00 PM ET",
@@ -575,8 +575,8 @@
          "pp": ""
         },
         {
-         "n": "Ross Colton",
-         "pos": "W",
+         "n": "Vitali Pinchuk",
+         "pos": "C",
          "pp": "PP2"
         },
         {
@@ -799,14 +799,14 @@
        "label": "Line 3",
        "players": [
         {
-         "n": "Ryan Lomberg",
-         "pos": "W",
-         "pp": ""
-        },
-        {
          "n": "Cole Sillinger",
          "pos": "C",
          "pp": ""
+        },
+        {
+         "n": "Adam Fantilli",
+         "pos": "C",
+         "pp": "PP2"
         },
         {
          "n": "Conor Garland",
@@ -841,7 +841,7 @@
         {
          "n": "Damon Severson",
          "pos": "D",
-         "pp": "PP2"
+         "pp": ""
         },
         {
          "n": "Zach Werenski",
