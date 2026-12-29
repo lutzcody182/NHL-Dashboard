@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-29",
- "updated": "2026-12-29T15:05:10.450Z",
+ "updated": "2026-12-29T16:30:23.914Z",
  "games": [
   {
    "time": "7:00 PM ET",
@@ -382,6 +382,11 @@
        "label": "Line 1",
        "players": [
         {
+         "n": "Fabian Zetterlund",
+         "pos": "W",
+         "pp": ""
+        },
+        {
          "n": "Tim Stutzle",
          "pos": "C",
          "pp": "PP1"
@@ -390,11 +395,6 @@
          "n": "Dylan Cozens",
          "pos": "W",
          "pp": "PP2"
-        },
-        {
-         "n": "Andre Burakovsky",
-         "pos": "W",
-         "pp": "PP1"
         }
        ]
       },
@@ -412,9 +412,9 @@
          "pp": "PP2"
         },
         {
-         "n": "Philip Tomasino",
+         "n": "Andre Burakovsky",
          "pos": "W",
-         "pp": ""
+         "pp": "PP1"
         }
        ]
       },
@@ -442,17 +442,17 @@
        "label": "Line 4",
        "players": [
         {
-         "n": "Fabian Zetterlund",
-         "pos": "W",
-         "pp": ""
-        },
-        {
          "n": "Stephen Halliday",
          "pos": "C",
          "pp": "PP2"
         },
         {
          "n": "Nick Cousins",
+         "pos": "W",
+         "pp": ""
+        },
+        {
+         "n": "Hayden Hodgson",
          "pos": "W",
          "pp": ""
         }
@@ -676,11 +676,6 @@
          "pp": ""
         },
         {
-         "n": "Jansen Harkins",
-         "pos": "C",
-         "pp": ""
-        },
-        {
          "n": "Ilya Mikheyev",
          "pos": "W",
          "pp": "PP2"
@@ -874,7 +869,7 @@
     },
     {
      "team": "Montreal Canadiens",
-     "goalie": "Jacob Fowler",
+     "goalie": "Jakub Dobes",
      "groups": [
       {
        "label": "Line 1",
@@ -1123,7 +1118,7 @@
     },
     {
      "team": "Pittsburgh Penguins",
-     "goalie": "Arturs Silovs",
+     "goalie": "Sergei Murashov",
      "groups": [
       {
        "label": "Line 1",
@@ -1372,7 +1367,7 @@
     },
     {
      "team": "Calgary Flames",
-     "goalie": "Devin Cooley",
+     "goalie": "Dustin Wolf",
      "groups": [
       {
        "label": "Line 1",
