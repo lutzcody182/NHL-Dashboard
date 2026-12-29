@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-28",
- "updated": "2026-12-28T23:00:24.666Z",
+ "updated": "2026-12-29T00:00:21.595Z",
  "games": [
   {
    "time": "2:00 PM ET",
@@ -515,9 +515,9 @@
        "label": "Line 1",
        "players": [
         {
-         "n": "Gage Goncalves",
-         "pos": "W",
-         "pp": "PP2"
+         "n": "Anthony Cirelli",
+         "pos": "C",
+         "pp": "PP1"
         },
         {
          "n": "Brayden Point",
@@ -535,9 +535,9 @@
        "label": "Line 2",
        "players": [
         {
-         "n": "Anthony Cirelli",
-         "pos": "C",
-         "pp": "PP1"
+         "n": "Gage Goncalves",
+         "pos": "W",
+         "pp": "PP2"
         },
         {
          "n": "Dominic James",
@@ -590,9 +590,9 @@
        "label": "Defensive Pairs",
        "players": [
         {
-         "n": "John Carlson",
+         "n": "Max Crozier",
          "pos": "D",
-         "pp": "PP1"
+         "pp": ""
         },
         {
          "n": "J.J. Moser",
@@ -610,9 +610,9 @@
          "pp": ""
         },
         {
-         "n": "Max Crozier",
+         "n": "John Carlson",
          "pos": "D",
-         "pp": ""
+         "pp": "PP1"
         },
         {
          "n": "Charle-Edouard D'Astous",
@@ -1118,7 +1118,7 @@
          "pp": ""
         },
         {
-         "n": "William Wallinder",
+         "n": "Ben Chiarot",
          "pos": "D",
          "pp": ""
         }
@@ -1174,13 +1174,13 @@
        "label": "Line 3",
        "players": [
         {
-         "n": "Jason Zucker",
-         "pos": "W",
+         "n": "Jiri Kulich",
+         "pos": "C",
          "pp": "PP2"
         },
         {
-         "n": "Jiri Kulich",
-         "pos": "C",
+         "n": "Jason Polin",
+         "pos": "W",
          "pp": "PP2"
         },
         {
