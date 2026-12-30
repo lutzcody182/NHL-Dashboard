@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-29",
- "updated": "2026-12-29T23:34:38.454Z",
+ "updated": "2026-12-30T00:00:46.674Z",
  "games": [
   {
    "time": "7:00 PM ET",
@@ -545,11 +545,6 @@
        "label": "Line 3",
        "players": [
         {
-         "n": "Reid Schaefer",
-         "pos": "W",
-         "pp": ""
-        },
-        {
          "n": "Alexander Kerfoot",
          "pos": "C",
          "pp": "PP2"
@@ -558,6 +553,11 @@
          "n": "Nino Niederreiter",
          "pos": "W",
          "pp": ""
+        },
+        {
+         "n": "Vitali Pinchuk",
+         "pos": "C",
+         "pp": "PP2"
         }
        ]
       },
@@ -565,14 +565,14 @@
        "label": "Line 4",
        "players": [
         {
-         "n": "Jack Drury",
-         "pos": "C",
+         "n": "Reid Schaefer",
+         "pos": "W",
          "pp": ""
         },
         {
-         "n": "Vitali Pinchuk",
+         "n": "Jack Drury",
          "pos": "C",
-         "pp": "PP2"
+         "pp": ""
         },
         {
          "n": "Adam Edstrom",
@@ -595,7 +595,7 @@
          "pp": "PP1"
         },
         {
-         "n": "Daemon Hunt",
+         "n": "Nick Perbix",
          "pos": "D",
          "pp": ""
         },
@@ -626,8 +626,8 @@
        "label": "Line 1",
        "players": [
         {
-         "n": "Anthony Cirelli",
-         "pos": "C",
+         "n": "Gage Goncalves",
+         "pos": "W",
          "pp": "PP1"
         },
         {
@@ -646,17 +646,17 @@
        "label": "Line 2",
        "players": [
         {
-         "n": "Gage Goncalves",
-         "pos": "W",
+         "n": "Zemgus Girgensons",
+         "pos": "C",
+         "pp": ""
+        },
+        {
+         "n": "Anthony Cirelli",
+         "pos": "C",
          "pp": "PP1"
         },
         {
-         "n": "Dominic James",
-         "pos": "C",
-         "pp": "PP2"
-        },
-        {
-         "n": "Jakob Pelletier",
+         "n": "Ilya Mikheyev",
          "pos": "W",
          "pp": "PP2"
         }
@@ -666,12 +666,12 @@
        "label": "Line 3",
        "players": [
         {
-         "n": "Zemgus Girgensons",
+         "n": "Dominic James",
          "pos": "C",
-         "pp": ""
+         "pp": "PP2"
         },
         {
-         "n": "Ilya Mikheyev",
+         "n": "Jakob Pelletier",
          "pos": "W",
          "pp": "PP2"
         }
@@ -950,9 +950,19 @@
        "label": "Defensive Pairs",
        "players": [
         {
+         "n": "Mike Matheson",
+         "pos": "D",
+         "pp": ""
+        },
+        {
          "n": "Noah Dobson",
          "pos": "D",
          "pp": "PP2"
+        },
+        {
+         "n": "Adam Engstrom",
+         "pos": "D",
+         "pp": ""
         },
         {
          "n": "Lane Hutson",
@@ -960,22 +970,12 @@
          "pp": "PP1"
         },
         {
-         "n": "Mike Matheson",
-         "pos": "D",
-         "pp": ""
-        },
-        {
-         "n": "Alexandre Carrier",
-         "pos": "D",
-         "pp": ""
-        },
-        {
          "n": "Arber Xhekaj",
          "pos": "D",
          "pp": ""
         },
         {
-         "n": "Adam Engstrom",
+         "n": "Alexandre Carrier",
          "pos": "D",
          "pp": ""
         }
