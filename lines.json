@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-30",
- "updated": "2026-12-30T13:05:06.500Z",
+ "updated": "2026-12-30T17:30:20.556Z",
  "games": [
   {
    "time": "4:00 PM ET",
@@ -260,7 +260,7 @@
    "teams": [
     {
      "team": "Buffalo Sabres",
-     "goalie": "Colten Ellis",
+     "goalie": "Ukko-Pekka Luukkonen",
      "groups": [
       {
        "label": "Line 1",
@@ -286,18 +286,18 @@
        "label": "Line 2",
        "players": [
         {
-         "n": "Jack Quinn",
+         "n": "Jason Zucker",
          "pos": "W",
+         "pp": "PP2"
+        },
+        {
+         "n": "Jiri Kulich",
+         "pos": "C",
          "pp": "PP1"
         },
         {
          "n": "Konsta Helenius",
          "pos": "C",
-         "pp": "PP2"
-        },
-        {
-         "n": "Peyton Krebs",
-         "pos": "W",
          "pp": "PP2"
         }
        ]
@@ -306,18 +306,18 @@
        "label": "Line 3",
        "players": [
         {
-         "n": "Jiri Kulich",
-         "pos": "C",
-         "pp": "PP2"
-        },
-        {
-         "n": "Jason Polin",
+         "n": "Peyton Krebs",
          "pos": "W",
          "pp": "PP2"
         },
         {
          "n": "Justin Danforth",
          "pos": "W",
+         "pp": ""
+        },
+        {
+         "n": "Tyson Kozak",
+         "pos": "C",
          "pp": ""
         }
        ]
@@ -331,13 +331,13 @@
          "pp": ""
         },
         {
-         "n": "Beck Malenstyn",
+         "n": "Jason Polin",
          "pos": "W",
-         "pp": ""
+         "pp": "PP2"
         },
         {
-         "n": "Tyson Kozak",
-         "pos": "C",
+         "n": "Beck Malenstyn",
+         "pos": "W",
          "pp": ""
         }
        ]
@@ -371,7 +371,7 @@
          "pp": ""
         },
         {
-         "n": "Zach Metsa",
+         "n": "Louis Crevier",
          "pos": "D",
          "pp": ""
         }
