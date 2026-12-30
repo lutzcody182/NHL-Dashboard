@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-29",
- "updated": "2026-12-30T01:30:18.431Z",
+ "updated": "2026-12-30T02:05:21.559Z",
  "games": [
   {
    "time": "7:00 PM ET",
@@ -1951,22 +1951,22 @@
          "pp": ""
         },
         {
-         "n": "Dmitri Simashev",
-         "pos": "D",
-         "pp": "PP2"
-        },
-        {
-         "n": "Andrew Peeke",
-         "pos": "D",
-         "pp": ""
-        },
-        {
          "n": "John Marino",
          "pos": "D",
          "pp": ""
         },
         {
          "n": "Nate Schmidt",
+         "pos": "D",
+         "pp": ""
+        },
+        {
+         "n": "Dmitri Simashev",
+         "pos": "D",
+         "pp": "PP2"
+        },
+        {
+         "n": "Andrew Peeke",
          "pos": "D",
          "pp": ""
         }
@@ -2150,7 +2150,7 @@
          "pp": "PP2"
         },
         {
-         "n": "Fedor Svechkov",
+         "n": "Parker Kelly",
          "pos": "W",
          "pp": ""
         },
@@ -2165,7 +2165,7 @@
        "label": "Line 4",
        "players": [
         {
-         "n": "Parker Kelly",
+         "n": "Logan O'Connor",
          "pos": "W",
          "pp": ""
         },
