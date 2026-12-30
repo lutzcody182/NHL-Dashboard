@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-30",
- "updated": "2026-12-30T17:30:20.556Z",
+ "updated": "2026-12-30T21:00:24.992Z",
  "games": [
   {
    "time": "4:00 PM ET",
@@ -82,14 +82,14 @@
          "pp": ""
         },
         {
-         "n": "Ethen Frank",
-         "pos": "W",
-         "pp": ""
-        },
-        {
          "n": "Justin Sourdif",
          "pos": "C",
          "pp": ""
+        },
+        {
+         "n": "Jordan Kyrou",
+         "pos": "W",
+         "pp": "PP2"
         }
        ]
       },
@@ -109,7 +109,7 @@
         {
          "n": "Rasmus Sandin",
          "pos": "D",
-         "pp": "PP2"
+         "pp": ""
         },
         {
          "n": "Martin Fehervary",
