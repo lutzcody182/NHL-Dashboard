@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-29",
- "updated": "2026-12-30T01:05:14.070Z",
+ "updated": "2026-12-30T01:30:18.431Z",
  "games": [
   {
    "time": "7:00 PM ET",
@@ -2049,17 +2049,17 @@
        "label": "Line 4",
        "players": [
         {
-         "n": "Ross Johnston",
-         "pos": "W",
-         "pp": ""
-        },
-        {
          "n": "Pius Suter",
          "pos": "C",
          "pp": ""
         },
         {
          "n": "Alexey Toropchenko",
+         "pos": "W",
+         "pp": ""
+        },
+        {
+         "n": "Otto Stenberg",
          "pos": "W",
          "pp": ""
         }
@@ -2476,7 +2476,7 @@
    "teams": [
     {
      "team": "Toronto Maple Leafs",
-     "goalie": "Sergei Bobrovsky",
+     "goalie": "Anthony Stolarz",
      "groups": [
       {
        "label": "Line 1",
