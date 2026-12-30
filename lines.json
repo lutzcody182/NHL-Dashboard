@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-29",
- "updated": "2026-12-30T00:00:46.674Z",
+ "updated": "2026-12-30T01:05:14.070Z",
  "games": [
   {
    "time": "7:00 PM ET",
@@ -1491,18 +1491,18 @@
        "label": "Line 1",
        "players": [
         {
-         "n": "Mark Stone",
+         "n": "Trevor Connelly",
          "pos": "W",
          "pp": "PP1"
         },
         {
-         "n": "Ivan Barbashev",
-         "pos": "W",
-         "pp": "PP2"
-        },
-        {
          "n": "Jack Eichel",
          "pos": "C",
+         "pp": "PP1"
+        },
+        {
+         "n": "Mitch Marner",
+         "pos": "W",
          "pp": "PP1"
         }
        ]
@@ -1511,19 +1511,19 @@
        "label": "Line 2",
        "players": [
         {
+         "n": "Mark Stone",
+         "pos": "W",
+         "pp": "PP1"
+        },
+        {
          "n": "William Karlsson",
          "pos": "C",
          "pp": "PP2"
         },
         {
-         "n": "Trevor Connelly",
+         "n": "Ivan Barbashev",
          "pos": "W",
-         "pp": "PP1"
-        },
-        {
-         "n": "Mitch Marner",
-         "pos": "W",
-         "pp": "PP1"
+         "pp": "PP2"
         }
        ]
       },
