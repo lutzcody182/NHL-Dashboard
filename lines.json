@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-31",
- "updated": "2026-12-31T18:05:03.847Z",
+ "updated": "2026-12-31T19:00:20.566Z",
  "games": [
   {
    "time": "2:00 PM ET",
@@ -57,14 +57,14 @@
        "label": "Line 3",
        "players": [
         {
+         "n": "Hendrix Lapierre",
+         "pos": "C",
+         "pp": ""
+        },
+        {
          "n": "Ville Koivunen",
          "pos": "W",
          "pp": "PP2"
-        },
-        {
-         "n": "Bill Zonnon",
-         "pos": "C",
-         "pp": ""
         },
         {
          "n": "Rutger McGroarty",
@@ -77,11 +77,6 @@
        "label": "Line 4",
        "players": [
         {
-         "n": "Atley Calvert",
-         "pos": "W",
-         "pp": ""
-        },
-        {
          "n": "Connor Dewar",
          "pos": "C",
          "pp": ""
@@ -90,6 +85,11 @@
          "n": "Elmer Soderblom",
          "pos": "W",
          "pp": "PP2"
+        },
+        {
+         "n": "Bill Zonnon",
+         "pos": "C",
+         "pp": ""
         }
        ]
       },
@@ -117,7 +117,7 @@
          "pp": ""
         },
         {
-         "n": "Declan Carlile",
+         "n": "Trevor van Riemsdyk",
          "pos": "D",
          "pp": ""
         },
@@ -784,8 +784,8 @@
        "label": "Line 2",
        "players": [
         {
-         "n": "Alexandre Texier",
-         "pos": "W",
+         "n": "Phillip Danault",
+         "pos": "C",
          "pp": "PP2"
         },
         {
@@ -824,17 +824,17 @@
        "label": "Line 4",
        "players": [
         {
-         "n": "Phillip Danault",
-         "pos": "C",
-         "pp": ""
-        },
-        {
          "n": "Florian Xhekaj",
          "pos": "W",
          "pp": ""
         },
         {
          "n": "Owen Beck",
+         "pos": "W",
+         "pp": ""
+        },
+        {
+         "n": "Brett Berard",
          "pos": "W",
          "pp": ""
         }
@@ -846,17 +846,17 @@
         {
          "n": "Mike Matheson",
          "pos": "D",
+         "pp": "PP2"
+        },
+        {
+         "n": "Alexandre Carrier",
+         "pos": "D",
          "pp": ""
         },
         {
          "n": "Noah Dobson",
          "pos": "D",
          "pp": "PP2"
-        },
-        {
-         "n": "Adam Engstrom",
-         "pos": "D",
-         "pp": ""
         },
         {
          "n": "Lane Hutson",
@@ -869,7 +869,7 @@
          "pp": ""
         },
         {
-         "n": "Alexandre Carrier",
+         "n": "David Reinbacher",
          "pos": "D",
          "pp": ""
         }
@@ -885,8 +885,8 @@
        "label": "Line 1",
        "players": [
         {
-         "n": "Gage Goncalves",
-         "pos": "W",
+         "n": "Anthony Cirelli",
+         "pos": "C",
          "pp": "PP1"
         },
         {
@@ -910,11 +910,6 @@
          "pp": ""
         },
         {
-         "n": "Anthony Cirelli",
-         "pos": "C",
-         "pp": "PP1"
-        },
-        {
          "n": "Ilya Mikheyev",
          "pos": "W",
          "pp": "PP2"
@@ -925,14 +920,14 @@
        "label": "Line 3",
        "players": [
         {
+         "n": "Gage Goncalves",
+         "pos": "W",
+         "pp": "PP1"
+        },
+        {
          "n": "Dominic James",
          "pos": "C",
          "pp": "PP2"
-        },
-        {
-         "n": "Nick Abruzzese",
-         "pos": "W",
-         "pp": ""
         },
         {
          "n": "Jakob Pelletier",
@@ -950,6 +945,11 @@
          "pp": ""
         },
         {
+         "n": "Scott Sabourin",
+         "pos": "W",
+         "pp": ""
+        },
+        {
          "n": "Jeffrey Viel",
          "pos": "W",
          "pp": ""
@@ -960,14 +960,29 @@
        "label": "Defensive Pairs",
        "players": [
         {
-         "n": "John Carlson",
+         "n": "Max Crozier",
          "pos": "D",
-         "pp": "PP1"
+         "pp": ""
         },
         {
          "n": "J.J. Moser",
          "pos": "D",
          "pp": ""
+        },
+        {
+         "n": "John Carlson",
+         "pos": "D",
+         "pp": "PP1"
+        },
+        {
+         "n": "Charle-Edouard D'Astous",
+         "pos": "D",
+         "pp": "PP2"
+        },
+        {
+         "n": "Victor Hedman",
+         "pos": "D",
+         "pp": "PP2"
         },
         {
          "n": "Ryan McDonagh",
@@ -978,16 +993,6 @@
          "n": "Erik Cernak",
          "pos": "D",
          "pp": ""
-        },
-        {
-         "n": "Max Crozier",
-         "pos": "D",
-         "pp": ""
-        },
-        {
-         "n": "Victor Hedman",
-         "pos": "D",
-         "pp": "PP2"
         }
        ]
       }
@@ -1184,7 +1189,7 @@
        "label": "Line 4",
        "players": [
         {
-         "n": "Jonas Rondbjerg",
+         "n": "Alexander Holtz",
          "pos": "W",
          "pp": ""
         },
