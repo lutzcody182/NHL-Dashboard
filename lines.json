@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-31",
- "updated": "2026-12-31T17:00:29.750Z",
+ "updated": "2026-12-31T17:34:41.468Z",
  "games": [
   {
    "time": "2:00 PM ET",
@@ -1871,9 +1871,9 @@
        "label": "Line 1",
        "players": [
         {
-         "n": "Justin Hryckowian",
+         "n": "Arttu Hyry",
          "pos": "W",
-         "pp": "PP1"
+         "pp": ""
         },
         {
          "n": "Wyatt Johnston",
@@ -1891,19 +1891,19 @@
        "label": "Line 2",
        "players": [
         {
-         "n": "Arttu Hyry",
+         "n": "Tyler Seguin",
          "pos": "W",
          "pp": "PP2"
+        },
+        {
+         "n": "Justin Hryckowian",
+         "pos": "W",
+         "pp": "PP1"
         },
         {
          "n": "Roope Hintz",
          "pos": "C",
          "pp": "PP1"
-        },
-        {
-         "n": "Joel Kiviranta",
-         "pos": "W",
-         "pp": ""
         }
        ]
       },
@@ -1911,13 +1911,13 @@
        "label": "Line 3",
        "players": [
         {
-         "n": "David Perron",
+         "n": "Joel Kiviranta",
          "pos": "W",
-         "pp": "PP2"
+         "pp": ""
         },
         {
-         "n": "Oskar Back",
-         "pos": "W",
+         "n": "Colin Blackwell",
+         "pos": "C",
          "pp": ""
         },
         {
@@ -1931,13 +1931,13 @@
        "label": "Line 4",
        "players": [
         {
-         "n": "Matthew Seminoff",
+         "n": "David Perron",
          "pos": "W",
-         "pp": ""
+         "pp": "PP2"
         },
         {
-         "n": "Colin Blackwell",
-         "pos": "C",
+         "n": "Oskar Back",
+         "pos": "W",
          "pp": ""
         }
        ]
