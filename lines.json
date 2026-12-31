@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-31",
- "updated": "2026-12-31T19:30:30.167Z",
+ "updated": "2026-12-31T20:00:26.096Z",
  "games": [
   {
    "time": "2:00 PM ET",
@@ -1007,7 +1007,7 @@
    "teams": [
     {
      "team": "St. Louis Blues",
-     "goalie": "Joel Hofer",
+     "goalie": "Jordan Binnington",
      "groups": [
       {
        "label": "Line 1",
@@ -1129,9 +1129,9 @@
        "label": "Line 1",
        "players": [
         {
-         "n": "Trevor Connelly",
+         "n": "Braeden Bowman",
          "pos": "W",
-         "pp": "PP1"
+         "pp": "PP2"
         },
         {
          "n": "Jack Eichel",
@@ -1169,9 +1169,9 @@
        "label": "Line 3",
        "players": [
         {
-         "n": "Braeden Bowman",
+         "n": "Trevor Connelly",
          "pos": "W",
-         "pp": "PP2"
+         "pp": "PP1"
         },
         {
          "n": "Raphael Lavoie",
@@ -1188,11 +1188,6 @@
       {
        "label": "Line 4",
        "players": [
-        {
-         "n": "Alexander Holtz",
-         "pos": "W",
-         "pp": ""
-        },
         {
          "n": "Marc Gatcomb",
          "pos": "W",
