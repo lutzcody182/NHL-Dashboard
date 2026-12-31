@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-31",
- "updated": "2026-12-31T17:34:41.468Z",
+ "updated": "2026-12-31T18:05:03.847Z",
  "games": [
   {
    "time": "2:00 PM ET",
@@ -112,12 +112,12 @@
          "pp": ""
         },
         {
-         "n": "Declan Carlile",
+         "n": "Samuel Girard",
          "pos": "D",
          "pp": ""
         },
         {
-         "n": "Trevor van Riemsdyk",
+         "n": "Declan Carlile",
          "pos": "D",
          "pp": ""
         },
@@ -950,14 +950,9 @@
          "pp": ""
         },
         {
-         "n": "Scott Sabourin",
-         "pos": "W",
-         "pp": ""
-        },
-        {
          "n": "Jeffrey Viel",
          "pos": "W",
-         "pp": "PP2"
+         "pp": ""
         }
        ]
       },
