@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-31",
- "updated": "2026-12-31T19:00:20.566Z",
+ "updated": "2026-12-31T19:30:30.167Z",
  "games": [
   {
    "time": "2:00 PM ET",
@@ -492,7 +492,7 @@
          "pp": ""
         },
         {
-         "n": "Ben Chiarot",
+         "n": "William Wallinder",
          "pos": "D",
          "pp": ""
         }
@@ -1038,7 +1038,7 @@
          "pp": "PP2"
         },
         {
-         "n": "Jonatan Berggren",
+         "n": "Otto Stenberg",
          "pos": "W",
          "pp": ""
         },
@@ -1073,17 +1073,17 @@
        "label": "Line 4",
        "players": [
         {
+         "n": "Ross Johnston",
+         "pos": "W",
+         "pp": ""
+        },
+        {
          "n": "Pius Suter",
          "pos": "C",
          "pp": ""
         },
         {
          "n": "Alexey Toropchenko",
-         "pos": "W",
-         "pp": ""
-        },
-        {
-         "n": "Otto Stenberg",
          "pos": "W",
          "pp": ""
         }
@@ -1871,9 +1871,9 @@
        "label": "Line 1",
        "players": [
         {
-         "n": "Arttu Hyry",
+         "n": "Justin Hryckowian",
          "pos": "W",
-         "pp": ""
+         "pp": "PP1"
         },
         {
          "n": "Wyatt Johnston",
@@ -1891,14 +1891,14 @@
        "label": "Line 2",
        "players": [
         {
+         "n": "Arttu Hyry",
+         "pos": "W",
+         "pp": ""
+        },
+        {
          "n": "Tyler Seguin",
          "pos": "W",
          "pp": "PP2"
-        },
-        {
-         "n": "Justin Hryckowian",
-         "pos": "W",
-         "pp": "PP1"
         },
         {
          "n": "Roope Hintz",
