@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-31",
- "updated": "2027-01-01T01:05:25.488Z",
+ "updated": "2027-01-01T02:05:01.708Z",
  "games": [
   {
    "time": "2:00 PM ET",
@@ -1805,12 +1805,12 @@
        "label": "Line 4",
        "players": [
         {
-         "n": "Max Sasson",
-         "pos": "W",
+         "n": "Noah Laba",
+         "pos": "C",
          "pp": ""
         },
         {
-         "n": "Noah Laba",
+         "n": "Joe Veleno",
          "pos": "C",
          "pp": ""
         },
@@ -1886,11 +1886,6 @@
        "label": "Line 2",
        "players": [
         {
-         "n": "Arttu Hyry",
-         "pos": "W",
-         "pp": ""
-        },
-        {
          "n": "Tyler Seguin",
          "pos": "W",
          "pp": "PP2"
@@ -1899,6 +1894,11 @@
          "n": "Roope Hintz",
          "pos": "C",
          "pp": "PP1"
+        },
+        {
+         "n": "Joel Kiviranta",
+         "pos": "W",
+         "pp": ""
         }
        ]
       },
@@ -1906,7 +1906,7 @@
        "label": "Line 3",
        "players": [
         {
-         "n": "Joel Kiviranta",
+         "n": "Oskar Back",
          "pos": "W",
          "pp": ""
         },
@@ -1931,7 +1931,12 @@
          "pp": "PP2"
         },
         {
-         "n": "Oskar Back",
+         "n": "Dylan Hryckowian",
+         "pos": "W",
+         "pp": ""
+        },
+        {
+         "n": "Matthew Seminoff",
          "pos": "W",
          "pp": ""
         }
@@ -1943,7 +1948,7 @@
         {
          "n": "Esa Lindell",
          "pos": "D",
-         "pp": ""
+         "pp": "PP2"
         },
         {
          "n": "Miro Heiskanen",
