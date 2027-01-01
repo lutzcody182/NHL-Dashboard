@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2027-01-01",
- "updated": "2027-01-01T22:30:16.876Z",
+ "updated": "2027-01-01T23:04:57.998Z",
  "games": [
   {
    "time": "2:00 PM ET",
@@ -1139,20 +1139,25 @@
          "pp": "PP1"
         },
         {
-         "n": "Bryan Rust",
-         "pos": "W",
-         "pp": "PP1"
-        },
-        {
          "n": "Nick Robertson",
          "pos": "W",
          "pp": ""
+        },
+        {
+         "n": "Tommy Novak",
+         "pos": "W",
+         "pp": "PP1"
         }
        ]
       },
       {
        "label": "Line 2",
        "players": [
+        {
+         "n": "Bryan Rust",
+         "pos": "W",
+         "pp": "PP1"
+        },
         {
          "n": "Ville Koivunen",
          "pos": "W",
@@ -1161,11 +1166,6 @@
         {
          "n": "Ben Kindel",
          "pos": "C",
-         "pp": "PP1"
-        },
-        {
-         "n": "Tommy Novak",
-         "pos": "W",
          "pp": "PP1"
         }
        ]
@@ -1179,8 +1179,8 @@
          "pp": ""
         },
         {
-         "n": "Elmer Soderblom",
-         "pos": "W",
+         "n": "Bill Zonnon",
+         "pos": "C",
          "pp": "PP2"
         },
         {
@@ -1204,8 +1204,8 @@
          "pp": ""
         },
         {
-         "n": "Bill Zonnon",
-         "pos": "C",
+         "n": "Elmer Soderblom",
+         "pos": "W",
          "pp": "PP2"
         }
        ]
@@ -1234,7 +1234,7 @@
          "pp": ""
         },
         {
-         "n": "Trevor van Riemsdyk",
+         "n": "Declan Carlile",
          "pos": "D",
          "pp": ""
         },
