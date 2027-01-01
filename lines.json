@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2027-01-01",
- "updated": "2027-01-01T21:00:23.425Z",
+ "updated": "2027-01-01T22:30:16.876Z",
  "games": [
   {
    "time": "2:00 PM ET",
@@ -1154,13 +1154,13 @@
        "label": "Line 2",
        "players": [
         {
-         "n": "Ben Kindel",
-         "pos": "C",
+         "n": "Ville Koivunen",
+         "pos": "W",
          "pp": "PP2"
         },
         {
-         "n": "Evgeni Malkin",
-         "pos": "W",
+         "n": "Ben Kindel",
+         "pos": "C",
          "pp": "PP1"
         },
         {
@@ -1179,7 +1179,7 @@
          "pp": ""
         },
         {
-         "n": "Ville Koivunen",
+         "n": "Elmer Soderblom",
          "pos": "W",
          "pp": "PP2"
         },
@@ -1194,19 +1194,19 @@
        "label": "Line 4",
        "players": [
         {
+         "n": "Atley Calvert",
+         "pos": "W",
+         "pp": ""
+        },
+        {
          "n": "Connor Dewar",
          "pos": "C",
          "pp": ""
         },
         {
-         "n": "Elmer Soderblom",
-         "pos": "W",
-         "pp": "PP2"
-        },
-        {
          "n": "Bill Zonnon",
          "pos": "C",
-         "pp": ""
+         "pp": "PP2"
         }
        ]
       },
