@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2026-12-31",
- "updated": "2026-12-31T20:00:26.096Z",
+ "updated": "2027-01-01T01:05:25.488Z",
  "games": [
   {
    "time": "2:00 PM ET",
@@ -942,7 +942,7 @@
         {
          "n": "Lucas Mercuri",
          "pos": "C",
-         "pp": ""
+         "pp": "PP2"
         },
         {
          "n": "Scott Sabourin",
@@ -977,7 +977,7 @@
         {
          "n": "Charle-Edouard D'Astous",
          "pos": "D",
-         "pp": "PP2"
+         "pp": ""
         },
         {
          "n": "Victor Hedman",
@@ -1533,7 +1533,7 @@
         {
          "n": "Morgan Barron",
          "pos": "C",
-         "pp": ""
+         "pp": "PP2"
         }
        ]
       },
@@ -1546,14 +1546,14 @@
          "pp": ""
         },
         {
-         "n": "Isak Rosen",
+         "n": "Alex Iafallo",
          "pos": "W",
          "pp": "PP2"
         },
         {
-         "n": "Alex Iafallo",
+         "n": "Noah Gregor",
          "pos": "W",
-         "pp": "PP2"
+         "pp": ""
         }
        ]
       },
@@ -1566,7 +1566,7 @@
          "pp": "PP2"
         },
         {
-         "n": "Noah Gregor",
+         "n": "Cole Koepke",
          "pos": "W",
          "pp": ""
         }
