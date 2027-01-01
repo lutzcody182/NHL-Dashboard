@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2027-01-01",
- "updated": "2027-01-01T17:05:03.142Z",
+ "updated": "2027-01-01T19:05:07.694Z",
  "games": [
   {
    "time": "2:00 PM ET",
@@ -138,19 +138,19 @@
        "label": "Line 1",
        "players": [
         {
+         "n": "Reid Schaefer",
+         "pos": "W",
+         "pp": ""
+        },
+        {
          "n": "Steven Stamkos",
          "pos": "W",
          "pp": "PP1"
         },
         {
-         "n": "Ryan O'Reilly",
-         "pos": "C",
-         "pp": "PP1"
-        },
-        {
-         "n": "Jonathan Marchessault",
+         "n": "Ross Colton",
          "pos": "W",
-         "pp": "PP1"
+         "pp": "PP2"
         }
        ]
       },
@@ -160,7 +160,7 @@
         {
          "n": "Shane Wright",
          "pos": "C",
-         "pp": "PP2"
+         "pp": "PP1"
         },
         {
          "n": "Nils Hoglander",
@@ -183,14 +183,14 @@
          "pp": "PP2"
         },
         {
-         "n": "Nino Niederreiter",
-         "pos": "W",
-         "pp": ""
-        },
-        {
          "n": "Vitali Pinchuk",
          "pos": "W",
          "pp": "PP2"
+        },
+        {
+         "n": "Jonathan Marchessault",
+         "pos": "W",
+         "pp": "PP1"
         }
        ]
       },
@@ -198,7 +198,7 @@
        "label": "Line 4",
        "players": [
         {
-         "n": "Reid Schaefer",
+         "n": "Nino Niederreiter",
          "pos": "W",
          "pp": ""
         },
@@ -260,7 +260,7 @@
    "teams": [
     {
      "team": "Boston Bruins",
-     "goalie": "Michael DiPietro",
+     "goalie": "Jeremy Swayman",
      "groups": [
       {
        "label": "Line 1",
@@ -741,7 +741,7 @@
          "pp": "PP2"
         },
         {
-         "n": "Michael Kesselring",
+         "n": "Nolan Allan",
          "pos": "D",
          "pp": ""
         }
