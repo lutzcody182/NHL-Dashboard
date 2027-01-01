@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2027-01-01",
- "updated": "2027-01-01T19:35:05.649Z",
+ "updated": "2027-01-01T21:00:23.425Z",
  "games": [
   {
    "time": "2:00 PM ET",
@@ -661,14 +661,14 @@
          "pp": "PP1"
         },
         {
-         "n": "Kiefer Sherwood",
+         "n": "Mason Marchment",
          "pos": "W",
          "pp": "PP2"
         },
         {
-         "n": "Tyler Toffoli",
+         "n": "Kiefer Sherwood",
          "pos": "W",
-         "pp": "PP2"
+         "pp": ""
         }
        ]
       },
@@ -676,17 +676,17 @@
        "label": "Line 3",
        "players": [
         {
-         "n": "Mason Marchment",
-         "pos": "W",
-         "pp": "PP2"
-        },
-        {
          "n": "Collin Graf",
          "pos": "W",
          "pp": ""
         },
         {
-         "n": "Adam Gaudette",
+         "n": "Tyler Toffoli",
+         "pos": "W",
+         "pp": "PP2"
+        },
+        {
+         "n": "Michael Misa",
          "pos": "C",
          "pp": "PP2"
         }
@@ -701,14 +701,14 @@
          "pp": ""
         },
         {
-         "n": "Patrick Giles",
+         "n": "Adam Gaudette",
          "pos": "C",
          "pp": ""
         },
         {
-         "n": "Ty Dellandrea",
+         "n": "Cam Lund",
          "pos": "W",
-         "pp": ""
+         "pp": "PP2"
         }
        ]
       },
@@ -829,13 +829,13 @@
          "pp": "PP2"
         },
         {
-         "n": "Evan Rodrigues",
+         "n": "Amadeus Lombardi",
          "pos": "C",
          "pp": ""
         },
         {
-         "n": "Stefan Noesen",
-         "pos": "W",
+         "n": "Evan Rodrigues",
+         "pos": "C",
          "pp": ""
         }
        ]
