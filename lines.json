@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2027-01-02",
- "updated": "2027-01-02T16:00:18.739Z",
+ "updated": "2027-01-02T16:30:16.114Z",
  "games": [
   {
    "time": "1:00 PM ET",
@@ -243,7 +243,7 @@
          "pp": ""
         },
         {
-         "n": "Radko Gudas",
+         "n": "Dmitry Kulikov",
          "pos": "D",
          "pp": ""
         }
@@ -2363,7 +2363,7 @@
     },
     {
      "team": "Dallas Stars",
-     "goalie": "Jake Oettinger",
+     "goalie": "Casey DeSmith",
      "groups": [
       {
        "label": "Line 1",
