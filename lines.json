@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2027-01-02",
- "updated": "2027-01-02T19:34:59.302Z",
+ "updated": "2027-01-02T20:30:17.896Z",
  "games": [
   {
    "time": "1:00 PM ET",
@@ -1013,19 +1013,19 @@
        "label": "Line 1",
        "players": [
         {
-         "n": "Reid Schaefer",
-         "pos": "W",
-         "pp": ""
-        },
-        {
          "n": "Steven Stamkos",
          "pos": "W",
          "pp": "PP1"
         },
         {
-         "n": "Ross Colton",
+         "n": "Alexander Kerfoot",
+         "pos": "C",
+         "pp": "PP1"
+        },
+        {
+         "n": "Jonathan Marchessault",
          "pos": "W",
-         "pp": ""
+         "pp": "PP1"
         }
        ]
       },
@@ -1053,19 +1053,19 @@
        "label": "Line 3",
        "players": [
         {
-         "n": "Alexander Kerfoot",
-         "pos": "C",
-         "pp": "PP1"
+         "n": "Reid Schaefer",
+         "pos": "W",
+         "pp": ""
+        },
+        {
+         "n": "Nino Niederreiter",
+         "pos": "W",
+         "pp": "PP2"
         },
         {
          "n": "Vitali Pinchuk",
          "pos": "W",
          "pp": "PP2"
-        },
-        {
-         "n": "Jonathan Marchessault",
-         "pos": "W",
-         "pp": "PP1"
         }
        ]
       },
@@ -1073,13 +1073,13 @@
        "label": "Line 4",
        "players": [
         {
-         "n": "Nino Niederreiter",
-         "pos": "W",
-         "pp": "PP2"
-        },
-        {
          "n": "Jack Drury",
          "pos": "C",
+         "pp": ""
+        },
+        {
+         "n": "Ross Colton",
+         "pos": "W",
          "pp": ""
         },
         {
@@ -2740,7 +2740,7 @@
    "teams": [
     {
      "team": "Colorado Avalanche",
-     "goalie": "Scott Wedgewood",
+     "goalie": "Ilya Nabokov",
      "groups": [
       {
        "label": "Line 1",
@@ -2766,14 +2766,14 @@
        "label": "Line 2",
        "players": [
         {
-         "n": "T.J. Hughes",
+         "n": "Jaden Schwartz",
          "pos": "W",
          "pp": "PP2"
         },
         {
-         "n": "Gabriel Landeskog",
+         "n": "T.J. Hughes",
          "pos": "W",
-         "pp": "PP1"
+         "pp": "PP2"
         },
         {
          "n": "Brock Nelson",
@@ -2786,13 +2786,13 @@
        "label": "Line 3",
        "players": [
         {
-         "n": "Jaden Schwartz",
+         "n": "Gabriel Landeskog",
          "pos": "W",
-         "pp": "PP2"
+         "pp": "PP1"
         },
         {
-         "n": "Parker Kelly",
-         "pos": "W",
+         "n": "Nicolas Roy",
+         "pos": "C",
          "pp": ""
         },
         {
@@ -2811,13 +2811,13 @@
          "pp": ""
         },
         {
-         "n": "Zachary L'Heureux",
+         "n": "Parker Kelly",
          "pos": "W",
          "pp": ""
         },
         {
-         "n": "Nicolas Roy",
-         "pos": "C",
+         "n": "Zachary L'Heureux",
+         "pos": "W",
          "pp": ""
         }
        ]
@@ -2874,7 +2874,7 @@
         {
          "n": "Ivan Barbashev",
          "pos": "W",
-         "pp": ""
+         "pp": "PP2"
         },
         {
          "n": "Jack Eichel",
@@ -3047,7 +3047,7 @@
         {
          "n": "Jean-Gabriel Pageau",
          "pos": "C",
-         "pp": "PP1"
+         "pp": ""
         }
        ]
       },
@@ -3062,7 +3062,7 @@
         {
          "n": "Liam Foudy",
          "pos": "C",
-         "pp": ""
+         "pp": "PP1"
         },
         {
          "n": "Kyle MacLean",
