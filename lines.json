@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2027-01-02",
- "updated": "2027-01-02T19:00:16.808Z",
+ "updated": "2027-01-02T19:34:59.302Z",
  "games": [
   {
    "time": "1:00 PM ET",
@@ -2874,7 +2874,7 @@
         {
          "n": "Ivan Barbashev",
          "pos": "W",
-         "pp": "PP2"
+         "pp": ""
         },
         {
          "n": "Jack Eichel",
@@ -2907,14 +2907,14 @@
        "label": "Line 3",
        "players": [
         {
-         "n": "Trevor Connelly",
+         "n": "Victor Olofsson",
          "pos": "W",
          "pp": "PP1"
         },
         {
-         "n": "Raphael Lavoie",
+         "n": "Trevor Connelly",
          "pos": "W",
-         "pp": ""
+         "pp": "PP2"
         },
         {
          "n": "Tomas Hertl",
@@ -2927,12 +2927,12 @@
        "label": "Line 4",
        "players": [
         {
-         "n": "Tanner Laczynski",
+         "n": "Marc Gatcomb",
          "pos": "W",
          "pp": ""
         },
         {
-         "n": "Marc Gatcomb",
+         "n": "Raphael Lavoie",
          "pos": "W",
          "pp": ""
         },
@@ -2957,14 +2957,14 @@
          "pp": ""
         },
         {
-         "n": "Jeremy Lauzon",
-         "pos": "D",
-         "pp": ""
-        },
-        {
          "n": "Noah Hanifin",
          "pos": "D",
          "pp": "PP2"
+        },
+        {
+         "n": "Parker Wotherspoon",
+         "pos": "D",
+         "pp": ""
         },
         {
          "n": "Dylan Coghlan",
@@ -2972,7 +2972,7 @@
          "pp": ""
         },
         {
-         "n": "Parker Wotherspoon",
+         "n": "Jeremy Lauzon",
          "pos": "D",
          "pp": ""
         }
