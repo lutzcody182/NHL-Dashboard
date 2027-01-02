@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2027-01-02",
- "updated": "2027-01-02T18:04:45.141Z",
+ "updated": "2027-01-02T19:00:16.808Z",
  "games": [
   {
    "time": "1:00 PM ET",
@@ -3146,9 +3146,9 @@
          "pp": "PP1"
         },
         {
-         "n": "Mackie Samoskevich",
+         "n": "Ryan Winterton",
          "pos": "W",
-         "pp": "PP2"
+         "pp": ""
         }
        ]
       },
@@ -3161,14 +3161,14 @@
          "pp": "PP2"
         },
         {
-         "n": "Matthew Wood",
-         "pos": "C",
+         "n": "Mackie Samoskevich",
+         "pos": "W",
          "pp": "PP2"
         },
         {
-         "n": "Jagger Firkus",
-         "pos": "W",
-         "pp": ""
+         "n": "Matthew Wood",
+         "pos": "C",
+         "pp": "PP2"
         }
        ]
       },
@@ -3181,8 +3181,8 @@
          "pp": ""
         },
         {
-         "n": "Ryan Winterton",
-         "pos": "W",
+         "n": "Ben Meyers",
+         "pos": "C",
          "pp": ""
         },
         {
@@ -3216,7 +3216,7 @@
          "pp": ""
         },
         {
-         "n": "Cale Fleury",
+         "n": "Ville Ottavainen",
          "pos": "D",
          "pp": ""
         },
@@ -3324,14 +3324,14 @@
        "label": "Defensive Pairs",
        "players": [
         {
-         "n": "Elias Nils Pettersson",
-         "pos": "D",
-         "pp": ""
-        },
-        {
          "n": "Filip Hronek",
          "pos": "D",
          "pp": "PP1"
+        },
+        {
+         "n": "Jamie Oleksiak",
+         "pos": "D",
+         "pp": ""
         },
         {
          "n": "Tom Willander",
@@ -3339,7 +3339,7 @@
          "pp": "PP2"
         },
         {
-         "n": "Jamie Oleksiak",
+         "n": "Guillaume Brisebois",
          "pos": "D",
          "pp": ""
         },
@@ -3359,7 +3359,7 @@
     },
     {
      "team": "Utah Hockey Club",
-     "goalie": "Karel Vejmelka",
+     "goalie": "Sebastian Cossa",
      "groups": [
       {
        "label": "Line 1",
@@ -3457,7 +3457,7 @@
         {
          "n": "Dmitri Simashev",
          "pos": "D",
-         "pp": "PP2"
+         "pp": ""
         },
         {
          "n": "Andrew Peeke",
@@ -3467,7 +3467,7 @@
         {
          "n": "John Marino",
          "pos": "D",
-         "pp": ""
+         "pp": "PP2"
         },
         {
          "n": "Nate Schmidt",
