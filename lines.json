@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2027-01-02",
- "updated": "2027-01-02T15:30:15.932Z",
+ "updated": "2027-01-02T16:00:18.739Z",
  "games": [
   {
    "time": "1:00 PM ET",
@@ -1488,7 +1488,7 @@
          "pp": ""
         },
         {
-         "n": "Dante Fabbro",
+         "n": "Jake Christiansen",
          "pos": "D",
          "pp": ""
         }
@@ -1513,7 +1513,7 @@
         {
          "n": "Fabian Zetterlund",
          "pos": "W",
-         "pp": ""
+         "pp": "PP2"
         },
         {
          "n": "Tim Stutzle",
@@ -1558,12 +1558,12 @@
         {
          "n": "Michael Amadio",
          "pos": "W",
-         "pp": ""
+         "pp": "PP2"
         },
         {
-         "n": "Claude Giroux",
+         "n": "Philip Tomasino",
          "pos": "W",
-         "pp": "PP2"
+         "pp": ""
         }
        ]
       },
@@ -1876,14 +1876,14 @@
        "label": "Line 1",
        "players": [
         {
-         "n": "Viggo Bjorck",
-         "pos": "W",
-         "pp": "PP1"
-        },
-        {
          "n": "Mark Scheifele",
          "pos": "C",
          "pp": "PP1"
+        },
+        {
+         "n": "Alex Iafallo",
+         "pos": "W",
+         "pp": "PP2"
         },
         {
          "n": "Kyle Connor",
@@ -1921,9 +1921,9 @@
          "pp": ""
         },
         {
-         "n": "Alex Iafallo",
+         "n": "Viggo Bjorck",
          "pos": "W",
-         "pp": "PP2"
+         "pp": "PP1"
         },
         {
          "n": "Noah Gregor",
@@ -1956,7 +1956,7 @@
        "label": "Defensive Pairs",
        "players": [
         {
-         "n": "Elias Salomonsson",
+         "n": "Neal Pionk",
          "pos": "D",
          "pp": "PP2"
         },
@@ -1971,7 +1971,7 @@
          "pp": ""
         },
         {
-         "n": "Neal Pionk",
+         "n": "Elias Salomonsson",
          "pos": "D",
          "pp": "PP2"
         },
