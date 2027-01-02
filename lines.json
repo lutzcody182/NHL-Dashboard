@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2027-01-02",
- "updated": "2027-01-02T17:00:21.351Z",
+ "updated": "2027-01-02T18:04:45.141Z",
  "games": [
   {
    "time": "1:00 PM ET",
@@ -11,7 +11,7 @@
    "teams": [
     {
      "team": "Montreal Canadiens",
-     "goalie": "Jakub Dobes",
+     "goalie": "Jacob Fowler",
      "groups": [
       {
        "label": "Line 1",
@@ -203,12 +203,12 @@
          "pp": ""
         },
         {
-         "n": "Sandis Vilmanis",
+         "n": "Garnet Hathaway",
          "pos": "W",
          "pp": ""
         },
         {
-         "n": "Garnet Hathaway",
+         "n": "Bokondji Imama",
          "pos": "W",
          "pp": ""
         }
