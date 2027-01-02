@@ -2,7 +2,7 @@
  "source": "RotoGrinders",
  "url": "https://rotogrinders.com/lineups/nhl",
  "date": "2027-01-02",
- "updated": "2027-01-02T16:30:16.114Z",
+ "updated": "2027-01-02T17:00:21.351Z",
  "games": [
   {
    "time": "1:00 PM ET",
@@ -2120,12 +2120,12 @@
        "label": "Line 1",
        "players": [
         {
-         "n": "Matt Boldy",
+         "n": "Maxim Shabanov",
          "pos": "W",
          "pp": "PP1"
         },
         {
-         "n": "Kirill Kaprizov",
+         "n": "Matt Boldy",
          "pos": "W",
          "pp": "PP1"
         },
@@ -2140,17 +2140,17 @@
        "label": "Line 2",
        "players": [
         {
-         "n": "Maxim Shabanov",
+         "n": "Kirill Kaprizov",
          "pos": "W",
          "pp": "PP1"
         },
         {
-         "n": "Danila Yurov",
+         "n": "Ryan Hartman",
          "pos": "C",
          "pp": "PP2"
         },
         {
-         "n": "Blake Coleman",
+         "n": "Bobby Brink",
          "pos": "W",
          "pp": "PP2"
         }
@@ -2165,14 +2165,14 @@
          "pp": ""
         },
         {
-         "n": "Bobby Brink",
-         "pos": "W",
+         "n": "Danila Yurov",
+         "pos": "C",
          "pp": "PP2"
         },
         {
-         "n": "Michael McCarron",
-         "pos": "C",
-         "pp": ""
+         "n": "Blake Coleman",
+         "pos": "W",
+         "pp": "PP2"
         }
        ]
       },
@@ -2185,13 +2185,13 @@
          "pp": ""
         },
         {
-         "n": "Ryan Hartman",
-         "pos": "C",
-         "pp": "PP2"
-        },
-        {
          "n": "Rieger Lorenz",
          "pos": "W",
+         "pp": ""
+        },
+        {
+         "n": "Michael McCarron",
+         "pos": "C",
          "pp": ""
         }
        ]
@@ -2389,6 +2389,11 @@
        "label": "Line 2",
        "players": [
         {
+         "n": "Arttu Hyry",
+         "pos": "W",
+         "pp": ""
+        },
+        {
          "n": "Tyler Seguin",
          "pos": "W",
          "pp": "PP1"
@@ -2397,11 +2402,6 @@
          "n": "Roope Hintz",
          "pos": "C",
          "pp": "PP1"
-        },
-        {
-         "n": "Joel Kiviranta",
-         "pos": "W",
-         "pp": ""
         }
        ]
       },
@@ -2409,7 +2409,7 @@
        "label": "Line 3",
        "players": [
         {
-         "n": "Oskar Back",
+         "n": "Joel Kiviranta",
          "pos": "W",
          "pp": ""
         },
@@ -2434,13 +2434,13 @@
          "pp": "PP2"
         },
         {
-         "n": "Dylan Hryckowian",
-         "pos": "W",
+         "n": "Matthew Seminoff",
+         "pos": "C",
          "pp": ""
         },
         {
-         "n": "Matthew Seminoff",
-         "pos": "C",
+         "n": "Oskar Back",
+         "pos": "W",
          "pp": ""
         }
        ]
